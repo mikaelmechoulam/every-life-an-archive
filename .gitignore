@@ -1,0 +1,23 @@
+# Local working material. Keep identifying records outside the repository.
+private/
+confidential/
+raw-interviews/
+*.private.*
+*.confidential.*
+*.eml
+*.mbox
+*.msg
+*.ics
+
+# Local credentials and working files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+*~

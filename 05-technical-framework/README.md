@@ -8,7 +8,7 @@ Le dépôt, la conservation et la consultation peuvent relever du même outil ou
 
 ## Comment un signataire pourrait-il démontrer son engagement ?
 
-La [grille de vérification](../04-charter/checklist-fr.csv) reprend les huit articles. Le signataire indiquerait qui assure chaque fonction, avec quels moyens et comment il en contrôle le résultat. Une association peut par exemple vérifier une autorisation à l’accueil tandis que son prestataire gère l’accès à distance. Elle reste l’interlocutrice du déposant pour ces deux modes de consultation.
+La [grille de vérification](../04-charter/checklist-fr.csv) consacre trois lignes à chaque article. Le premier niveau décrit la garantie minimale. Le deuxième ajoute un essai documenté et le troisième une vérification par une personne indépendante de l’opération. Le niveau d’un article est le plus élevé dont tous les critères applicables, y compris les niveaux précédents, sont démontrés. Une obligation légale ou une promesse faite au déposant s’applique à tous les niveaux. Le signataire indiquerait qui assure chaque fonction, avec quels moyens et comment il en contrôle le résultat. Une association peut par exemple vérifier une autorisation à l’accueil tandis que son prestataire gère l’accès à distance. Elle reste l’interlocutrice du déposant pour ces deux modes de consultation.
 
 **Cas de Jeanne.** Un registre indique le 15 janvier 2046. Le 14, un chercheur habilité demande les cahiers en salle et se voit refuser l’accès. Le 15, il les reçoit en salle. Le portail public continue de refuser la consultation. La réponse de la bénévole reste privée. Chaque résultat est à vérifier séparément.
 

@@ -6,6 +6,10 @@
 
 Pistes de discussion. Aucun organisme hôte du réseau n’a été désigné.
 
+La signature proposée engage au niveau 1 pour chaque article applicable. Les niveaux 2 et 3 s’ajoutent au précédent, article par article. Ils demandent un essai documenté puis une vérification par une personne qui n’a pas réalisé l’opération. Aucun niveau ne dispense de respecter la loi, les restrictions ou les services promis.
+
+Par exemple, une association peut être au niveau 2 pour les accès et au niveau 1 pour la fermeture. Elle indique le dernier niveau démontré, la date et les limites de l’essai. Sans preuve, elle note « non vérifié ». Un service facultatif absent est signalé comme tel. Aucun score global n’est attribué.
+
 ## Deux bénévoles et un registre
 
 Dès le premier dépôt, protéger le récit et respecter les restrictions. Si une fonction indispensable manque, différer le dépôt concerné ou orienter son auteur. Un service facultatif, comme un écho de lecture, peut être indiqué comme non proposé.
@@ -22,7 +26,9 @@ Sur un dossier fictif, une bénévole joue la lectrice et l’autre tient le reg
 
 Avant de prendre en charge des fichiers, prévoir des copies protégées sur des supports distincts et vérifier qu’une restauration fonctionne. Un service partenaire peut contrôler les empreintes, tester les accès au portail et réaliser un essai d’export et de reprise. Lui demander un bilan daté. Un exercice sur papier ne vérifie que la procédure.
 
-Ces étapes sont des pistes de travail. Les Levels de la NDSA offrent une autre méthode pour situer ses pratiques de préservation numérique. Il n’y a pas d’équivalence entre les deux.
+Les trois étapes ci-dessus décrivent un exemple de démarrage. Pour évaluer chaque engagement, la charte propose trois niveaux cumulatifs inspirés de la démarche des Levels of Digital Preservation de la NDSA. Ces critères sont propres au projet et n’ont pas d’équivalence officielle avec ceux de la NDSA.
+
+[Comparer les huit articles par niveau](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 
 [Consulter les Levels de la NDSA](https://www.ndsa.org/publications/levels-of-digital-preservation/)
 

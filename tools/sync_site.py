@@ -10,6 +10,7 @@ import sys
 import zipfile
 from pathlib import Path
 from urllib.request import urlopen
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://every-life-an-archive.socialblackbird.chatgpt.site/"
@@ -73,7 +74,9 @@ def guide_sections(guides, language):
         for tag, attrs, fr, en in blocks:
             label = html.unescape((en, fr)[language])
             if tag == "a":
-                url = html.unescape(re.search(r'href="(https://[^"]+)"', attrs)[1])
+                url = urljoin(SITE, html.unescape(re.search(r'href="([^"]+)"', attrs)[1]))
+                if not url.startswith("https://"):
+                    raise ValueError(f"Check guide link: {url}")
                 yield f"[{label}]({url})"
             else:
                 yield {"h2": "## ", "h3": "### ", "p": ""}[tag] + label
@@ -82,6 +85,9 @@ def guide_sections(guides, language):
 def render(folder):
     page = fetch(folder, "charter.html").decode()
     clauses = array(page, "clauses")
+    levels = array(page, "levelNames", count=3)
+    steps = array(page, "steps", count=24)
+    level_guide = array(page, "levelGuide", count=1)[0]
     situations = array(page, "situations")
     functions = array(page, "capabilities")
     terms = array(page, "commitments", count=1)[0]
@@ -109,10 +115,10 @@ def render(folder):
                        "[English](guide.en.md) · [Projet de charte](README.md)")
         guide_status = tr("Proposals for discussion. No host organisation has been appointed.",
                           "Pistes de discussion. Aucun organisme hôte du réseau n’a été désigné.")
-        content = [note, "# " + guide_title, guide_nav, guide_status, *guide_sections(guides, lang)]
+        offset = 2 * lang
+        content = [note, "# " + guide_title, guide_nav, guide_status, *level_guide[offset:offset+2], *guide_sections(guides, lang)]
         files["04-charter/" + guide] = ("\n\n".join(content) + "\n").encode()
         heading = tr("A draft charter for personal stories", "Projet de charte pour les récits de vie")
-        offset = 2 * lang
         intro = introduction[offset:offset+2]
         nav = tr("[Français](README.md) · [Review on the website]", "[English](README.en.md) · [Relire sur le site]")
         links = tr("[Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change]",
@@ -121,22 +127,28 @@ def render(folder):
         checklist = io.StringIO(newline="")
         writer = csv.writer(checklist, delimiter=tr(",", ";"))
         writer.writerow(tr(
-            ["Article", "Question", "Function to provide", "Suggested test", "Example of evidence", "Metadata", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
-            ["Article", "Question", "Fonction à assurer", "Test proposé", "Exemple de preuve", "Métadonnées", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
+            ["Article", "Question", "Level", "Criterion", "Evidence", "Metadata for this article", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
+            ["Article", "Question", "Niveau", "Critère", "Trace à garder", "Métadonnées de l’article", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
         parts = [note, "# " + heading, nav + f"({SITE}charter.html)", f"[{guide_title}]({guide})", *intro,
                  tr("## What would signing mean?", "## À quoi engagerait la signature ?"),
-                 *terms[offset:offset+2],
+                 *terms[offset:offset+2], *level_guide[offset:offset+2],
+                 tr("[Contact Mikaël on LinkedIn]", "[Écrire à Mikaël sur LinkedIn]") + "(https://www.linkedin.com/in/mikael-m-545a722/)",
                  tr("[Signatory checklist]", "[Grille de vérification du signataire]") + f"({sheet}) · " + links + f"({ISSUES})"]
         for n, (clause, check) in enumerate(zip(clauses, checks), 1):
             title, text = clause[offset:offset+2]
             fields, test = check[offset:offset+2]
             details, story = situations[n-1][offset:offset+2]
             function, evidence = functions[n-1][offset:offset+2]
-            writer.writerow([n, title, function, test, evidence, fields] + [""] * 9)
+            progression = []
+            for j, labels in enumerate(levels):
+                label = labels[offset]
+                action, trace = steps[(n - 1) * len(levels) + j][offset:offset+2]
+                writer.writerow([n, title, label, action, trace, fields] + [""] * 9)
+                progression.extend([f"**{label}** — {action}", tr("Evidence", "Trace à garder") + " · " + trace])
             parts.extend([f"## {n}. {title}", text, details,
                           "> **" + tr("Jeanne’s notebooks", "Les cahiers de Jeanne") + "** — " + story,
                           "**" + tr("What the signatory must be able to do", "Ce que le signataire doit pouvoir faire") + "**",
-                          function,
+                          function, *progression,
                           "<details><summary>" + tr("How can we check?", "Comment le vérifier ?") + "</summary>",
                           "**" + tr("Suggested test", "Test proposé") + "** — " + test,
                           "**" + tr("Example of evidence", "Exemple de preuve") + "** — " + evidence,

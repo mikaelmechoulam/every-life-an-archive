@@ -2,15 +2,19 @@
 
 [Charte](04-charter/README.md) · [Draft charter](04-charter/README.en.md) · [New issue](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 
+Sans compte GitHub, [contactez Mikaël Mechoulam sur LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/). Vous pouvez copier vos avis depuis la charte et les coller dans votre message si votre compte le permet. Le site ne les envoie pas. Utilisez des exemples fictifs.
+
 Choisissez un article et dites ce que vous changeriez. Une formulation, une difficulté rencontrée ou un exemple de test suffit. Pour signaler une initiative, indiquez une source publique et ce qu’elle permet de comprendre. Les contributions en français et en anglais sont bienvenues.
 
 **Les issues sont publiques.** Utilisez un cas fictif. Gardez les noms de personnes privées, les coordonnées, les correspondances, les archives et les formulaires remplis hors de GitHub. Le [site](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#charter) permet de télécharger vos remarques pour les partager en privé avec votre interlocuteur. Il ne les envoie à personne.
 
-**English** — Pick one article and suggest wording, a practical obstacle or a test. To add a reference, include a public source. Issues are public. Use fictional examples and keep personal information, correspondence, completed forms and personal archives off GitHub. You can also [download your review](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#charter) and share it privately yourself.
+**English** — [Contact Mikaël Mechoulam on LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/) without a GitHub account. Copy your comments from the charter and paste them into your message if your account allows it. Use fictional examples.
+
+Pick one article and suggest wording, a practical obstacle or a test. To add a reference, include a public source. Issues are public. Use fictional examples and keep personal information, correspondence, completed forms and personal archives off GitHub. You can also [download your review](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#charter) and share it privately yourself.
 
 ## Mettre à jour les documents du dépôt
 
-La version publiée du site sert de référence pour les deux guides pratiques, les huit articles, les fonctions des signataires, les tests, les exemples de preuves, les métadonnées, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
+La version publiée du site sert de référence pour les deux guides pratiques, les 24 critères de progression, les huit articles, les fonctions des signataires, les tests, les exemples de preuves, les métadonnées, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
 
 ```sh
 python3 tools/sync_site.py

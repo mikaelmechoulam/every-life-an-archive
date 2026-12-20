@@ -6,6 +6,10 @@
 
 Proposals for discussion. No host organisation has been appointed.
 
+The proposed signature commits a custodian to level 1 for each applicable article. Levels 2 and 3 build on the previous level, article by article. They add a documented test, then review by someone who did not carry out the operation. Legal duties, restrictions and promised services apply at every level.
+
+For example, a group might reach level 2 for access and level 1 for closure. Record the highest level demonstrated, the date and any limits. Without evidence, mark the item as unchecked. Identify optional services that are not offered. There is no overall score.
+
 ## Two volunteers and a register
 
 Protect the story and enforce restrictions from the first deposit. If a necessary function is missing, defer that deposit or refer the writer elsewhere. Mark optional services such as a reader’s response as unavailable where appropriate.
@@ -22,7 +26,9 @@ Use a fictional file. One volunteer plays the reader and another checks the regi
 
 Before taking files into care, arrange protected copies on separate media and check that a copy can be restored. A partner can verify checksums, test portal access and try exporting and reimporting a collection. Request a dated report. A paper exercise only checks the procedure.
 
-These steps are suggestions. The NDSA Levels offer a separate way to assess digital preservation practices. There is no equivalence between the two.
+The three steps above illustrate how to get started. For each commitment the charter proposes three cumulative levels inspired by the approach of the NDSA Levels of Digital Preservation. These project-specific criteria have no official equivalence to NDSA levels.
+
+[Compare all eight articles by level](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 
 [Explore the NDSA Levels](https://www.ndsa.org/publications/levels-of-digital-preservation/)
 

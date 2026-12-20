@@ -14,7 +14,13 @@ Jeanne and her notebooks are fictional. Her story illustrates choices to settle 
 
 Signing would be a voluntary commitment, not a certification. We take responsibility for the functions needed to honour each deposit agreement. We may provide them ourselves or through a partner, using staff procedures, software or both. We tell you who does what and remain your point of contact.
 
-Before accepting a deposit, we identify what we can deliver and disclose any limits. We check each commitment with a practical exercise suited to the service, record the result and correct any failures. If a promise is at risk, we notify you and agree on a way forward.
+Before accepting a deposit, we explain our limits and the level demonstrated for each article. We record our checks, address gaps and tell you when a promise is at risk so we can agree on a solution.
+
+The proposed signature commits a custodian to level 1 for each applicable article. Levels 2 and 3 build on the previous level, article by article. They add a documented test, then review by someone who did not carry out the operation. Legal duties, restrictions and promised services apply at every level.
+
+For example, a group might reach level 2 for access and level 1 for closure. Record the highest level demonstrated, the date and any limits. Without evidence, mark the item as unchecked. Identify optional services that are not offered. There is no overall score.
+
+[Contact Mikaël on LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/)
 
 [Signatory checklist](checklist-en.csv) · [Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 
@@ -29,6 +35,18 @@ If you lack an exact date or a photograph, we help you find another way to descr
 **What the signatory must be able to do**
 
 Track each item from receipt to acceptance or return. Give the depositor a dated receipt and flag the next review for the person responsible.
+
+**Level 1 · Provide** — Issue a receipt distinguishing items received from items accepted. Specify the term, cost, contact and next deadline.
+
+Evidence · Dated receipt and a deadline in the register.
+
+**Level 2 · Test** — Simulate a partially refused deposit. Locate the item to return and trigger the reminder on the agreed date.
+
+Evidence · Recorded return and reminder.
+
+**Level 3 · Get an independent check** — Ask someone outside the intake process to reconcile a fictional receipt, register and collection.
+
+Evidence · Reviewer’s reconciliation and confirmation of any fixes.
 
 <details><summary>How can we check?</summary>
 
@@ -52,6 +70,18 @@ We distinguish the period described, the date of writing and the date of deposit
 
 Let authorised readers search by the period described or the date of writing. Keep each version linked to its source and show who added each description.
 
+**Level 1 · Provide** — Distinguish when events happened, when the account was written and when it was deposited. Credit comments and link versions.
+
+Evidence · Record with dates, roles and versions.
+
+**Level 2 · Test** — Find a memory of 1954 written in 1998. Check both searches lead to the right text and its source.
+
+Evidence · Two recorded searches.
+
+**Level 3 · Get an independent check** — Give another authorised reader two versions of a fictional story. Ask them to identify the original prompt and who added each note without verbal help.
+
+Evidence · Reconstruction annotated by that reader.
+
 <details><summary>How can we check?</summary>
 
 **Suggested test** — Find the account by searching for 1978 and then for 2024. Check that the catalogue explains both dates and distinguishes Jeanne’s words from the archive’s additions.
@@ -73,6 +103,18 @@ We also ask which uses you agree to, such as quotation, transcription, indexing 
 **What the signatory must be able to do**
 
 Check the reader, item, date, intended use and access channel before releasing a copy. Block any use that has not been authorised, including AI processing. Opening reading room access must leave online publication blocked unless separately approved.
+
+**Level 1 · Provide** — Before granting access, check the item, reader, date, channel and permitted use, including AI. Pause if uncertain.
+
+Evidence · Dated rule and access decision.
+
+**Level 2 · Test** — Simulate the day before opening and the opening date. Deny early access, allow on-site access on time and keep online access closed.
+
+Evidence · Three dated outcomes.
+
+**Level 3 · Get an independent check** — Have another person repeat the scenario with two roles. Include direct links and automated processing wherever offered.
+
+Evidence · Results by role and channel, with retests after fixes.
 
 <details><summary>How can we check?</summary>
 
@@ -96,6 +138,18 @@ Before sharing anything, we also review captions, filenames and search results. 
 
 Create a reading copy that conceals protected details without altering the original. Apply the same restrictions to catalogue entries, search results, previews and exports.
 
+**Level 1 · Provide** — Identify recognisable third parties. Withhold sensitive material or prepare a redacted copy, leaving the original intact.
+
+Evidence · Reasoned decision and reading copy where appropriate.
+
+**Level 2 · Test** — Put a fictional name in a caption and filename. Check that public search results, previews and exports also hide it.
+
+Evidence · List of channels checked and outcomes.
+
+**Level 3 · Get an independent check** — Ask a second reader to try identifying the fictional person from the street, occupation and date using public information alone.
+
+Evidence · Second review and check of revised redactions.
+
 <details><summary>How can we check?</summary>
 
 **Suggested test** — Open the reading copy as a reader and search for the protected names. Check the catalogue entry, text layer, previews and downloadable files too.
@@ -117,6 +171,18 @@ We keep several digital copies, check their integrity and regularly try restorin
 **What the signatory must be able to do**
 
 Check scans against paper when digitising. Detect damaged files, restore a second copy, open it and record any loss or change of format.
+
+**Level 1 · Provide** — Protect the original. Check scanned page order. For files, keep separate copies and verify integrity, restoration and readability.
+
+Evidence · Inventory and latest readability or recovery check.
+
+**Level 2 · Test** — Use a test copy to simulate a missing page or damaged file. Detect the fault, restore the right version and open it.
+
+Evidence · Detection and recovery log.
+
+**Level 3 · Get an independent check** — Ask another team to restore a sample using written instructions alone. Compare order, content and readability after any migration.
+
+Evidence · Independent recovery report and record of any losses.
 
 <details><summary>How can we check?</summary>
 
@@ -140,6 +206,18 @@ We agree who may see the reply and seek separate permission to publish it. The r
 
 If a reader’s response is offered, link it to the version read, deliver it only to its intended recipients and manage its publication separately. Process catalogue corrections without disclosing private correspondence.
 
+**Level 1 · Provide** — State whether a reader’s response is offered. If so, record the version read, recipients and separate permission needed to publish the response.
+
+Evidence · Agreement stating the choice, including “not offered”.
+
+**Level 2 · Test** — If offered, correct a fictional catalogue entry and check that only the intended recipient can read the private response.
+
+Evidence · Corrected entry and results for two access requests.
+
+**Level 3 · Get an independent check** — Ask another reader to check that the catalogue distinguishes the writer, volunteer and any AI assistance without exposing the private response.
+
+Evidence · Dated review of a fictional entry.
+
 <details><summary>How can we check?</summary>
 
 **Suggested test** — Check that Jeanne can receive the letter and request a catalogue correction while the reply remains hidden from researchers, including in search results.
@@ -162,6 +240,18 @@ A relative may raise a concern or dispute a memory. We consider the request, giv
 
 Receive and track requests for correction, restriction or withdrawal. Apply an approved change to all copies and indexes under our control. Notify the requester and explain how to seek a review.
 
+**Level 1 · Provide** — Name a contact, log the request and explain the decision. Apply agreed restrictions to managed copies and indexes. Offer a review route.
+
+Evidence · Decision, scope and review route.
+
+**Level 2 · Test** — Process a fictional restriction request. Search for the passage in all accessible copies and the index afterwards.
+
+Evidence · List of checked copies and search result.
+
+**Level 3 · Get an independent check** — Have someone uninvolved in the original decision review a simulated appeal. Check how their ruling affected access.
+
+Evidence · Reasoned second opinion and subsequent access check.
+
 <details><summary>How can we check?</summary>
 
 **Suggested test** — Restrict a passage in a fictional record. Check that it disappears from search snippets and that an authorised reviewer can still find the decision and its reasons.
@@ -176,13 +266,25 @@ Receive and track requests for correction, restriction or withdrawal. Apply an a
 
 When you deposit your story, we discuss what could happen if we close. We identify possible custodians, the conditions for a handover, who would pay and your wishes if no organisation can take over.
 
-We periodically test a handover with another organisation using fictional records or material cleared for the trial. It must be able to recover the stories and apply the instructions on its own system. We record problems, correct them and repeat the test. Uncertain permissions stay on hold.
+We tell you what we have actually tested. An internal trial checks whether we can rebuild a deposit. At level 3 another organisation tests the handover on its own system. Uncertain permissions stay on hold.
 
 > **Jeanne’s notebooks** — The association closes in 2031. Before reopening the collection, the archive taking over Jeanne’s notebooks checks that researchers must still wait until 2046 and that the volunteer’s reply will remain private.
 
 **What the signatory must be able to do**
 
-Export the material, links, instructions and decision history. Have another organisation import the export on its own system and repeat the access checks. Keep unresolved access requests on hold and retest after corrections.
+Keep an inventory, decisions, links and access rules together so that the agreed return or transfer remains possible. Distinguish an internal export from a handover verified by a second custodian.
+
+**Level 1 · Provide** — Agree on return or authorised transfer, costs and a contact. Plan for the possibility that no custodian takes over.
+
+Evidence · Dated fallback plan and current inventory.
+
+**Level 2 · Test** — Rebuild a fictional deposit internally from an actual export or paper transfer list. Recover items, links and rules without the original register.
+
+Evidence · Reconciled inventory and list of gaps.
+
+**Level 3 · Get an independent check** — Have another organisation import a real export on its own system and test permitted and denied access. Fix gaps and repeat periodically.
+
+Evidence · Recipient’s report, resolved gaps and next trial date.
 
 <details><summary>How can we check?</summary>
 

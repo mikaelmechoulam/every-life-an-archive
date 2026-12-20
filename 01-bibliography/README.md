@@ -1,14 +1,14 @@
 # Préserver les mémoires individuelles
 
-**41 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
+**43 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
 
 La sélection initiale du 13 décembre 2026 réunit la conférence de Philippe Lejeune et 27 publications commentées. Les 13 compléments du 19 décembre portent sur la collecte, la succession des dépositaires, les conditions d’accès et la description des objets numériques.
 
 La recherche initiale en français et en anglais a porté sur les archives personnelles, les récits de vie, les archives associatives et les échos de lecture. Certaines notices s’appuient sur le résumé publié. Les questions proposées à la fin de chaque rubrique sont des pistes du projet. Les clés entre parenthèses renvoient au fichier BibTeX.
 
-En complément des 41 notices, la [lecture croisée de Derrida, Kuny et Dornik](../03-research/participation.md) interroge le choix des récits et de leurs descriptions. Les [douze exemples du site](../02-initiatives/exemples.md) renvoient directement aux organismes cités.
+Les deux références ajoutées le 20 décembre, *Mal d’archive* de Jacques Derrida (Derrida1995) et *Archive(s), mémoire, art* d’Anne Klein (Klein2019), éclairent le rôle des lecteurs et des archivistes. La [lecture croisée de Derrida, Kuny et Dornik](../03-research/participation.md) interroge le choix des récits et de leurs descriptions. Les [douze exemples du site](../02-initiatives/exemples.md) renvoient directement aux organismes cités.
 
-## Six fiches de lecture
+## Sept fiches de lecture
 
 | Point de départ | Ce que la lecture permet de discuter |
 | --- | --- |
@@ -18,6 +18,7 @@ En complément des 41 notices, la [lecture croisée de Derrida, Kuny et Dornik](
 | [Wolfram Dornik · 2026](notes/dornik.md) | Les participants et les absents |
 | [Serge Maitrejean et Dominique Pon · 2015](notes/eternesia.md) | La mémoire et la postérité |
 | [Lisa Griffith et Kevin Long · iPRES 2023](notes/dri.md) | Le temps de l’accompagnement |
+| [Anne Klein · 2019](notes/klein.md) | Les lectures imprévues d’un document et la provenance des descriptions |
 
 ## Le texte de départ
 

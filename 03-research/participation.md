@@ -1,6 +1,6 @@
 # Qui fait l’archive ?
 
-Une école a été démolie. Les archives municipales conservent le plan, le budget et la décision de démolir. Où chercher la trace d’une amitié née devant le portail ? Cet exemple fictif permet de relier trois lectures aux choix de conception d’une collecte.
+Une école a été démolie. Les archives municipales conservent le plan, le budget et la décision de démolir. Où chercher la trace d’une amitié née devant le portail ? Cet exemple fictif permet de relier quatre lectures aux choix de conception d’une collecte.
 
 ## Jacques Derrida et la possibilité de contribuer
 
@@ -13,6 +13,12 @@ Notre lecture pour la charte porte sur trois décisions concrètes.
 - **Que restera-t-il de la question dans cinquante ans ?** Relier la réponse à la version de l’appel à témoignages et documenter les transformations du récit.
 
 Ces pistes traduisent une lecture du texte en propositions pour les articles 1, 2 et 6. Elles restent à discuter.
+
+## Une lecture nouvelle vingt ans plus tard
+
+À la page 60 de *Mal d’archive*, Derrida relie la question de l’archive à une promesse pour l’avenir. [Anne Klein](../01-bibliography/notes/klein.md) cite ce passage et présente plusieurs réflexions sur la contribution des lecteurs à la connaissance d’un fonds.
+
+Imaginons qu’une habitante reconnaisse sur la carte de Lison l’entrée d’un ancien bureau de vote. Peut-on chercher la carte par cet usage du bâtiment tout en montrant que cette précision vient d’une autre personne ? Si elle demande ensuite de restreindre son témoignage, que devient ce terme de recherche ? [Essayer le cas en quatre étapes](../01-bibliography/notes/klein.md).
 
 ## Terry Kuny et les pertes numériques
 

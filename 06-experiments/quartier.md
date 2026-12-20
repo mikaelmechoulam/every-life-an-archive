@@ -10,6 +10,8 @@ Lison possède une carte postale sans date. Si l’appel exige une photographie 
 
 **À tester** — Un visiteur retrouve la carte sous pseudonyme par l’ancien nom de rue. Il ne voit ni le nom réel dans le fichier, ni la transcription du passage privé. Un destinataire autorisé retrouve l’enregistrement.
 
+**Vingt ans plus tard** — Une habitante reconnaît l’entrée d’un ancien bureau de vote. [Le cas inspiré par la lecture d’Anne Klein](../01-bibliography/notes/klein.md) permet de tester l’ajout puis la restriction de ce souvenir sans modifier la légende de Lison.
+
 ## Deux mémoires d’une démolition
 
 Pour un habitant, le déménagement a apporté le chauffage central. Pour sa voisine, il a entraîné la perte d’une entraide quotidienne pour la garde des enfants.

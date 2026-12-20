@@ -6,9 +6,15 @@
 
 This draft is for people who entrust someone with a story and for the organisations that look after it. “We” means the association, archive or private custodian that would adopt these commitments.
 
-Jeanne and her notebooks are fictional. Her story illustrates choices to settle in a written agreement for each deposit. Each organisation would explain which commitments it can meet and where its limits lie.
+Jeanne and her notebooks are fictional. Her story illustrates choices to settle in a written agreement for each deposit. By signing, an organisation would undertake to provide the functions described and check the results.
 
-[Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
+## What would signing mean?
+
+We take responsibility for the functions needed to honour each deposit agreement. We may provide them ourselves or through a partner, using staff procedures, software or both. We tell you who does what and remain your point of contact.
+
+Before accepting a deposit, we identify what we can deliver and disclose any limits. We test each commitment, record the result and correct any failures. If a promise is at risk, we notify you and agree on a way forward.
+
+[Signatory checklist](checklist-en.csv) · [Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 
 ## 1. What happens when I entrust you with my story?
 
@@ -18,11 +24,17 @@ If you lack an exact date or a photograph, we help you find another way to descr
 
 > **Jeanne’s notebooks** — Jeanne brings in two notebooks and some postcards. The association accepts the notebooks and returns the postcards until it can establish who may authorise their deposit. Jeanne takes home a receipt for the two notebooks.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Collecting criteria, items received and accepted, duration, cost, review date, arrangements at the end of the term and contact details.
+Track each item from receipt to acceptance or return. Give the depositor a dated receipt and flag the next review for the person responsible.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Use the receipt to identify the items accepted, any fees, the date of the next contact and what happens at the end of the term.
+
+**Example of evidence** — A sample receipt matching the inventory and a reminder assigned to a named role.
+
+**Metadata to keep** — Collecting criteria, items received and accepted, duration, cost, review date, arrangements at the end of the term and contact details.
 
 </details>
 
@@ -34,11 +46,17 @@ We distinguish the period described, the date of writing and the date of deposit
 
 > **Jeanne’s notebooks** — In 2024 Jeanne writes about waiting for letters at boarding school in 1978. She deposits her notebooks in 2026. Readers looking for memories of 1978 should be able to tell that Jeanne wrote about them much later.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Reference number, author, depositor, form, life stage, subjects, places, dates and uncertainties, versions, call for contributions, form version and author of each description.
+Let authorised readers search by the period described or the date of writing. Keep each version linked to its source and show who added each description.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Find the account by searching for 1978 and then for 2024. Check that the catalogue explains both dates and distinguishes Jeanne’s words from the archive’s additions.
+
+**Example of evidence** — Two searches that find the same account for different reasons, with the original wording and later comments clearly attributed.
+
+**Metadata to keep** — Reference number, author, depositor, form, life stage, subjects, places, dates and uncertainties, versions, call for contributions, form version and author of each description.
 
 </details>
 
@@ -50,11 +68,17 @@ We also ask which uses you agree to, such as quotation, transcription, indexing 
 
 > **Jeanne’s notebooks** — Jeanne allows one volunteer to read the notebooks immediately. Approved researchers may consult them in the reading room from 15 January 2046. Jeanne rules out online publication and all AI processing.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Item and version, use, audience, channel, start of the waiting period, opening date, any end date and dated agreement.
+Check the reader, item, date, intended use and access channel before releasing a copy. Block any use that has not been authorised, including AI processing. Opening reading room access must leave online publication blocked unless separately approved.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Request the diary as a researcher on 14 and 15 January 2046. Reading room access opens on the 15th. Public online access remains closed.
+
+**Example of evidence** — A dated record of the reading room refusal and subsequent approval, plus a separate test confirming that online access remains closed.
+
+**Metadata to keep** — Item and version, use, audience, channel, start of the waiting period, opening date, any end date and dated agreement.
 
 </details>
 
@@ -66,11 +90,17 @@ Before sharing anything, we also review captions, filenames and search results. 
 
 > **Jeanne’s notebooks** — Jeanne chooses a pseudonym. Her brother’s name appears in a margin and her own name is in the filename. The archive masks the marginal note in the reading copy and renames that copy.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Public name, protected identity, passages concerned, visibility of each field, reading copies, reasons for restrictions and review date.
+Create a reading copy that conceals protected details without altering the original. Apply the same restrictions to catalogue entries, search results, previews and exports.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Open the reading copy as a reader and search for the protected names. Check the catalogue entry, text layer, previews and downloadable files too.
+
+**Example of evidence** — A comparison of the protected original with the reader’s view, including the text layer and exported filename.
+
+**Metadata to keep** — Public name, protected identity, passages concerned, visibility of each field, reading copies, reasons for restrictions and review date.
 
 </details>
 
@@ -82,11 +112,17 @@ We keep several digital copies, check their integrity and regularly try restorin
 
 > **Jeanne’s notebooks** — The first scan of Jeanne’s diary misses a note on the back of the last page. The file opens perfectly. Comparing it with the notebook reveals the omission while the page can still be scanned again.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Source reference, digitisation date, page order, version links, format, checksum and algorithm, copy locations, conversions, checks and incidents.
+Check scans against paper when digitising. Detect damaged files, restore a second copy, open it and record any loss or change of format.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Compare the images with both sides of the original pages. Restore the files from a second copy, check their checksums and make sure the pages are legible.
+
+**Example of evidence** — A dated restoration report identifying what was opened, any missing pages or damaged files, and the outcome after correction.
+
+**Metadata to keep** — Source reference, digitisation date, page order, version links, format, checksum and algorithm, copy locations, conversions, checks and incidents.
 
 </details>
 
@@ -98,11 +134,17 @@ We agree who may see the reply and seek separate permission to publish it. The r
 
 > **Jeanne’s notebooks** — The volunteer writes to Jeanne about how moved she was by the wait for letters. Jeanne wants to keep this reply to herself. In 2046 researchers will be able to read the diary, but the reply will remain private.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Version read, reader, date, extent of reading, any assistance, recipients, permission to share and action taken on suggested corrections.
+If a reader’s response is offered, link it to the version read, deliver it only to its intended recipients and manage its publication separately. Process catalogue corrections without disclosing private correspondence.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Check that Jeanne can receive the letter and request a catalogue correction while the reply remains hidden from researchers, including in search results.
+
+**Example of evidence** — A sample delivery record and a researcher’s view of the corrected entry showing no private reply.
+
+**Metadata to keep** — Version read, reader, date, extent of reading, any assistance, recipients, permission to share and action taken on suggested corrections.
 
 </details>
 
@@ -114,11 +156,17 @@ A relative may raise a concern or dispute a memory. We consider the request, giv
 
 > **Jeanne’s notebooks** — Jeanne’s brother finds copies of two letters. They show that their father wrote to her, but whether she received them remains uncertain. With her brother’s agreement, the association keeps his observation separately. Jeanne’s account of waiting stays in her own words.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Requester and role, passage, supporting material, decision, reasons, effective date, affected copies, reviewer and review date.
+Receive and track requests for correction, restriction or withdrawal. Apply an approved change to all copies and indexes under our control. Notify the requester and explain how to seek a review.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Restrict a passage in a fictional record. Check that it disappears from search snippets and that an authorised reviewer can still find the decision and its reasons.
+
+**Example of evidence** — A dated decision, the list of affected copies and a repeat search showing that the restricted passage no longer appears.
+
+**Metadata to keep** — Requester and role, passage, supporting material, decision, reasons, effective date, affected copies, reviewer and review date.
 
 </details>
 
@@ -130,11 +178,17 @@ We periodically test a handover with another organisation using fictional record
 
 > **Jeanne’s notebooks** — The association closes in 2031. Before reopening the collection, the archive taking over Jeanne’s notebooks checks that researchers must still wait until 2046 and that the volunteer’s reply will remain private.
 
-<details><summary>What to record and how to check it</summary>
+**What the signatory must be able to do**
 
-**Metadata to keep** — Transfer agreement, possible custodian, costs and fallback plan, inventory, checksums, links, permissions, field mappings, handover report and corrections.
+Export the material, links, instructions and decision history. Have another organisation import the export on its own system and repeat the access checks. Keep unresolved access requests on hold and retest after corrections.
+
+<details><summary>How can we check?</summary>
 
 **Suggested test** — Have another service import an actual export. Check the files, dates and permissions with several accounts. Ask the service to confirm in writing what it can take over and which issues remain open.
+
+**Example of evidence** — The receiving organisation’s report comparing expected and actual results, including the opening date and the privacy of the reader’s response.
+
+**Metadata to keep** — Transfer agreement, possible custodian, costs and fallback plan, inventory, checksums, links, permissions, field mappings, handover report and corrections.
 
 </details>
 

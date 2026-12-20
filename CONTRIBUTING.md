@@ -10,7 +10,7 @@ Choisissez un article et dites ce que vous changeriez. Une formulation, une diff
 
 ## Mettre à jour les documents du dépôt
 
-La version publiée du site sert de référence pour les huit articles, leurs métadonnées et tests, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
+La version publiée du site sert de référence pour les huit articles, les fonctions des signataires, les tests, les exemples de preuves, les métadonnées, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
 
 ```sh
 python3 tools/sync_site.py
@@ -19,6 +19,6 @@ git diff --stat
 python3 tools/sync_site.py
 ```
 
-Le contrôle renvoie 0 si les fichiers concordent et 1 si un écart existe. En cas d’erreur de lecture, vérifier le message avant de poursuivre. L’option `--dist chemin/vers/dist` permet de travailler sur les fichiers du site en local. L’option `--write` remplace les cinq fichiers générés. Sauvegarder d’éventuelles propositions locales avant de l’utiliser.
+Le contrôle renvoie 0 si les fichiers concordent et 1 si un écart existe. En cas d’erreur de lecture, vérifier le message avant de poursuivre. L’option `--dist chemin/vers/dist` permet de travailler sur les fichiers du site en local. L’option `--write` remplace les sept fichiers générés, dont les deux grilles vierges. Pour une nouvelle version du site, copier les deux fichiers checklist-*.csv générés depuis 04-charter vers le répertoire publié avant le déploiement. Conserver les grilles remplies et les preuves dans un espace privé. Sauvegarder d’éventuelles propositions locales avant de l’utiliser.
 
 Les deux présentations, les notes, les exercices, le projet d’atelier et la feuille de route font l’objet d’une relecture éditoriale. Pour modifier une clause, discuter d’abord le changement, mettre à jour le site puis régénérer les documents. Le script ne publie rien et ne crée aucun commit.

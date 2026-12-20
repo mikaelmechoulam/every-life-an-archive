@@ -10,7 +10,7 @@ Je m’appelle Mikael Mechoulam. Après plus de vingt ans dans la préservation 
 
 ## Quel article changeriez-vous ?
 
-La [charte](04-charter/README.md) est une ébauche. Chaque article associe un engagement, les informations à garder et une manière de le vérifier. Par exemple, une salle de lecture peut ouvrir un journal à une date convenue tout en gardant privé l’écho adressé à l’autrice. Comment le vérifier dans le catalogue et les résultats de recherche ?
+La [charte](04-charter/README.md) est une ébauche. Chaque article indique ce que le signataire doit pouvoir faire, comment le vérifier et quelle preuve garder. Une [grille de vérification](04-charter/checklist-fr.csv) permet à chaque organisme de préciser qui assure la fonction et de suivre les corrections. Par exemple, une salle de lecture peut ouvrir un journal à une date convenue tout en gardant privé l’écho adressé à l’autrice. Comment le vérifier dans le catalogue et les résultats de recherche ?
 
 [Proposer une modification publique](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) ou [relire la charte sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) et télécharger ses remarques. Le site et ce dépôt ne recueillent pas de récits personnels. Utilisez des exemples fictifs.
 

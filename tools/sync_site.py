@@ -1,6 +1,7 @@
 """Import public working material without running site JavaScript or publishing to GitHub."""
 import argparse
 import ast
+import csv
 import hashlib
 import html
 import io
@@ -65,6 +66,8 @@ def render(folder):
     page = fetch(folder, "index.html").decode()
     clauses = array(page, "clauses")
     situations = array(page, "situations")
+    functions = array(page, "capabilities")
+    terms = array(page, "commitments", count=1)[0]
     introduction = array(page, "charterIntro", count=1)[0]
     checks = array(fetch(folder, "review.js").decode(), "checks")
     examples = initiatives(page)
@@ -86,17 +89,32 @@ def render(folder):
         nav = tr("[Français](README.md) · [Review on the website]", "[English](README.en.md) · [Relire sur le site]")
         links = tr("[Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change]",
                    "[Fiche de dépôt](fiche-de-depot.md) · [Contestation](contestation.md) · [Proposer une modification]")
-        parts = [note, "# " + heading, nav + f"({SITE}#charter)", *intro, links + f"({ISSUES})"]
+        sheet = tr("checklist-en.csv", "checklist-fr.csv")
+        checklist = io.StringIO(newline="")
+        writer = csv.writer(checklist, delimiter=tr(",", ";"))
+        writer.writerow(tr(
+            ["Article", "Question", "Function to provide", "Suggested test", "Example of evidence", "Metadata", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
+            ["Article", "Question", "Fonction à assurer", "Test proposé", "Exemple de preuve", "Métadonnées", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
+        parts = [note, "# " + heading, nav + f"({SITE}#charter)", *intro,
+                 tr("## What would signing mean?", "## À quoi engagerait la signature ?"),
+                 *terms[offset:offset+2],
+                 tr("[Signatory checklist]", "[Grille de vérification du signataire]") + f"({sheet}) · " + links + f"({ISSUES})"]
         for n, (clause, check) in enumerate(zip(clauses, checks), 1):
             title, text = clause[offset:offset+2]
             fields, test = check[offset:offset+2]
             details, story = situations[n-1][offset:offset+2]
+            function, evidence = functions[n-1][offset:offset+2]
+            writer.writerow([n, title, function, test, evidence, fields] + [""] * 9)
             parts.extend([f"## {n}. {title}", text, details,
                           "> **" + tr("Jeanne’s notebooks", "Les cahiers de Jeanne") + "** — " + story,
-                          "<details><summary>" + tr("What to record and how to check it", "Métadonnées et test proposé") + "</summary>",
-                          "**" + tr("Metadata to keep", "Métadonnées à conserver") + "** — " + fields,
+                          "**" + tr("What the signatory must be able to do", "Ce que le signataire doit pouvoir faire") + "**",
+                          function,
+                          "<details><summary>" + tr("How can we check?", "Comment le vérifier ?") + "</summary>",
                           "**" + tr("Suggested test", "Test proposé") + "** — " + test,
+                          "**" + tr("Example of evidence", "Exemple de preuve") + "** — " + evidence,
+                          "**" + tr("Metadata to keep", "Métadonnées à conserver") + "** — " + fields,
                           "</details>"])
+        files["04-charter/" + sheet] = checklist.getvalue().encode("utf-8-sig")
         parts.append(tr("[How to try article 8](../06-experiments/transfert.md)",
                         "[Comment tester l’article 8](../06-experiments/transfert.md)"))
         files["04-charter/" + charter] = ("\n\n".join(parts) + "\n").encode()

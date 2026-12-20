@@ -10,7 +10,7 @@ I’m Mikael Mechoulam. I’ve worked in digital preservation for more than twen
 
 ## Which article would you change?
 
-The [draft charter](04-charter/README.en.md) pairs each commitment with metadata and a practical test. For instance, a reading room may open the diary on the agreed date while keeping the volunteer’s response private. How would you check what the catalogue and search results reveal?
+The [draft charter](04-charter/README.en.md) describes what a signatory must be able to do, how to test it and what evidence to keep. A [checklist](04-charter/checklist-en.csv) helps each organisation record who provides the function and track corrective action. For instance, a reading room may open the diary on the agreed date while keeping the volunteer’s response private. How would you check what the catalogue and search results reveal?
 
 [Suggest a change publicly](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) or [review the draft on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) and download your notes. Neither the website nor this repository accepts personal archives. Please use fictional examples.
 

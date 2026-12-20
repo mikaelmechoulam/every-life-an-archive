@@ -4,6 +4,14 @@ Le dépôt, la conservation et la consultation peuvent relever du même outil ou
 
 [Du papier aux fichiers](numerisation.md) · [Exemple de métadonnées à l’APA](../01-bibliography/notes/apa.md) · [Témoignages de la Shoah et indexation des entretiens](../01-bibliography/notes/shoah.md)
 
+## Comment un signataire pourrait-il démontrer son engagement ?
+
+La [grille de vérification](../04-charter/checklist-fr.csv) reprend les huit articles. Le signataire indiquerait qui assure chaque fonction, avec quels moyens et comment il en contrôle le résultat. Une association peut par exemple vérifier une autorisation à l’accueil tandis que son prestataire gère l’accès à distance. Elle reste l’interlocutrice du déposant pour ces deux modes de consultation.
+
+**Cas de Jeanne.** Un registre indique le 15 janvier 2046. Le 14, un chercheur habilité demande les cahiers en salle et se voit refuser l’accès. Le 15, il les reçoit en salle. Le portail public continue de refuser la consultation. La réponse de la bénévole reste privée. Chaque résultat est à vérifier séparément.
+
+Pour un essai, utiliser des pièces fictives ou autorisées. Indiquer « vérifié », « écart constaté » ou « non testé ». Pour une prestation facultative absente, comme un écho de lecture, préciser « non proposé » et vérifier que le déposant en est informé. Une fonction confiée à un partenaire reste à tester. En cas d’écart, consigner le correctif et le résultat du nouvel essai. Garder les preuves et les grilles remplies hors du dépôt public.
+
 ## Des fonctions à confronter à la pratique
 
 | [Article](../04-charter/README.md) | Fonction à essayer | Vérification possible |

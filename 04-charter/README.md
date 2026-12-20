@@ -4,72 +4,138 @@
 
 [English](README.en.md) · [Relire sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter)
 
-Comme auteur ou dépositaire, quel engagement changeriez-vous ?
+Ce projet de charte s’adresse aux personnes qui confient un récit et aux organismes qui le conservent. « Nous » désigne l’association, le service d’archives ou le dépositaire privé qui choisirait de prendre ces engagements.
+
+Jeanne et ses cahiers sont fictifs. Son histoire illustre les choix à préciser par écrit pour chaque dépôt. Chaque organisme indiquerait les engagements qu’il peut tenir et les limites de son intervention.
 
 [Fiche de dépôt](fiche-de-depot.md) · [Contestation](contestation.md) · [Proposer une modification](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 
-## 1. Avant le dépôt
+## 1. Que va devenir mon récit si je vous le confie ?
 
-Préciser les critères, le coût, la durée de conservation et le contact. Offrir une autre voie de dépôt si un champ obligatoire exclut un témoin. Inviter l’auteur à distinguer le souvenir sincère de l’invention délibérée.
+Avant de vous décider, vous devez savoir ce que nous pouvons accueillir, pour combien de temps et à quel coût. Nous vous expliquons qui conservera les documents, qui répondra à vos questions et ce qui est prévu à la fin de la période convenue.
 
-**Métadonnées** — Critères de collecte, tarif, durée et contact.
+Si une date exacte ou une photo vous manque, nous cherchons avec vous une autre façon de décrire le récit. Nous vous remettons un reçu qui distingue les documents que vous nous avez confiés de ceux que nous avons accepté de conserver.
 
-**Test pratique** — Peut-on contribuer sans date précise ni photo ? Le reçu indique-t-il quand l’accord prend fin ?
+> **Les cahiers de Jeanne** — Jeanne apporte deux cahiers et des cartes postales. L’association accepte les cahiers. Elle lui rend les cartes en attendant de clarifier qui peut en autoriser le dépôt. Jeanne repart avec un reçu pour les deux cahiers.
 
-## 2. Contexte
+<details><summary>Métadonnées et test proposé</summary>
 
-Distinguer auteur et déposant, date de rédaction et époque racontée. Relier les versions du récit. Garder, si pertinent, l’appel et la version du formulaire. Attribuer séparément la légende d’origine et les descriptions ultérieures.
+**Métadonnées à conserver** — Critères de collecte, inventaire des pièces reçues et acceptées, durée, coût, échéance, solution à terme et coordonnées du service.
 
-**Métadonnées** — Auteur, déposant, cote, forme du récit, période de vie, thème, lieux, dates des faits, de rédaction et de dépôt, liens entre versions, question posée, version du formulaire et auteur de la légende.
+**Test proposé** — Retrouver sur le reçu ce qui a été accepté, le coût éventuel, la date du prochain contact et ce qui se passera à l’échéance.
 
-**Test pratique** — Peut-on retrouver la question posée et distinguer un journal de 1978 d’un souvenir de 1978 écrit en 2024 ?
+</details>
 
-## 3. Usages autorisés
+## 2. Comment garderez-vous le sens de ce que j’ai écrit ?
 
-Pour chaque pièce, préciser les publics, les dates et les canaux autorisés pour la lecture, la citation, la publication, la transcription et les usages de l’IA. La fin du secret ne vaut pas accord de mise en ligne.
+Vous pouvez nous dire ce que vous avez vécu, ce que l’on vous a raconté et ce que vous avez reconstitué. Nous gardons vos mots, y compris vos incertitudes. Si vous déposez le texte d’un proche, nous distinguons votre rôle du sien.
 
-**Métadonnées** — Pièce, usage, public, date et preuve du consentement.
+Nous séparons la période racontée, la date d’écriture et celle du dépôt. Nous relions les versions entre elles et conservons la question qui a suscité le récit, si elle existe. Chaque légende ou commentaire ajouté reste attribué à son auteur.
 
-**Test pratique** — Peut-on autoriser la lecture d’une lettre tout en réservant la décision de publication ?
+> **Les cahiers de Jeanne** — Jeanne écrit en 2024 qu’elle attendait le courrier à l’internat en 1978. Elle dépose ses cahiers en 2026. Un lecteur qui cherche des souvenirs de 1978 doit pouvoir comprendre que Jeanne les a écrits bien plus tard.
 
-## 4. Intimité
+<details><summary>Métadonnées et test proposé</summary>
 
-Convenir du nom public. Vérifier que les résultats de recherche, les légendes et les aperçus protègent l’auteur et les tiers cités.
+**Métadonnées à conserver** — Cote, auteur, déposant, forme du récit, période de vie, thèmes, lieux, dates et incertitudes, versions, appel à témoignages, version du formulaire et auteur de chaque description.
 
-**Métadonnées** — Pseudonyme, identité protégée et visibilité de chaque champ.
+**Test proposé** — Retrouver le récit par l’année 1978 puis par l’année 2024. Vérifier que la notice explique ce que chacune de ces dates désigne et distingue les mots de Jeanne des ajouts du service.
 
-**Test pratique** — Chercher le vrai nom dans le catalogue, les légendes et les noms de fichiers exportés.
+</details>
 
-## 5. Conservation
+## 3. Qui pourra me lire, et à partir de quand ?
 
-Lors de la numérisation, relier les images à l’original et vérifier la présence et l’ordre des pages. Contrôler l’intégrité des fichiers, tester la restauration d’une copie lisible et signaler toute perte au déposant.
+Vous pouvez souhaiter que votre récit soit conservé dès aujourd’hui et que sa lecture attende plusieurs années. Pour chaque document, nous écrivons avec vous qui peut le lire, à quelle date et où. Une autorisation de lecture en salle laisse la publication en ligne soumise à un accord distinct.
 
-**Métadonnées** — Cote source, date de numérisation, ordre des pages, liens entre images et transcription, format, empreinte, algorithme, emplacement des copies et historique des contrôles.
+Nous vous demandons aussi quels usages vous autorisez, comme citer un passage, transcrire le texte, l’indexer ou le faire résumer par une intelligence artificielle. En cas de doute sur un usage, nous le suspendons le temps de clarifier votre choix.
 
-**Test pratique** — Restaurer le récit depuis une seconde copie, vérifier son empreinte et l’écouter. Pour un cahier, vérifier les deux faces des feuillets insérés.
+> **Les cahiers de Jeanne** — Jeanne autorise une bénévole à lire les cahiers dès le dépôt. Les chercheurs habilités pourront les consulter en salle à partir du 15 janvier 2046. Jeanne refuse leur publication en ligne et tout traitement par IA.
 
-## 6. Écho de lecture
+<details><summary>Métadonnées et test proposé</summary>
 
-Préciser si un lecteur répondra, quand et à qui. Distinguer réaction et notice. Recueillir l’accord de diffusion de l’écho. Permettre au déposant de proposer une autre description et garder trace de la réponse.
+**Métadonnées à conserver** — Pièce et version concernées, usage, public, canal, point de départ du délai, date d’ouverture, fin éventuelle et accord daté.
 
-**Métadonnées** — Version lue, date de réponse, lecteur et destinataires autorisés.
+**Test proposé** — Avec un compte de chercheur, demander le journal le 14 puis le 15 janvier 2046. La lecture en salle devient possible le 15. L’accès public en ligne reste fermé.
 
-**Test pratique** — L’auteur peut-il contester la notice sans dévoiler la lettre privée du lecteur ?
+</details>
 
-## 7. Révision des consignes
+## 4. Comment protégerez-vous les personnes dont je parle ?
 
-Expliquer comment demander une restriction ou un retrait et qui pourra solliciter un réexamen après le décès de l’auteur.
+Nous convenons avec vous du nom à afficher et des passages qui pourraient exposer un proche. Un pseudonyme peut laisser deviner une identité si le titre, une adresse ou une photographie donnent d’autres indices.
 
-**Métadonnées** — Demandeur, qualité pour agir, périmètre, décision et date d’effet.
+Avant toute diffusion, nous examinons aussi les légendes, les noms de fichiers et les résultats de recherche. Si un passage pose problème, nous pouvons en différer la communication ou préparer une copie qui masque certains détails. Nous gardons la version reçue selon l’accord de dépôt.
 
-**Test pratique** — Restreindre une page. Son texte apparaît-il encore dans les extraits de recherche ?
+> **Les cahiers de Jeanne** — Jeanne choisit un pseudonyme. Le nom de son frère figure dans une marge et son propre nom apparaît dans le nom du fichier. Le service masque la mention dans la copie de consultation et renomme cette copie.
 
-## 8. Continuité
+<details><summary>Métadonnées et test proposé</summary>
 
-Préciser les solutions de reprise en cas de fermeture. Exporter périodiquement un échantillon représentatif et le faire réimporter par un autre organisme. Documenter la restitution et le respect des droits. Corriger les écarts et refaire le test.
+**Métadonnées à conserver** — Nom public, identité confidentielle, passages concernés, visibilité des champs, versions de consultation, motif et date de réexamen des restrictions.
 
-**Métadonnées** — Inventaire, empreintes, liens entre versions, droits, correspondance des champs et bilan de reprise.
+**Test proposé** — Ouvrir la copie avec les droits d’un lecteur et chercher les noms protégés. Examiner aussi la notice, le texte sous l’image, les aperçus et les fichiers téléchargeables.
 
-**Test pratique** — Après réimport, le nouveau dépositaire peut-il ouvrir le journal en salle à la date prévue tout en gardant l’écho confidentiel ?
+</details>
+
+## 5. Comment saurez-vous que mon récit reste lisible ?
+
+Nous décidons avec vous du sort des originaux papier. Si nous numérisons un cahier, nous comparons les images au papier pour repérer les pages oubliées, inversées ou illisibles. Nous conservons le lien entre le cahier, ses images et une éventuelle transcription.
+
+Nous gardons plusieurs copies numériques, vérifions qu’elles restent intactes et essayons régulièrement de les restaurer et de les ouvrir. Nous documentons les changements de format. Si une perte survient, nous vous indiquons ce qui manque et les démarches entreprises pour le récupérer.
+
+> **Les cahiers de Jeanne** — Une note au verso de la dernière page manque dans la première numérisation du journal de Jeanne. Le fichier s’ouvre parfaitement. C’est la comparaison avec le cahier qui révèle l’oubli et permet de refaire la prise de vue.
+
+<details><summary>Métadonnées et test proposé</summary>
+
+**Métadonnées à conserver** — Référence du papier, date de numérisation, ordre des pages, liens entre les versions, format, empreinte de contrôle et algorithme, emplacements des copies, conversions, contrôles et incidents.
+
+**Test proposé** — Comparer le cahier aux images, rectos et versos compris. Restaurer ensuite les fichiers depuis une seconde copie, contrôler leurs empreintes et vérifier que les pages sont lisibles.
+
+</details>
+
+## 6. Quelqu’un me répondra-t-il après m’avoir lu ?
+
+Si vous souhaitez une réponse, nous vous disons si nous pouvons la proposer, qui l’écrira et dans quel délai. Cette réponse personnelle, parfois appelée « écho de lecture », exprime ce qu’un lecteur a retenu de votre récit. La notice du catalogue sert à le retrouver.
+
+Nous convenons des destinataires de l’écho et demandons un accord distinct pour le publier. Le lecteur indique quelle version il a lue et si une IA l’a aidé. Vous pouvez proposer une correction de la notice ou une autre description. Nous vous expliquons la suite donnée à votre demande.
+
+> **Les cahiers de Jeanne** — La bénévole écrit à Jeanne que l’attente du courrier l’a touchée. Jeanne souhaite garder cette lettre pour elle. En 2046, les chercheurs pourront lire le journal, mais la lettre restera privée.
+
+<details><summary>Métadonnées et test proposé</summary>
+
+**Métadonnées à conserver** — Version lue, lecteur, date, nature de la lecture, aide éventuelle, destinataires, autorisation de diffusion et suite donnée aux propositions de correction.
+
+**Test proposé** — Vérifier que Jeanne peut recevoir sa lettre et faire corriger la notice sans rendre l’écho visible aux chercheurs, y compris dans les résultats de recherche.
+
+</details>
+
+## 7. Et si je change d’avis ou si un proche conteste un passage ?
+
+Nous vous indiquons comment demander une correction, une restriction ou un retrait. Au dépôt, nous précisons aussi qui pourra demander un réexamen après votre décès. Nous expliquons les limites de notre intervention, notamment pour les copies déjà diffusées.
+
+Un proche peut signaler un risque ou contester un souvenir. Nous examinons la demande, motivons notre décision et indiquons comment la faire réexaminer. Si une restriction est décidée, nous l’appliquons aussi aux copies et aux index que nous gérons. Une réponse jointe au récit garde son auteur et ses propres conditions d’accès.
+
+> **Les cahiers de Jeanne** — Le frère de Jeanne retrouve deux copies de lettres. Elles montrent que leur père a écrit, sans établir que Jeanne a reçu le courrier. L’association conserve l’observation du frère séparément, avec son accord. Jeanne garde ses mots sur l’attente qu’elle a vécue.
+
+<details><summary>Métadonnées et test proposé</summary>
+
+**Métadonnées à conserver** — Demandeur et rôle, passage, pièces apportées, décision, motif, date d’effet, copies concernées, personne chargée du réexamen et échéance.
+
+**Test proposé** — Restreindre un passage dans un dossier fictif. Vérifier qu’il disparaît aussi des extraits de recherche et qu’une personne habilitée peut retrouver la décision et son motif.
+
+</details>
+
+## 8. Que deviendra mon journal si votre organisme ferme ?
+
+Dès le dépôt, nous examinons avec vous les solutions possibles si nous devons cesser notre activité. Nous précisons à qui le récit pourrait être confié, sous quelles conditions, qui prendrait en charge les frais et ce que vous souhaitez si aucun organisme ne peut assurer la suite.
+
+Nous testons périodiquement la reprise avec un autre organisme sur un ensemble de documents fictifs ou autorisés. Il doit pouvoir restituer les récits et appliquer les consignes sur son propre système. Nous consignons les écarts, les corrigeons et recommençons le test. Un accès incertain reste suspendu.
+
+> **Les cahiers de Jeanne** — L’association ferme en 2031. Avant de rouvrir le fonds, le service qui reprend les cahiers de Jeanne vérifie que les chercheurs devront toujours attendre 2046 et que la lettre de la bénévole restera privée.
+
+<details><summary>Métadonnées et test proposé</summary>
+
+**Métadonnées à conserver** — Accord de transfert, organisme pressenti, frais et solution de repli, inventaire, empreintes, liens, droits, correspondance des champs, bilan de reprise et corrections.
+
+**Test proposé** — Faire réimporter un véritable export par un second service. Vérifier les fichiers, les dates et les permissions avec plusieurs comptes. Faire confirmer par écrit ce que le service peut reprendre et les points encore en suspens.
+
+</details>
 
 [Comment tester l’article 8](../06-experiments/transfert.md)

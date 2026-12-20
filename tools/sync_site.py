@@ -23,13 +23,13 @@ def fetch(folder, name):
         return response.read(4_000_000)
 
 
-def array(source, name):
+def array(source, name, count=8):
     # The current site uses arrays of four quoted strings per row.
     match = re.search(r"const\s+" + name + r"\s*=\s*(\[\s*\[.*?\]\s*\])", source, re.S)
     if not match:
         raise ValueError(f"Missing site data: {name}")
     rows = ast.literal_eval(match[1])
-    if len(rows) != 8 or any(len(row) != 4 or not all(
+    if len(rows) != count or any(len(row) != 4 or not all(
             isinstance(value, str) and value.strip() for value in row) for row in rows):
         raise ValueError(f"Review the structure and numbering of {name} before importing")
     return rows
@@ -64,6 +64,8 @@ def validate_kit(data):
 def render(folder):
     page = fetch(folder, "index.html").decode()
     clauses = array(page, "clauses")
+    situations = array(page, "situations")
+    introduction = array(page, "charterIntro", count=1)[0]
     checks = array(fetch(folder, "review.js").decode(), "checks")
     examples = initiatives(page)
     if f'href="{KIT}"' not in page:
@@ -79,18 +81,22 @@ def render(folder):
         refs = tr("examples.en.md", "exemples.md")
         note = "<!-- Generated from the project site by tools/sync_site.py -->"
         heading = tr("A draft charter for personal stories", "Projet de charte pour les récits de vie")
-        intro = tr("Which promise would you change, as a writer or a custodian?",
-                   "Comme auteur ou dépositaire, quel engagement changeriez-vous ?")
+        offset = 2 * lang
+        intro = introduction[offset:offset+2]
         nav = tr("[Français](README.md) · [Review on the website]", "[English](README.en.md) · [Relire sur le site]")
         links = tr("[Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change]",
                    "[Fiche de dépôt](fiche-de-depot.md) · [Contestation](contestation.md) · [Proposer une modification]")
-        parts = [note, "# " + heading, nav + f"({SITE}#charter)", intro, links + f"({ISSUES})"]
-        offset = 2 * lang
+        parts = [note, "# " + heading, nav + f"({SITE}#charter)", *intro, links + f"({ISSUES})"]
         for n, (clause, check) in enumerate(zip(clauses, checks), 1):
             title, text = clause[offset:offset+2]
             fields, test = check[offset:offset+2]
-            parts.extend([f"## {n}. {title}", text, "**" + tr("Metadata", "Métadonnées") + "** — " + fields,
-                          "**" + tr("Practical test", "Test pratique") + "** — " + test])
+            details, story = situations[n-1][offset:offset+2]
+            parts.extend([f"## {n}. {title}", text, details,
+                          "> **" + tr("Jeanne’s notebooks", "Les cahiers de Jeanne") + "** — " + story,
+                          "<details><summary>" + tr("What to record and how to check it", "Métadonnées et test proposé") + "</summary>",
+                          "**" + tr("Metadata to keep", "Métadonnées à conserver") + "** — " + fields,
+                          "**" + tr("Suggested test", "Test proposé") + "** — " + test,
+                          "</details>"])
         parts.append(tr("[How to try article 8](../06-experiments/transfert.md)",
                         "[Comment tester l’article 8](../06-experiments/transfert.md)"))
         files["04-charter/" + charter] = ("\n\n".join(parts) + "\n").encode()

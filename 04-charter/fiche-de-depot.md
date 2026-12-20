@@ -2,12 +2,22 @@
 
 *Modèle de discussion à remplir avec le déposant. Conserver les exemplaires renseignés dans le dossier confidentiel du service. Le dépôt GitHub accueille uniquement le modèle vierge et les exemples fictifs.*
 
+## Avant de confier votre récit
+
+Préciser la mission, le tarif éventuel, la durée de conservation, la date de réexamen et le service qui répondra aux demandes. Proposer une autre voie si un champ obligatoire empêche le dépôt.
+
+**Engagement de sincérité à discuter**
+
+> « Je raconte de bonne foi ce dont je me souviens. Je distingue, autant que possible, ce que j’ai vécu, ce que l’on m’a rapporté et ce que j’ai reconstitué. Je signale les passages inventés et l’aide éventuelle d’une IA. Si je dépose le récit d’un tiers, j’indique d’où je le tiens et ce que j’y ai changé. »
+
 ## Le récit
 
 | Question | Réponse à consigner |
 | --- | --- |
 | Quel document confiez-vous ? | Titre de travail, identifiant, liste des fichiers ou cahiers, version, langue, ordre de lecture |
 | Qui l’a écrit ? Qui nous le remet ? | Auteur, déposant, lien entre eux, origine du document, mandat éventuel |
+| Quel appel vous a donné envie de répondre ? | Question posée, version du formulaire et date de l’appel, le cas échéant |
+| Qui a décrit le document ? | Légende originale, description ultérieure, auteur et visibilité de chacune |
 | Quelles dates faut-il distinguer ? | Période racontée, rédaction, révisions et dépôt |
 | Comment le texte a-t-il été préparé ? | Témoignage direct, souvenirs rapportés, reconstitution, fiction signalée, transcription, aide humaine ou IA |
 | Comment souhaitez-vous être désigné ? | Nom, pseudonyme, anonymat, formulation autorisée dans le catalogue |
@@ -24,7 +34,10 @@ Recopier ce tableau pour le journal, ses annexes, un écho ou une réponse. Chaq
 | Conserver et réaliser les copies de sauvegarde | | | |
 | Convertir le fichier pour qu’il reste lisible | | | |
 | Décrire son existence dans un catalogue | | | |
-| Lire le contenu intégral | | | |
+| Consulter sur place | | | |
+| Lire à distance dans un espace privé | | | |
+| Citer un passage | | | |
+| Transcrire le récit | | | |
 | Rédiger et adresser un écho privé | | | |
 | Publier l’écho ou un extrait | | | |
 | Publier le document intégral | | | |
@@ -32,7 +45,7 @@ Recopier ce tableau pour le journal, ses annexes, un écho ou une réponse. Chaq
 | Transcrire, résumer ou aider à rédiger avec une IA, par usage précisé | | | |
 | Confier la conservation à un service successeur | | | |
 
-Pour une ouverture différée, inscrire la première date de consultation autorisée, le fuseau et, si nécessaire, l’heure. Pour un événement futur, préciser qui en établira la survenue. Si l’échéance est incertaine, indiquer qui pourra trancher.
+Pour une ouverture différée de plusieurs mois ou années, consigner le point de départ, la durée, la consigne originale et la règle de calcul. Inscrire la première date de consultation autorisée, le fuseau et, si nécessaire, l’heure. Pour un événement futur, préciser qui en établira la survenue. Si l’échéance est incertaine, indiquer qui pourra trancher.
 
 ## Ce que vous attendez de la lecture
 
@@ -46,6 +59,8 @@ Pour une ouverture différée, inscrire la première date de consultation autori
 | --- | --- |
 | Qui contacter pour compléter le récit, demander une restriction ou contester un passage ? | |
 | Qui examinera la demande si le premier interlocuteur n’est plus disponible ? | |
+| Qui pourra demander une révision après le décès de l’auteur ? | |
+| Comment signaler une perte et à quel contact ? | |
 | Quel organisme peut reprendre le fonds, avec quels moyens et quelles obligations ? | |
 | Si aucun relais n’accepte ces conditions, quelle issue a été convenue ? | |
 | Quelle date de réexamen retenir ? Comment informer le déposant ou le contact désigné ? | |

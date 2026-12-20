@@ -1,6 +1,23 @@
-# Que doit comprendre le prochain dépositaire ?
+# Quelles fonctions faut-il pour tenir les engagements de la charte ?
 
-Une association peut remettre un journal intact et perdre la consigne qui en réservait la lecture. Pour qu’une autre équipe puisse prendre le relais, elle doit retrouver les pièces, leur histoire et les décisions qui s’appliquent à chacune.
+Le dépôt, la conservation et la consultation peuvent relever du même outil ou de services distincts. Si le portail ferme, les originaux, les décisions et les liens doivent rester exploitables. Un contrôle d’intégrité peut avoir lieu pendant une période de secret sans autoriser la lecture du récit.
+
+## Des fonctions à confronter à la pratique
+
+| [Article](../04-charter/README.md) | Fonction à essayer | Vérification possible |
+| --- | --- | --- |
+| 1 · Avant le dépôt | Accepter un récit sans date exacte et délivrer un reçu | Le déposant retrouve la durée, le coût et un contact. |
+| 2 · Contexte | Relier la version, l’appel et les descriptions attribuées | Le lecteur distingue l’époque racontée de la date de rédaction. |
+| 3 · Usages autorisés | Filtrer par pièce, action, public, date et canal | La lecture en salle peut être permise sans publication. |
+| 4 · Intimité | Séparer identité protégée et nom public | Le nom réel reste absent des aperçus et noms de diffusion. |
+| 5 · Conservation | Contrôler et restaurer une copie, tracer les migrations et les pertes | Une copie restaurée est intègre et lisible. |
+| 6 · Écho de lecture | Lier l’écho à la version lue avec des droits propres | Une correction de notice ne rend pas l’écho public. |
+| 7 · Révision des consignes | Dater les décisions et actualiser les index et copies diffusées | Un extrait retiré disparaît aussi des résultats de recherche. |
+| 8 · Continuité | Exporter puis réimporter chez un autre organisme | Le [bilan de reprise](../06-experiments/transfert.md) distingue les contrôles réussis, échoués et non exécutés. |
+
+## Exemple d’ouverture différée
+
+Dans le [simulateur du site](https://every-life-an-archive.socialblackbird.chatgpt.site/#access), une habitante dépose son journal le 1er mars 2027. Avec un délai de dix-huit mois, la consultation en salle reste fermée le 31 août 2028 et devient possible le 1er septembre 2028. La publication sur Internet reste refusée. Les délais en mois sont une proposition de l’exercice. La [note sur l’APA](../01-bibliography/notes/apa.md) présente séparément les pratiques documentées.
 
 ## Du versement à la consultation
 

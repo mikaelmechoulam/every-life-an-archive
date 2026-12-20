@@ -1,6 +1,6 @@
 # Et si le récit est faux ?
 
-On examine le point contesté à la lumière des sources, sans donner de note de vérité au récit.
+On examine le point contesté à la lumière des sources, sans donner de note de vérité au récit. La charte proposée écarte aussi le jugement de moralité sur l’auteur. Un lecteur peut décrire son malaise dans un écho signé. Cette réaction lui appartient et reste distincte de la notice. Une décision de restriction doit préciser quel risque la diffusion ferait courir et à qui.
 
 ## Un souvenir écrit en 2024 · Cas fictif
 

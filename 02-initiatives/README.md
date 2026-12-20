@@ -1,5 +1,7 @@
 # Qui fait quoi pour un récit de vie ?
 
+[Douze exemples du site](exemples.md) · [Examples in English](examples.en.md) · [Un annuaire à envisager](reseau.md)
+
 Une personne souhaite confier son journal à quelqu’un qui le lira. Elle aimerait que des chercheurs puissent le consulter dans vingt ans. Elle ne veut pas le mettre en ligne. À quelle porte frapper ?
 
 Les initiatives ci-dessous documentent différentes étapes de ce parcours. Les sources indiquent le périmètre et la date de chaque observation. Ce tableau ne présume aucun partenariat avec le projet.

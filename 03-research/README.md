@@ -1,5 +1,7 @@
 # Le premier lecteur change-t-il le fonds ?
 
+[Qui fait l’archive ? Derrida, Kuny et Dornik](participation.md) · [Échos de lecture et IA](echos-de-lecture-et-ia.md) · [Charte](../04-charter/README.md)
+
 Un premier lecteur peut changer ce qui sera conservé. En répondant à une personne qui lui confie un journal, il peut susciter une précision, retrouver la trace d’un autre cahier ou donner envie de déposer un récit plus intime. Si cette relation enrichit le fonds, il importe de savoir ce qui en subsiste quand l’association passe le relais.
 
 ## Un indice dans les archives autobiographiques

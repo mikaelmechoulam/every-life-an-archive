@@ -1,5 +1,7 @@
 # Le journal, l’écho et les deux lettres
 
+[Mémoire des quartiers et carte sonore](quartier.md) · [Essai de transfert et kit ZIP](transfert.md)
+
 *Cas fictif à discuter. Les personnages, leurs propos et les conditions d’accès sont imaginaires.*
 
 Une autrice confie le récit de ses années d’internat à une petite association. Elle souhaite qu’un bénévole lui réponde. Elle permet aussi aux chercheurs habilités de consulter le journal à partir du 15 janvier 2046. Cinq ans après le dépôt, l’association cesse son activité. Un autre service prend le relais.

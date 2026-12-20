@@ -6,6 +6,8 @@ La sélection initiale du 13 décembre 2026 réunit la conférence de Philippe L
 
 La recherche initiale en français et en anglais a porté sur les archives personnelles, les récits de vie, les archives associatives et les échos de lecture. Certaines notices s’appuient sur le résumé publié. Les questions proposées à la fin de chaque rubrique sont des pistes du projet. Les clés entre parenthèses renvoient au fichier BibTeX.
 
+En complément des 41 notices, la [lecture croisée de Derrida, Kuny et Dornik](../03-research/participation.md) interroge le choix des récits et de leurs descriptions. Les [douze exemples du site](../02-initiatives/exemples.md) renvoient directement aux organismes cités.
+
 ## Six fiches de lecture
 
 | Point de départ | Ce que la lecture permet de discuter |

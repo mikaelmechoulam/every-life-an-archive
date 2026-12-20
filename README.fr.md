@@ -1,33 +1,34 @@
 # Every Life, an Archive
 
-[English](README.md) · [Bibliographie](01-bibliography/README.md) · [Charte de dépôt](04-charter/README.md) · [Piste iPRES 2027](08-publications/README.md)
+[English](README.md) · [Site du projet](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Les huit articles](04-charter/README.md) · [Participer](CONTRIBUTING.md)
 
-Une femme confie son journal à une association. Elle souhaite qu’un bénévole le lise et lui réponde en privé. Dans vingt ans, elle autorise les chercheurs à consulter le journal. Cinq ans après le dépôt, l’association ferme.
+**Comment préserver les récits de vies ordinaires en respectant les choix de celles et ceux qui les confient ?**
 
-**Qui pourra encore tenir les engagements pris envers elle ?**
+Une femme confie son journal à une association. Elle souhaite qu’un bénévole lui réponde en privé dès maintenant et que les chercheurs puissent le lire dans vingt ans. Cinq ans plus tard, l’association ferme. Qui pourra encore tenir cette promesse ?
 
-Every Life, an Archive est un projet de recherche indépendant sur la préservation des mémoires individuelles. Il s’intéresse à ce qui pousse une personne à confier son histoire, à ce que lui apporte un premier lecteur et à ce qu’une autre institution doit savoir pour prendre le relais.
+Je m’appelle Mikael Mechoulam. Après plus de vingt ans dans la préservation numérique, je propose à titre personnel aux auteurs, aux associations, aux services d’archives et aux dépositaires privés de comparer leurs pratiques. J’aimerais que nous puissions rédiger ensemble une charte qui dise clairement à chacun ce qu’il peut attendre en confiant son récit.
 
-## Trois façons d’entrer dans le sujet
+## Quel article changeriez-vous ?
 
-- **Par un récit.** Dans [le cas du journal](06-experiments/README.md), un frère retrouve deux copies de lettres. Que peut-on en conclure et qui pourra lire sa réponse ?
-- **Par les travaux existants.** Lire [Philippe Lejeune](01-bibliography/notes/lejeune.md) sur le désir d’être lu, [Amelie Rakar](01-bibliography/notes/rakar.md) et [Wolfram Dornik](01-bibliography/notes/dornik.md) sur la collecte municipale, puis [le livre blanc d’EternesiA](01-bibliography/notes/eternesia.md) sur la succession des dépositaires.
-- **Par une décision concrète.** La [fiche de dépôt](04-charter/fiche-de-depot.md) permet de convenir séparément de la conservation, de la lecture, de la publication, des usages de l’IA et d’une éventuelle transmission.
+La [charte](04-charter/README.md) est une ébauche. Chaque article associe un engagement, les informations à garder et une manière de le vérifier. Par exemple, une salle de lecture peut ouvrir un journal à une date convenue tout en gardant privé l’écho adressé à l’autrice. Comment le vérifier dans le catalogue et les résultats de recherche ?
 
-## Les documents de travail
+[Proposer une modification publique](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) ou [relire la charte sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) et télécharger ses remarques. Le site et ce dépôt ne recueillent pas de récits personnels. Utilisez des exemples fictifs.
 
-| Rubrique | Question abordée |
+## Quatre pistes de travail
+
+| Question | Documents de travail |
 | --- | --- |
-| [01 · Bibliographie](01-bibliography/README.md) | Que disent les 41 références réunies dans le [catalogue BibTeX](01-bibliography/references.bib) ? |
-| [02 · Initiatives](02-initiatives/README.md) | Comment les associations, les villes et les services mutualisés se partagent-ils les responsabilités ? |
-| [03 · Recherche](03-research/README.md) | Le premier lecteur change-t-il le fonds ? Que représente un [écho de lecture à l’ère de l’IA](03-research/echos-de-lecture-et-ia.md) ? |
-| [04 · Charte](04-charter/README.md) | Que peut-on promettre à l’auteur et comment traiter [un désaccord sur un souvenir](04-charter/contestation.md) ? |
-| [05 · Cadre technique](05-technical-framework/README.md) | Quelles informations sur les versions, les décisions et les liens faut-il transmettre avec les fichiers ? |
-| [06 · Cas fictif](06-experiments/README.md) | Qui peut consulter chacune des quatre pièces d’un même dossier ? |
-| [07 · Entretiens](07-interviews/README.md) | Quelles questions poser à une association ou à un service d’archives, en français et en anglais ? |
-| [08 · Publications](08-publications/README.md) | Quelle contribution proposer à iPRES 2027 ? |
-| [09 · Feuille de route](09-roadmap/README.md) | Sur quels points recueillir des retours avant de réviser la charte ? |
+| Que peut promettre un dépositaire, pour combien de temps et à quel coût ? | [Charte](04-charter/README.md), [fiche de dépôt](04-charter/fiche-de-depot.md) et [contestation](04-charter/contestation.md) |
+| De quelles fonctions et métadonnées a-t-il besoin au dépôt, pendant la conservation et lors de la consultation ? | [Exigences techniques et accès différé](05-technical-framework/README.md) |
+| Un réseau existant pourrait-il orienter les auteurs et partager des outils ? | [Projet d’annuaire et gouvernance](02-initiatives/reseau.md) |
+| Un autre organisme saurait-il appliquer les mêmes consignes après un transfert ? | [Protocole et kit d’essai fictif](06-experiments/transfert.md) |
 
-## Périmètre du dépôt public
+## Sur quoi s’appuyer ?
 
-La charte et la note pour iPRES sont des propositions de travail. Les initiatives citées gardent leur indépendance et leurs publications restent accessibles auprès des sources d’origine. Les journaux réels, la correspondance privée et les notes nominatives d’entretien restent hors de ce dépôt, y compris dans les discussions publiques.
+- [Douze exemples existants](02-initiatives/exemples.md) et [comparaison de pratiques](02-initiatives/README.md). Les organismes cités servent de références. Leur mention n’implique ni partenariat ni soutien.
+- [Bibliographie et fiches de lecture](01-bibliography/README.md), [Derrida, Kuny et Dornik](03-research/participation.md). Qui peut contribuer et qui écrit la légende ?
+- [Mémoire des quartiers](06-experiments/quartier.md), [journal contesté](06-experiments/README.md), [rôle du premier lecteur](03-research/README.md) et [échos assistés par IA](03-research/echos-de-lecture-et-ia.md).
+
+## Et ensuite ?
+
+Comparer des formulaires à l’aide du [guide d’entretien](07-interviews/README.md), envisager [un atelier à iPRES 2027](08-publications/README.md), puis explorer un essai à petite échelle avec des volontaires. La [feuille de route](09-roadmap/README.md) précise les questions ouvertes.

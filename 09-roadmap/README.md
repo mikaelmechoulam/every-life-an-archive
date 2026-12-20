@@ -1,24 +1,25 @@
 # Feuille de route
 
-**Prochaine étape proposée** — Faire lire le [cas du journal](../06-experiments/README.md) à une personne qui accueille les déposants et à une personne qui reprend des fonds. Leur demander quelle information leur manquerait pour répondre à l’autrice.
+[Participer sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#participate) · [Contribuer sur GitHub](../CONTRIBUTING.md)
 
-## Les documents disponibles
+## 1. Comparer les formulaires de dépôt
 
-- [La bibliographie commentée et les six fiches](../01-bibliography/README.md) permettent de situer les travaux déjà publiés.
-- [La charte et la fiche de dépôt](../04-charter/README.md) donnent une première formulation aux choix de l’auteur.
-- [La proposition pour iPRES](../08-publications/README.md) relie ces choix au changement de dépositaire.
+Commencer par des formulaires vierges publics. Pour chaque clause de la [charte](../04-charter/README.md), repérer ce que la personne peut choisir et ce que le service s’engage à faire. Une information absente du formulaire peut figurer ailleurs. La signaler comme une question ouverte et chercher la procédure correspondante.
 
-## Les décisions à préparer
+| Source et date | Article | Ce que le formulaire dit | Ce qu’il faut demander |
+| --- | --- | --- | --- |
+| [Guide de l’APA](../01-bibliography/notes/apa.md) | 3 · Usages autorisés | La mise au secret suspend notamment la lecture et l’écho. | Un accord distinct pourrait-il prévoir un écho privé immédiat et une consultation scientifique différée ? |
 
-| Priorité | Questions à instruire | Trace utile pour la suite |
-| --- | --- | --- |
-| 1. Partir d’un cas réel autorisé | Que demande le déposant ? Quelle réponse lui est réellement apportée ? | Une description relue par l’interlocuteur, avec le périmètre de réutilisation convenu. |
-| 2. Comparer les documents | Où sont inscrites la date d’ouverture, la visibilité de l’écho et la possibilité d’un transfert ? | Une grille qui distingue pratique documentée, déclaration et point inconnu. |
-| 3. Réviser la charte | Quelles obligations une petite association peut-elle tenir avec ses moyens ? Qui peut l’aider ? | Une version datée, les motifs des changements et les désaccords qui subsistent. |
-| 4. Cadrer la publication | Quel résultat pourra être défendu à partir des sources et des échanges autorisés ? | Une question principale, une méthode et des limites explicites. |
+Le [guide d’entretien](../07-interviews/README.md) permet de confronter ces observations à la pratique. Pour chaque suggestion, noter la formulation, la difficulté, les moyens nécessaires et le test proposé. Garder les échanges confidentiels hors du dépôt.
 
-## Deux sujets à garder distincts
+## 2. Envisager un atelier à iPRES 2027
 
-La première lecture peut-elle enrichir un fonds ? Que doit conserver une institution pour reprendre les engagements de l’association ? Le premier sujet demande de suivre des parcours de dépôt. Le second peut déjà être discuté à partir de formulaires et de cas fictifs. La [note pour iPRES](../08-publications/README.md) privilégie actuellement le second et s’appuie sur le premier pour expliquer l’importance des échos.
+La [piste d’atelier](../08-publications/README.md) consiste à retravailler les engagements avec des personnes concernées. Repérer les désaccords, les fonctions et les métadonnées nécessaires, puis demander quels services d’un [réseau](../02-initiatives/reseau.md) mériteraient un premier essai. La proposition reste à construire.
+
+## 3. Essayer à petite échelle avec des volontaires
+
+Tester une fiche de dépôt fictive, la restauration d’une copie et une consultation différée. Si deux services le souhaitent, faire un [essai d’export et de réimport](../06-experiments/transfert.md). Consigner ce qui fonctionne, les coûts en temps et les écarts. Réviser l’article concerné si la promesse dépasse ce que les équipes peuvent tenir.
+
+Le kit est disponible. La publication d’un résultat dépendra de la réalisation de l’essai et de l’accord des participants.
 
 [Retour au projet](../README.fr.md)

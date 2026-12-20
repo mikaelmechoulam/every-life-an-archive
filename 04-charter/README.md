@@ -1,39 +1,75 @@
-# Charte de dépôt des récits de vie
+<!-- Generated from the project site by tools/sync_site.py -->
 
-*Proposition de travail pour les associations et services d’archives. Chaque structure pourra l’adapter à ses moyens, à sa mission et au droit applicable.*
+# Projet de charte pour les récits de vie
 
-Une [fiche de choix](fiche-de-depot.md) précise les engagements pris pour chaque dépôt. Une [procédure de contestation](contestation.md) décrit le traitement des désaccords.
+[English](README.en.md) · [Relire sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter)
 
-## Engagement proposé au déposant
+Comme auteur ou dépositaire, quel engagement changeriez-vous ?
 
-> « Je raconte de bonne foi ce dont je me souviens. Je distingue, autant que possible, ce que j’ai vécu, ce que l’on m’a rapporté et ce que j’ai reconstitué. Je signale les passages inventés et l’aide éventuelle d’une IA. Si je dépose le récit d’un tiers, j’indique d’où je le tiens et ce que j’y ai changé. »
+[Fiche de dépôt](fiche-de-depot.md) · [Contestation](contestation.md) · [Proposer une modification](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 
-## 1. Accueillir les récits selon des critères publiés
+## 1. Avant le dépôt
 
-L’association examine le lien avec sa mission. Elle accepte les pseudonymes et les souvenirs sans justificatif. Elle explique un refus et propose, si possible, un autre lieu de dépôt.
+Préciser les critères, le coût, la durée de conservation et le contact. Offrir une autre voie de dépôt si un champ obligatoire exclut un témoin. Inviter l’auteur à distinguer le souvenir sincère de l’invention délibérée.
 
-## 2. Dire ce que l’on sait de l’origine
+**Métadonnées** — Critères de collecte, tarif, durée et contact.
 
-La fiche distingue l’auteur du déposant. Elle date séparément les événements, la rédaction et le dépôt. Le service décrit les sources et les retouches, remet un reçu, contrôle l’intégrité du fichier reçu et garde la trace des transformations.
+**Test pratique** — Peut-on contribuer sans date précise ni photo ? Le reçu indique-t-il quand l’accord prend fin ?
 
-## 3. Choisir les usages séparément
+## 2. Contexte
 
-La fiche indique qui peut conserver, lire, rédiger un écho, publier, indexer ou résumer par IA, et à partir de quand. Tout nouvel usage requiert un accord. Pour chaque écho, le service précise qui a lu le récit et si une IA a participé à la rédaction.
+Distinguer auteur et déposant, date de rédaction et époque racontée. Relier les versions du récit. Garder, si pertinent, l’appel et la version du formulaire. Attribuer séparément la légende d’origine et les descriptions ultérieures.
 
-## 4. Protéger les personnes citées
+**Métadonnées** — Auteur, déposant, dates des faits et de rédaction, liens entre versions, question posée, version du formulaire et auteur de la légende.
 
-Avant toute diffusion, un référent examine les passages sensibles, y compris dans les titres, résumés et résultats de recherche. Il peut restreindre la consultation, différer la publication ou proposer une copie où les noms sont masqués.
+**Test pratique** — Peut-on retrouver la question posée et distinguer un journal de 1978 d’un souvenir de 1978 écrit en 2024 ?
 
-## 5. Permettre une correction ou une réponse
+## 3. Usages autorisés
 
-Un contact est prévu pour les demandes de correction, de restriction ou de retrait. Le désaccord d’un proche déclenche un examen sans entraîner de retrait automatique. Le service peut joindre une réponse datée et signée, avec ses propres règles d’accès.
+Pour chaque pièce, préciser les publics, les dates et les canaux autorisés pour la lecture, la citation, la publication, la transcription et les usages de l’IA. La fin du secret ne vaut pas accord de mise en ligne.
 
-## 6. Organiser la succession dès le dépôt
+**Métadonnées** — Pièce, usage, public, date et preuve du consentement.
 
-L’accord désigne un relais, précise qui financera la reprise et indique quoi faire en cas d’échec. Le successeur reçoit le récit, les versions, les restrictions et les contestations. Il teste les accès avant toute réouverture et signale les écarts.
+**Test pratique** — Peut-on autoriser la lecture d’une lettre tout en réservant la décision de publication ?
 
-## Un exemple de choix
+## 4. Intimité
 
-L’autrice autorise la conservation du journal. Elle réserve la lecture à un bénévole désigné et souhaite recevoir son écho en privé. Elle exclut toute publication et tout traitement par IA.
+Convenir du nom public. Vérifier que les résultats de recherche, les légendes et les aperçus protègent l’auteur et les tiers cités.
 
-Pour situer la notion de sincérité, voir la [question 2 du guide de dépôt de l’APA](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf). Les propositions formulées ici engagent uniquement leurs auteurs.
+**Métadonnées** — Pseudonyme, identité protégée et visibilité de chaque champ.
+
+**Test pratique** — Chercher le vrai nom dans le catalogue, les légendes et les noms de fichiers exportés.
+
+## 5. Conservation
+
+Contrôler l’intégrité des fichiers, tester la restauration d’une copie lisible et signaler toute perte au déposant.
+
+**Métadonnées** — Format, empreinte, algorithme, emplacement des copies et historique des contrôles.
+
+**Test pratique** — Restaurer le récit depuis une seconde copie, vérifier son empreinte et l’écouter.
+
+## 6. Écho de lecture
+
+Préciser si un lecteur répondra, quand et à qui. Distinguer réaction et notice. Recueillir l’accord de diffusion de l’écho. Permettre au déposant de proposer une autre description et garder trace de la réponse.
+
+**Métadonnées** — Version lue, date de réponse, lecteur et destinataires autorisés.
+
+**Test pratique** — L’auteur peut-il contester la notice sans dévoiler la lettre privée du lecteur ?
+
+## 7. Révision des consignes
+
+Expliquer comment demander une restriction ou un retrait et qui pourra solliciter un réexamen après le décès de l’auteur.
+
+**Métadonnées** — Demandeur, qualité pour agir, périmètre, décision et date d’effet.
+
+**Test pratique** — Restreindre une page. Son texte apparaît-il encore dans les extraits de recherche ?
+
+## 8. Continuité
+
+Préciser les solutions de reprise en cas de fermeture. Exporter périodiquement un échantillon représentatif et le faire réimporter par un autre organisme. Documenter la restitution et le respect des droits. Corriger les écarts et refaire le test.
+
+**Métadonnées** — Inventaire, empreintes, liens entre versions, droits, correspondance des champs et bilan de reprise.
+
+**Test pratique** — Après réimport, le nouveau dépositaire peut-il ouvrir le journal en salle à la date prévue tout en gardant l’écho confidentiel ?
+
+[Comment tester l’article 8](../06-experiments/transfert.md)

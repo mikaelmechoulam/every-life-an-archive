@@ -1,35 +1,34 @@
 # Every Life, an Archive
 
-[Lire en français](README.fr.md) · [Reading notes](01-bibliography/README.md) · [Working abstract in English](08-publications/README.md#working-title-and-abstract)
+[Français](README.fr.md) · [Project website](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Eight draft articles](04-charter/README.en.md) · [Contribute](CONTRIBUTING.md)
 
-A woman gives her diary to a local association. She wants a volunteer to read it and write back privately. In twenty years, researchers may read the diary. Five years later, the association closes.
+**How can we preserve ordinary people’s stories on their own terms?**
 
-**Who can still keep the promises made to her?**
+A woman gives her diary to a local association. She wants a volunteer to read it and write back privately now. In twenty years, researchers may read the diary. Five years later, the association closes. Who can still keep the promises made to her?
 
-Every Life, an Archive is an independent research project on the long-term preservation of personal memories. It brings together people’s reasons for sharing their stories, the work of those who read and collect them, and the practical responsibilities of the next custodian.
+I’m Mikael Mechoulam. I’ve worked in digital preservation for more than twenty years. In a personal capacity, I’m inviting writers, community groups, public archives and private custodians to compare how they look after personal stories. I hope we can draft a charter together so that writers know what to expect when they entrust someone with a story.
+
+## Which article would you change?
+
+The [draft charter](04-charter/README.en.md) pairs each commitment with metadata and a practical test. For instance, a reading room may open the diary on the agreed date while keeping the volunteer’s response private. How would you check what the catalogue and search results reveal?
+
+[Suggest a change publicly](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) or [review the draft on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) and download your notes. Neither the website nor this repository accepts personal archives. Please use fictional examples.
+
+## Four questions to explore
+
+| Question | Working material |
+| --- | --- |
+| What can a custodian promise, for how long and at what cost? | [Draft charter](04-charter/README.en.md), [deposit form](04-charter/fiche-de-depot.md) and [disputed accounts](04-charter/contestation.md) |
+| What functions and metadata support deposit, preservation and access? | [Technical requirements and delayed access](05-technical-framework/README.md) |
+| Could an existing network help writers find a custodian and share tools? | [Directory and governance proposal](02-initiatives/reseau.md) |
+| Could another organisation honour the same choices after a transfer? | [Test protocol](06-experiments/transfert.md) and [fictional test kit with an English guide](06-experiments/transfer-v1.zip) |
 
 ## Where to start
 
-- [Read the fictional diary case](06-experiments/README.md). A relative finds copies of two letters. What changes in the catalogue, and who should see the reply?
-- [Explore the literature](01-bibliography/README.md). The collection includes work by Philippe Lejeune, Amelie Rakar and Wolfram Dornik, and the EternesiA white paper by Serge Maitrejean and Dominique Pon.
-- [Open the draft deposit form](04-charter/fiche-de-depot.md). A writer can make separate choices about preservation, reading, publication, AI use and transfer to another custodian.
+- [Twelve examples from existing work](02-initiatives/examples.en.md) and [a comparison of collecting practices](02-initiatives/README.md). These organisations are cited for reference. No affiliation or endorsement is implied.
+- [Reading notes and bibliography](01-bibliography/README.md) and [Derrida, Kuny and Dornik](03-research/participation.md). Who gets to contribute and who writes the caption?
+- [Neighbourhood memories](06-experiments/quartier.md), [a disputed diary](06-experiments/README.md), [the first reader’s role](03-research/README.md) and [AI-assisted responses](03-research/echos-de-lecture-et-ia.md).
 
-## Project guide
+## Next steps
 
-The working documents are mainly in French. The interview prompts are bilingual and the paper outline includes an English abstract.
-
-| Section | Contents |
-| --- | --- |
-| [01 · Bibliography](01-bibliography/README.md) | Annotated sources, six reading notes and a [BibTeX catalogue](01-bibliography/references.bib) |
-| [02 · Initiatives](02-initiatives/README.md) | How associations, municipal archives and shared services receive personal records |
-| [03 · Research](03-research/README.md) | The first reader’s role, later donations and [AI-assisted responses](03-research/echos-de-lecture-et-ia.md) |
-| [04 · Charter](04-charter/README.md) | Draft commitments, a deposit form and a process for [disputed accounts](04-charter/contestation.md) |
-| [05 · Technical framework](05-technical-framework/README.md) | Versions, provenance, decisions and relationships that a successor needs to understand |
-| [06 · Case study](06-experiments/README.md) | A fictional diary and three related records with different access conditions |
-| [07 · Interviews](07-interviews/README.md) | A public question guide in French and English |
-| [08 · Publications](08-publications/README.md) | A possible contribution to iPRES 2027 |
-| [09 · Roadmap](09-roadmap/README.md) | Open decisions and next research questions |
-
-## Scope of this public repository
-
-The charter and paper outline are working proposals. References to other initiatives describe their published work and imply no endorsement or affiliation. Publications are linked at their source. Please keep personal records, confidential correspondence and identifiable interview material out of this public repository, including its issues and discussions.
+The first step is to compare deposit forms using the [bilingual interview guide](07-interviews/README.md). A [possible iPRES 2027 workshop](08-publications/README.md#working-title-and-abstract) and a small trial with volunteers could follow. See the [roadmap](09-roadmap/README.md). Most background notes are in French.

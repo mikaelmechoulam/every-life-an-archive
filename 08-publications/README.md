@@ -1,31 +1,34 @@
-# Piste de communication pour iPRES 2027
+# Projet d’atelier pour iPRES 2027
 
-*Note d’intention. Le projet est au stade de la formulation des questions. Aucune soumission, participation institutionnelle ou conclusion empirique n’est annoncée.*
+[Working title and abstract](#working-title-and-abstract) · [Exercice sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#workshop)
 
-## Quand un journal change de dépositaire, que deviennent les engagements pris envers son auteur ?
+Cette piste d’atelier reste à discuter. Aucune soumission, acceptation ou participation institutionnelle n’est annoncée.
 
-Une association reçoit un journal, répond à l’autrice et garde cette réponse confidentielle. Un proche apporte une précision qu’il souhaite réserver à un référent. Des années plus tard, le fonds change de mains. Le nouveau service peut disposer de tous les fichiers et ignorer quel texte le bénévole avait lu, qui pouvait consulter la réponse et à quelle date le journal devait être ouvert aux chercheurs.
+## Que peut promettre un dépositaire de récits de vie ?
 
-L’article envisagé étudierait comment préserver ces décisions et ces relations lors d’un changement de dépositaire.
+Une ancienne élève accepte que sa carte postale soit visible en ligne sous pseudonyme. Elle réserve le récit sonore à ses petits-enfants. Si le catalogue affiche le nom du fichier audio, peut-on retrouver son identité ?
 
-## Trois sources pour construire la comparaison
+Cet exercice fictif permettrait aux personnes qui écrivent, recueillent ou conservent des récits de confronter la [charte](../04-charter/README.md) à leurs pratiques. Une petite association pourrait par exemple expliquer quelles vérifications elle sait effectuer seule et lesquelles elle devrait partager.
 
-1. [Les écrits autobiographiques et les échos](../01-bibliography/notes/apa.md) éclairent ce que la première lecture peut ajouter au fonds.
-2. [La collecte municipale](../01-bibliography/notes/rakar.md) et [l’expérience irlandaise](../01-bibliography/notes/dri.md) permettent de situer les responsabilités au moment du versement.
-3. [Le livre blanc EternesiA](../01-bibliography/notes/eternesia.md) propose un modèle de succession dont on peut discuter les conditions pratiques.
+## Déroulement à discuter
 
-## Méthode envisagée
+1. **Comparer deux appels à témoignages.** Deux groupes partent de la même carte et échangent leurs formulaires. Peut-on répondre sans photo, sans date précise ou sans accord de publication ? [Essayer trois formulations](https://every-life-an-archive.socialblackbird.chatgpt.site/#prompts).
+2. **Réécrire un engagement.** Choisir l’un des huit articles. Préciser le bénéficiaire, la durée de l’engagement, la personne responsable et les limites que le déposant doit connaître.
+3. **Passer de la promesse au contrôle.** Associer à la formulation une fonction, des métadonnées et un test. Dans l’exemple de la carte, chercher le nom réel dans la notice, l’aperçu, les fichiers téléchargeables et les résultats de recherche.
+4. **Décider de ce qu’il serait utile de partager.** Comparer le coût et l’intérêt d’un annuaire, d’un formulaire réutilisable et d’essais entre organismes. Qui les maintiendrait ? Quel travail restera local ?
 
-Comparer, pour une même situation fictive, ce que les formulaires publics permettent de préciser et ce qu’un archiviste aurait besoin de savoir lors de la reprise. Distinguer une information absente du formulaire, une décision documentée ailleurs et une pratique confirmée par un interlocuteur. Traiter séparément les situations où l’auteur ne veut pas être lu.
+Une séance pourrait produire un tableau de propositions et de désaccords. L’essai réel de réimport entre deux systèmes relève d’un [pilote ultérieur](../06-experiments/transfert.md).
 
-La contribution visée serait une fiche de dépôt commentée et une description des informations à transmettre. Les cas fictifs illustrent des difficultés possibles. Ils ne mesurent ni la fréquence des pertes de contexte ni l’efficacité des services étudiés.
+| Article | Formulation proposée | Fonction et métadonnées | Vérification | Question ouverte |
+| --- | --- | --- | --- | --- |
+| 4 · Intimité | Le catalogue ne révèle que le pseudonyme choisi. | Générer un nom de diffusion distinct du nom original. Conserver séparément le nom public et l’identité protégée. | Télécharger la carte en visiteur et inspecter le nom du fichier. | Qui valide la copie avant diffusion ? |
 
 ## Working title and abstract
 
-**What follows a diary when it changes hands? Preserving commitments to writers across archival transfers**
+**Every Life, an Archive — What can custodians of personal stories promise?**
 
-A writer entrusts a diary to a local association, receives a private reading response and allows researchers to consult the diary after twenty years. When the association closes, the next custodian needs to know which version was read, who may see the response and when the diary can be opened.
+A former pupil agrees to share a postcard under a pseudonym. Only her grandchildren may hear the recording that goes with it. Could a catalogue reveal her name through the audio filename?
 
-We propose to compare how community groups and archives document these commitments. A fictional collection brings together the diary, a reader’s response, a relative’s challenge and a supporting record. The comparison asks which decisions a successor can reconstruct from deposit forms, which depend on institutional knowledge and which remain uncertain. The intended contribution is a practical description of what must travel with the files so that a new custodian can honour the writer’s choices while protecting other contributors.
+This proposed workshop invites writers, community groups, archivists and preservation practitioners to review eight draft commitments. Participants would compare calls for contributions, revise a clause and identify the metadata, system behaviour and practical test needed to honour it. They would also consider what a small organisation could reasonably do alone and which tools an existing network might share. The intended outcome is a set of proposed revisions, example tests and unresolved questions for further discussion.
 
-[Trame d’entretien](../07-interviews/README.md) · [Fiche de dépôt](../04-charter/fiche-de-depot.md) · [Feuille de route](../09-roadmap/README.md)
+[Guide d’entretien](../07-interviews/README.md) · [Fiche de dépôt](../04-charter/fiche-de-depot.md) · [Feuille de route](../09-roadmap/README.md)

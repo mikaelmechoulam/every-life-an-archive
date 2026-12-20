@@ -1,5 +1,7 @@
 # Préserver les mémoires individuelles
 
+Pour les démarches actuelles, consulter les [questions et réponses de l’APA](https://autobio-asso.fr/sites/apa/files/documents-uploaded/APA_Questions_Re%CC%81ponses.pdf). Les PDF de Philippe Lejeune (2005) et de Bernard Massip (2022) sont référencés à leur adresse historique sur sitapa.org. La [page de ressources de l’APA](https://autobio-asso.fr/ressources-sur-lautobiographie) situe le texte de Lejeune.
+
 **50 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
 
 La sélection initiale du 13 décembre 2026 réunit la conférence de Philippe Lejeune et 27 publications commentées. Les 13 compléments du 19 décembre portent sur la collecte, la succession des dépositaires, les conditions d’accès et la description des objets numériques.
@@ -284,7 +286,7 @@ Fenlon et coll. · 2025 · Quatre études de cas
 | [Citizen Archive Platform](https://www.grazmuseum.at/stadtarchiv/citizen-archive-platform/) (`GrazCAP`) | Archives de Graz. Distinguer le projet européen du portail local utilisé depuis février 2026. |
 | [Bridging Communities and Archives. Preserving digital Documents with the Citizen Archive Platform](https://zenodo.org/records/19618075) (`Rakar2025Poster`) | Rakar. Poster distinct de la communication courte, présenté à la même conférence. |
 | [Community Archive Scheme 2026. Application Form](https://dri.ie/app/uploads/2025/08/DRI-Community-Archive-Scheme-Application-Form-2026.pdf) (`DRIScheme2026`) | Formulaire irlandais pour 2026. Vérifier la condition de libre accès à la question 4. |
-| [Déposer un document autobiographique à l’APA](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf) (`APADepot2018`) | APA. Déclaration de sincérité, délais de lecture, écho et consultation dans le guide mis à jour en 2018. |
+| [Déposer un document autobiographique à l’APA](https://autobio-asso.fr/sites/apa/files/documents-uploaded/Deposer1.pdf) (`APADepot2018`) | APA. Déclaration de sincérité, délais de lecture, écho et consultation dans le guide mis à jour en 2018. |
 | [Authenticity](https://dictionary.archivists.org/entry/authenticity.html) (`SAAAuthenticity`) | Society of American Archivists. Repère terminologique pour aborder la provenance d’un récit contesté. |
 | [Archiving Oral History: Manual of Best Practices](https://oralhistory.org/archives-principles-and-best-practices-complete-manual/) (`OHA2019`) | Oral History Association. Conditions de collecte et usages ultérieurs des témoignages oraux. |
 | [Reference Model for an Open Archival Information System (OAIS)](https://ccsds.org/Pubs/650x0m3.pdf) (`OAIS2024`) | CCSDS. Distinguer ce que le producteur remet, ce que le service conserve et ce qu’il communique. |

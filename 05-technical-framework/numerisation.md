@@ -28,4 +28,4 @@ Restaurer les fichiers et leurs relations depuis une seconde copie. Vérifier le
 
 L’autorisation de numériser, la consultation en salle et la publication en ligne sont trois décisions à consigner séparément. La numérisation ne décide pas du sort de l’original papier.
 
-[Cadre technique](README.md) · [Fiche de dépôt](../04-charter/fiche-de-depot.md) · [Exemple sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#paper)
+[Cadre technique](README.md) · [Fiche de dépôt](../04-charter/fiche-de-depot.md) · [Exemple sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#paper)

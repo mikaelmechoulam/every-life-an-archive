@@ -4,6 +4,8 @@ Le dépôt, la conservation et la consultation peuvent relever du même outil ou
 
 [Du papier aux fichiers](numerisation.md) · [Exemple de métadonnées à l’APA](../01-bibliography/notes/apa.md) · [Témoignages de la Shoah et indexation des entretiens](../01-bibliography/notes/shoah.md)
 
+[Commencer à deux et mutualiser les contrôles](../04-charter/guide.fr.md) · [Repères juridiques](https://every-life-an-archive.socialblackbird.chatgpt.site/rights.html)
+
 ## Comment un signataire pourrait-il démontrer son engagement ?
 
 La [grille de vérification](../04-charter/checklist-fr.csv) reprend les huit articles. Le signataire indiquerait qui assure chaque fonction, avec quels moyens et comment il en contrôle le résultat. Une association peut par exemple vérifier une autorisation à l’accueil tandis que son prestataire gère l’accès à distance. Elle reste l’interlocutrice du déposant pour ces deux modes de consultation.
@@ -27,7 +29,7 @@ Pour un essai, utiliser des pièces fictives ou autorisées. Indiquer « vérifi
 
 ## Exemple d’ouverture différée
 
-Dans le [simulateur du site](https://every-life-an-archive.socialblackbird.chatgpt.site/#access), une habitante dépose son journal le 1er mars 2027. Avec un délai de dix-huit mois, la consultation en salle reste fermée le 31 août 2028 et devient possible le 1er septembre 2028. La publication sur Internet reste refusée. Les délais en mois sont une proposition de l’exercice. La [note sur l’APA](../01-bibliography/notes/apa.md) présente séparément les pratiques documentées.
+Dans le [simulateur du site](https://every-life-an-archive.socialblackbird.chatgpt.site/practice.html#access), une habitante dépose son journal le 1er mars 2027. Avec un délai de dix-huit mois, la consultation en salle reste fermée le 31 août 2028 et devient possible le 1er septembre 2028. La publication sur Internet reste refusée. Les délais en mois sont une proposition de l’exercice. La [note sur l’APA](../01-bibliography/notes/apa.md) présente séparément les pratiques documentées.
 
 ## Du versement à la consultation
 

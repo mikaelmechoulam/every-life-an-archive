@@ -2,7 +2,9 @@
 
 # Projet de charte pour les récits de vie
 
-[English](README.en.md) · [Relire sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter)
+[English](README.en.md) · [Relire sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html)
+
+[Mettre la charte en pratique](guide.fr.md)
 
 Ce projet de charte s’adresse aux personnes qui confient un récit et aux organismes qui le conservent. « Nous » désigne l’association, le service d’archives ou le dépositaire privé qui choisirait de prendre ces engagements.
 
@@ -10,9 +12,9 @@ Jeanne et ses cahiers sont fictifs. Son histoire illustre les choix à préciser
 
 ## À quoi engagerait la signature ?
 
-Nous assumons la responsabilité des fonctions nécessaires pour respecter chaque accord de dépôt. Nous pouvons les assurer nous-mêmes ou avec un partenaire, par une procédure humaine, un logiciel ou les deux. Nous vous précisons qui fait quoi et restons votre interlocuteur.
+La signature serait un engagement volontaire, sans valeur de certification. Nous assumons la responsabilité des fonctions nécessaires pour respecter chaque accord de dépôt. Nous pouvons les assurer nous-mêmes ou avec un partenaire, par une procédure humaine, un logiciel ou les deux. Nous vous précisons qui fait quoi et restons votre interlocuteur.
 
-Avant d’accepter un dépôt, nous précisons ce que nous pouvons assurer et les limites du service. Nous vérifions chaque engagement, consignons le résultat et corrigeons les écarts. Si une promesse est compromise, nous vous prévenons et cherchons avec vous une solution.
+Avant d’accepter un dépôt, nous précisons ce que nous pouvons assurer et les limites du service. Nous vérifions chaque engagement par un essai adapté au service, consignons le résultat et corrigeons les écarts. Si une promesse est compromise, nous vous prévenons et cherchons avec vous une solution.
 
 [Grille de vérification du signataire](checklist-fr.csv) · [Fiche de dépôt](fiche-de-depot.md) · [Contestation](contestation.md) · [Proposer une modification](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 

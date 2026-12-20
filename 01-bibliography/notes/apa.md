@@ -26,7 +26,7 @@ Les critères suivants proviennent du formulaire de recherche de l’APA. Ce son
 
 **Couverture des notices.** L’écran indique juillet 2024 pour le début d’application des critères supplémentaires de lieu et de date. L’APA prévoit d’étendre progressivement cette indexation aux documents antérieurs. On pourrait distinguer une date inconnue, une date encore à saisir et une date dont la diffusion est restreinte. L’interface publique ne devrait pas révéler l’existence d’une pièce secrète.
 
-**Exemple fictif.** Une femme décrit en 1998 ses étés de 1954 à Albi. Sa fille remet le cahier en 2025. Les filtres inspirés de l’APA portent sur les faits et la rédaction. La recherche par année de dépôt est une proposition du projet. [Essayer les trois recherches](https://every-life-an-archive.socialblackbird.chatgpt.site/#apa).
+**Exemple fictif.** Une femme décrit en 1998 ses étés de 1954 à Albi. Sa fille remet le cahier en 2025. Les filtres inspirés de l’APA portent sur les faits et la rédaction. La recherche par année de dépôt est une proposition du projet. [Essayer les trois recherches](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#apa).
 
 ## Le papier reste au cœur des dépôts
 
@@ -46,7 +46,7 @@ Rattacher l’écho à la version effectivement lue. Dater sa rédaction, sa dis
 
 ## Sources et portée
 
-- APA, [*Déposer un document autobiographique à l’APA*](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf), questions 2, 7, 15 et 16. Procédure décrite par l’association.
+- APA, [*Déposer un document autobiographique à l’APA*](https://autobio-asso.fr/sites/apa/files/documents-uploaded/Deposer1.pdf), questions 2, 7, 15 et 16. Procédure décrite par l’association.
 - Bernard Massip, [*Plongée dans le fonds de l’APA*](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/11.%20Fonds%20de%20l%27APA%20pre%CC%81sentation%20ge%CC%81ne%CC%81rale-Massip.pdf), 2022. Bilan interne du fonds.
 - Francine Meurice, [*Le travail de lecture des groupes de lecteurs des archives belges du patrimoine autobiographique*](https://ojs.uclouvain.be/index.php/Mnemosyne/fr/article/download/12033/10063/20973), 2009. Lecture comparée de manuscrits.
 - Francine Meurice et Marc Quaghebeur, [*Constellations d’archives et transmission du patrimoine autobiographique*](https://archives.aml-cfwb.be/ressources/public/MLPA/00212/0007/MLPA%2000212-0007.pdf), 2017, p. 5 à 8. Parcours d’une déposante dans un autre contexte associatif.

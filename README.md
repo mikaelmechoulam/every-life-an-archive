@@ -8,11 +8,15 @@ A woman gives her diary to a local association. She wants a volunteer to read it
 
 I’m Mikael Mechoulam. I’ve worked in digital preservation for more than twenty years. In a personal capacity, I’m inviting writers, community groups, public archives and private custodians to compare how they look after personal stories. I hope we can draft a charter together so that writers know what to expect when they entrust someone with a story.
 
+## Where to start
+
+Two volunteers can try out the reading rules with a fictional register. The [practical guide](04-charter/guide.en.md) covers safeguards from the first deposit, technical checks to share, rights to consider and fallback arrangements if a custodian closes. Signing would be voluntary and would confer no certification.
+
 ## Which article would you change?
 
 The [draft charter](04-charter/README.en.md) describes what a signatory must be able to do, how to test it and what evidence to keep. A [checklist](04-charter/checklist-en.csv) helps each organisation record who provides the function and track corrective action. For instance, a reading room may open the diary on the agreed date while keeping the volunteer’s response private. How would you check what the catalogue and search results reveal?
 
-[Suggest a change publicly](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) or [review the draft on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) and download your notes. Neither the website nor this repository accepts personal archives. Please use fictional examples.
+[Suggest a change publicly](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) or [review the draft on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#charter) and download your notes. Neither the website nor this repository accepts personal archives. Please use fictional examples.
 
 ## Four questions to explore
 
@@ -25,7 +29,7 @@ The [draft charter](04-charter/README.en.md) describes what a signatory must be 
 
 ## Where to start
 
-- [APA catalogue metadata](https://every-life-an-archive.socialblackbird.chatgpt.site/#apa), [digitising a notebook](https://every-life-an-archive.socialblackbird.chatgpt.site/#paper) and [Holocaust testimony collections](https://every-life-an-archive.socialblackbird.chatgpt.site/#shoah).
+- [APA catalogue metadata](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#apa), [digitising a notebook](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#paper) and [Holocaust testimony collections](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#shoah).
 
 - [Twelve examples from existing work](02-initiatives/examples.en.md) and [a comparison of collecting practices](02-initiatives/README.md). These organisations are cited for reference. No affiliation or endorsement is implied.
 - [Reading notes and bibliography](01-bibliography/README.md) and [Derrida, Kuny and Dornik](03-research/participation.md). Who gets to contribute and who writes the caption?

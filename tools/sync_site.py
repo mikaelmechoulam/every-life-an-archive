@@ -62,16 +62,36 @@ def validate_kit(data):
             raise ValueError("Review the new kit before importing")
 
 
+def guide_sections(guides, language):
+    for page, anchor, count in guides:
+        match = re.search(r'<section\b[^>]*id="' + anchor + r'">(.*?)</section>', page, re.S)
+        if not match:
+            raise ValueError(f"Missing section: {anchor}")
+        blocks = re.findall(r'<(h2|h3|p|a)\b([^>]*?) data-fr="([^"]+)">([^<]+)</\1>', match[1])
+        if sum(tag == "h3" for tag, *_ in blocks) != count or len(blocks) != match[1].count("data-fr=") - 1:
+            raise ValueError(f"Check the layout and translations of {anchor}")
+        for tag, attrs, fr, en in blocks:
+            label = html.unescape((en, fr)[language])
+            if tag == "a":
+                url = html.unescape(re.search(r'href="(https://[^"]+)"', attrs)[1])
+                yield f"[{label}]({url})"
+            else:
+                yield {"h2": "## ", "h3": "### ", "p": ""}[tag] + label
+
+
 def render(folder):
-    page = fetch(folder, "index.html").decode()
+    page = fetch(folder, "charter.html").decode()
     clauses = array(page, "clauses")
     situations = array(page, "situations")
     functions = array(page, "capabilities")
     terms = array(page, "commitments", count=1)[0]
     introduction = array(page, "charterIntro", count=1)[0]
     checks = array(fetch(folder, "review.js").decode(), "checks")
-    examples = initiatives(page)
-    if f'href="{KIT}"' not in page:
+    examples = initiatives(fetch(folder, "resources.html").decode())
+    practice = fetch(folder, "practice.html").decode()
+    guides = [(practice, "start", 3), (fetch(folder, "rights.html").decode(), "law", 4),
+              (fetch(folder, "network.html").decode(), "governance", 4)]
+    if f'href="{KIT}"' not in practice:
         raise ValueError("Check the kit version")
     kit = fetch(folder, KIT)
     validate_kit(kit)
@@ -83,6 +103,14 @@ def render(folder):
         charter = tr("README.en.md", "README.md")
         refs = tr("examples.en.md", "exemples.md")
         note = "<!-- Generated from the project site by tools/sync_site.py -->"
+        guide = tr("guide.en.md", "guide.fr.md")
+        guide_title = tr("Putting the draft charter into practice", "Mettre la charte en pratique")
+        guide_nav = tr("[Français](guide.fr.md) · [Draft charter](README.en.md)",
+                       "[English](guide.en.md) · [Projet de charte](README.md)")
+        guide_status = tr("Proposals for discussion. No host organisation has been appointed.",
+                          "Pistes de discussion. Aucun organisme hôte du réseau n’a été désigné.")
+        content = [note, "# " + guide_title, guide_nav, guide_status, *guide_sections(guides, lang)]
+        files["04-charter/" + guide] = ("\n\n".join(content) + "\n").encode()
         heading = tr("A draft charter for personal stories", "Projet de charte pour les récits de vie")
         offset = 2 * lang
         intro = introduction[offset:offset+2]
@@ -95,7 +123,7 @@ def render(folder):
         writer.writerow(tr(
             ["Article", "Question", "Function to provide", "Suggested test", "Example of evidence", "Metadata", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
             ["Article", "Question", "Fonction à assurer", "Test proposé", "Exemple de preuve", "Métadonnées", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
-        parts = [note, "# " + heading, nav + f"({SITE}#charter)", *intro,
+        parts = [note, "# " + heading, nav + f"({SITE}charter.html)", f"[{guide_title}]({guide})", *intro,
                  tr("## What would signing mean?", "## À quoi engagerait la signature ?"),
                  *terms[offset:offset+2],
                  tr("[Signatory checklist]", "[Grille de vérification du signataire]") + f"({sheet}) · " + links + f"({ISSUES})"]
@@ -119,7 +147,7 @@ def render(folder):
                         "[Comment tester l’article 8](../06-experiments/transfert.md)"))
         files["04-charter/" + charter] = ("\n\n".join(parts) + "\n").encode()
         parts = [note, tr("# Learning from existing work", "# Partir de l’existant"),
-                 tr("[Français](exemples.md) · [Website]", "[English](examples.en.md) · [Site]") + f"({SITE}#initiatives)",
+                 tr("[Français](exemples.md) · [Website]", "[English](examples.en.md) · [Site]") + f"({SITE}resources.html#initiatives)",
                  tr("These organisations are cited for reference. No affiliation or endorsement is implied.",
                     "Ces organismes sont cités à titre documentaire. Leur présence ici n’implique ni partenariat ni soutien au projet.")]
         for question, items in examples:
@@ -144,7 +172,7 @@ def main():
             changed.append(name)
             if options.write:
                 path.write_bytes(content)
-    print("\n".join(changed) if changed else "Charter, examples and test kit match.")
+    print("\n".join(changed) if changed else "Charter, guides, examples and test kit match.")
     return int(bool(changed) and not options.write)
 
 

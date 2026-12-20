@@ -2,13 +2,13 @@
 
 # Learning from existing work
 
-[Français](exemples.md) · [Website](https://every-life-an-archive.socialblackbird.chatgpt.site/#initiatives)
+[Français](exemples.md) · [Website](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#initiatives)
 
 These organisations are cited for reference. No affiliation or endorsement is implied.
 
 ## How do we invite people to tell their stories?
 
-- [Association pour l’autobiographie (APA)](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf) — Its deposit guide describes the reader’s response and the option of keeping a text sealed for a chosen period.
+- [Association pour l’autobiographie (APA)](https://autobio-asso.fr/sites/apa/files/documents-uploaded/APA_Questions_Re%CC%81ponses.pdf) — Its deposit guide describes the reader’s response and the option of keeping a text sealed for a chosen period.
 
 - [British Library · National Life Stories](https://www.bl.uk/about/projects/national-life-stories) — In-depth interviews follow a person’s life over time. How can we preserve the sequence of a long interview?
 

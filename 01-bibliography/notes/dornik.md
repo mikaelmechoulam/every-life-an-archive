@@ -2,6 +2,8 @@
 
 Wolfram Dornik, [*Who Preserves Our Digital Lives? Community Data and the Future of Archiving*](https://ladada.arxivers.com/who-preserves-our-digital-lives-community-data-and-the-future-of-archiving/), La DaDa, 18 novembre 2026. Ce bilan décrit deux ans de collecte dans le projet Dialog City, à Graz et Aschaffenburg.
 
+À lire aussi, du même auteur, [*How to stop the Digital Dark Ages?*](https://doi.org/10.54356/MA/UKMR3794), dans *Moderna arhivistika*. Les chiffres ci-dessous proviennent du billet de La DaDa.
+
 ## Ce que comptent les deux villes
 
 Les ateliers et les premiers échanges ont montré que les habitants avaient besoin d’exemples. À Graz, les appels ont porté entre autres sur le football, les lieux disparus et l’histoire des femmes. À Aschaffenburg, une collecte a porté sur les souvenirs d’été.

@@ -1,6 +1,6 @@
 # Projet d’atelier pour iPRES 2027
 
-[Working title and abstract](#working-title-and-abstract) · [Exercice sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#workshop)
+[Working title and abstract](#working-title-and-abstract) · [Exercice sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/contribute.html#workshop)
 
 Cette piste d’atelier reste à discuter. Aucune soumission, acceptation ou participation institutionnelle n’est annoncée.
 
@@ -12,7 +12,7 @@ Cet exercice fictif permettrait aux personnes qui écrivent, recueillent ou cons
 
 ## Déroulement à discuter
 
-1. **Comparer deux appels à témoignages.** Deux groupes partent de la même carte et échangent leurs formulaires. Peut-on répondre sans photo, sans date précise ou sans accord de publication ? [Essayer trois formulations](https://every-life-an-archive.socialblackbird.chatgpt.site/#prompts).
+1. **Comparer deux appels à témoignages.** Deux groupes partent de la même carte et échangent leurs formulaires. Peut-on répondre sans photo, sans date précise ou sans accord de publication ? [Essayer trois formulations](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#prompts).
 2. **Réécrire un engagement.** Choisir l’un des huit articles. Préciser le bénéficiaire, la durée de l’engagement, la personne responsable et les limites que le déposant doit connaître.
 3. **Passer de la promesse au contrôle.** Associer à la formulation une fonction, des métadonnées et un test. Dans l’exemple de la carte, chercher le nom réel dans la notice, l’aperçu, les fichiers téléchargeables et les résultats de recherche.
 4. **Décider de ce qu’il serait utile de partager.** Comparer le coût et l’intérêt d’un annuaire, d’un formulaire réutilisable et d’essais entre organismes. Qui les maintiendrait ? Quel travail restera local ?

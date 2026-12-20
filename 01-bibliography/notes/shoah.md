@@ -23,4 +23,4 @@ Le tableau propose des questions de conception. Chaque institution a ses propres
 
 Une restriction d’accès doit pouvoir s’appliquer aux copies et à l’index. Un service peut conserver le lien entre un extrait et son entretien d’origine tout en limitant la consultation de celui-ci.
 
-[Sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#shoah) · [Charte](../../04-charter/README.md) · [Métadonnées de l’APA](apa.md)
+[Sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#shoah) · [Charte](../../04-charter/README.md) · [Métadonnées de l’APA](apa.md)

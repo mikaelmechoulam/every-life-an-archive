@@ -1,6 +1,6 @@
 # Article 8 · Un autre organisme pourrait-il prendre le relais ?
 
-[Kit fictif v1 · ZIP](transfer-v1.zip) · [Protocole sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#transfer) · [Charte](../04-charter/README.md)
+[Kit fictif v1 · ZIP](transfer-v1.zip) · [Protocole sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/practice.html#transfer) · [Charte](../04-charter/README.md)
 
 Le ZIP contient quatre originaux fictifs, un inventaire interne, les empreintes, deux guides et deux grilles de neuf contrôles en français et en anglais. Le fonds de cet essai est distinct du [journal d’internat](README.md) et de la [carte avec récit audio](quartier.md).
 

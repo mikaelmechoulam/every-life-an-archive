@@ -27,4 +27,4 @@ Une personne qui étudie les élections municipales pourrait désormais retrouve
 
 **Question pour l’atelier.** Si un plan municipal publié indépendamment confirme ensuite que l’école servait de bureau de vote, comment garder cette information consultable en respectant le retrait du témoignage ? Il faut pouvoir retrouver la source de chaque affirmation.
 
-[Voir la carte et la discussion sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#klein) · [La charte](../../04-charter/README.md) · [Qui fait l’archive ?](../../03-research/participation.md)
+[Voir la carte et la discussion sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#klein) · [La charte](../../04-charter/README.md) · [Qui fait l’archive ?](../../03-research/participation.md)

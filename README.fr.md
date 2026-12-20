@@ -8,11 +8,15 @@ Une femme confie son journal à une association. Elle souhaite qu’un bénévol
 
 Je m’appelle Mikael Mechoulam. Après plus de vingt ans dans la préservation numérique, je propose à titre personnel aux auteurs, aux associations, aux services d’archives et aux dépositaires privés de comparer leurs pratiques. J’aimerais que nous puissions rédiger ensemble une charte qui dise clairement à chacun ce qu’il peut attendre en confiant son récit.
 
+## Par où commencer ?
+
+Une association peut essayer les règles de lecture avec deux bénévoles et un registre fictif. Le [guide pratique](04-charter/guide.fr.md) précise les précautions à prendre dès le premier dépôt, les contrôles à mutualiser, les droits à vérifier et les recours envisageables si un dépositaire ferme. La signature envisagée est volontaire et n’a pas valeur de certification.
+
 ## Quel article changeriez-vous ?
 
 La [charte](04-charter/README.md) est une ébauche. Chaque article indique ce que le signataire doit pouvoir faire, comment le vérifier et quelle preuve garder. Une [grille de vérification](04-charter/checklist-fr.csv) permet à chaque organisme de préciser qui assure la fonction et de suivre les corrections. Par exemple, une salle de lecture peut ouvrir un journal à une date convenue tout en gardant privé l’écho adressé à l’autrice. Comment le vérifier dans le catalogue et les résultats de recherche ?
 
-[Proposer une modification publique](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) ou [relire la charte sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter) et télécharger ses remarques. Le site et ce dépôt ne recueillent pas de récits personnels. Utilisez des exemples fictifs.
+[Proposer une modification publique](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose) ou [relire la charte sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#charter) et télécharger ses remarques. Le site et ce dépôt ne recueillent pas de récits personnels. Utilisez des exemples fictifs.
 
 ## Quatre pistes de travail
 

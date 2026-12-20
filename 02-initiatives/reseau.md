@@ -1,6 +1,6 @@
 # À qui confier mon journal ?
 
-[La question sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#network) · [Comparer des pratiques](README.md) · [Lire la note sur EternesiA](../01-bibliography/notes/eternesia.md)
+[La question sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/network.html#network) · [Comparer des pratiques](README.md) · [Lire la note sur EternesiA](../01-bibliography/notes/eternesia.md)
 
 Une autrice cherche un service qui accepte les pseudonymes, puisse lui répondre en privé et garde son texte vingt ans avant toute consultation par un chercheur. Les archives de sa ville recueillent uniquement des récits sur l’histoire locale. Où l’orienter ?
 
@@ -19,7 +19,7 @@ Un annuaire pourrait aider une association à répondre même quand le récit so
 
 ## Qui s’en occuperait ?
 
-Un réseau volontaire pourrait héberger l’annuaire. Chaque structure vérifierait sa fiche une fois par an. Des représentants des déposants pourraient relever les formulations ambiguës. Une mention « à confirmer » signalerait une fiche ancienne. Une déclaration de l’organisme et un résultat de test documenté seraient identifiés séparément.
+Le [guide pratique](../04-charter/guide.fr.md#un-recours-en-cas-de-difficulté) décrit une hypothèse de gouvernance. Un secrétariat maintiendrait les fiches et deux pairs examineraient un engagement sur un cas fictif. Un comité indépendant pourrait suspendre une fiche après médiation, avec possibilité de réexamen. Le dépositaire resterait responsable de la solution de repli prévue avec le déposant. Aucun hôte n’est désigné.
 
 ## Pourquoi y consacrer du temps ?
 

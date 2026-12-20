@@ -1,6 +1,6 @@
 # Feuille de route
 
-[Participer sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#participate) · [Contribuer sur GitHub](../CONTRIBUTING.md)
+[Participer sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/contribute.html#participate) · [Contribuer sur GitHub](../CONTRIBUTING.md)
 
 ## 1. Comparer les formulaires de dépôt
 

@@ -1,6 +1,6 @@
 # Quand le quartier change
 
-[Cas fictifs sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/#places) · [Qui fait l’archive ?](../03-research/participation.md)
+[Cas fictifs sur le site](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#places) · [Qui fait l’archive ?](../03-research/participation.md)
 
 ## Le portail disparu
 

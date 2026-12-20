@@ -22,4 +22,4 @@ L’IA permet de dissocier ces deux fonctions. On pourrait conserver, décrire e
 
 Pour la préservation numérique, cette distinction invite à conserver avec l’écho une trace de la façon dont il a été produit. Dans cinquante ans, on pourrait ainsi étudier à la fois un récit de vie et la manière dont ses contemporains l’ont accueilli.
 
-[APA, *Déposer un document autobiographique à l’APA*, question 15, p. 4](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf#page=4)
+[APA, *Déposer un document autobiographique à l’APA*, question 15, p. 4](https://autobio-asso.fr/sites/apa/files/documents-uploaded/Deposer1.pdf#page=4)

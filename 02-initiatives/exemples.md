@@ -2,13 +2,13 @@
 
 # Partir de l’existant
 
-[English](examples.en.md) · [Site](https://every-life-an-archive.socialblackbird.chatgpt.site/#initiatives)
+[English](examples.en.md) · [Site](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#initiatives)
 
 Ces organismes sont cités à titre documentaire. Leur présence ici n’implique ni partenariat ni soutien au projet.
 
 ## Comment recueillir un récit de vie ?
 
-- [Association pour l’autobiographie et le patrimoine autobiographique (APA)](https://autobiographie.sitapa.org/sites/apa/files/documents-uploaded/Deposer1.pdf) — Son guide du dépôt explique l’écho de lecture et les possibilités de mise au secret d’un texte.
+- [Association pour l’autobiographie et le patrimoine autobiographique (APA)](https://autobio-asso.fr/sites/apa/files/documents-uploaded/APA_Questions_Re%CC%81ponses.pdf) — Son guide du dépôt explique l’écho de lecture et les possibilités de mise au secret d’un texte.
 
 - [British Library · National Life Stories](https://www.bl.uk/about/projects/national-life-stories) — Les entretiens approfondis retracent des parcours de vie. Comment préserver le fil d’un entretien en plusieurs séances ?
 

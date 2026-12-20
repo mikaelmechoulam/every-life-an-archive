@@ -2,7 +2,9 @@
 
 # A draft charter for personal stories
 
-[Français](README.md) · [Review on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/#charter)
+[Français](README.md) · [Review on the website](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html)
+
+[Putting the draft charter into practice](guide.en.md)
 
 This draft is for people who entrust someone with a story and for the organisations that look after it. “We” means the association, archive or private custodian that would adopt these commitments.
 
@@ -10,9 +12,9 @@ Jeanne and her notebooks are fictional. Her story illustrates choices to settle 
 
 ## What would signing mean?
 
-We take responsibility for the functions needed to honour each deposit agreement. We may provide them ourselves or through a partner, using staff procedures, software or both. We tell you who does what and remain your point of contact.
+Signing would be a voluntary commitment, not a certification. We take responsibility for the functions needed to honour each deposit agreement. We may provide them ourselves or through a partner, using staff procedures, software or both. We tell you who does what and remain your point of contact.
 
-Before accepting a deposit, we identify what we can deliver and disclose any limits. We test each commitment, record the result and correct any failures. If a promise is at risk, we notify you and agree on a way forward.
+Before accepting a deposit, we identify what we can deliver and disclose any limits. We check each commitment with a practical exercise suited to the service, record the result and correct any failures. If a promise is at risk, we notify you and agree on a way forward.
 
 [Signatory checklist](checklist-en.csv) · [Deposit form](fiche-de-depot.md) · [Disputed accounts](contestation.md) · [Propose a change](https://github.com/mikaelmechoulam/every-life-an-archive/issues/new/choose)
 

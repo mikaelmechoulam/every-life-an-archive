@@ -6,27 +6,38 @@
 
 Proposals for discussion. No host organisation has been appointed.
 
-The proposed signature commits a custodian to level 1 for each applicable article. Levels 2 and 3 build on the previous level, article by article. They add a documented test, then review by someone who did not carry out the operation. Legal duties, restrictions and promised services apply at every level.
+Signing would commit the organisation to level 1 for every applicable article. Levels 2 and 3 each add a service to the previous ones. A small organisation can meet the core commitments with a register and a named contact, provided it can safeguard and recover the material it accepts.
 
-For example, a group might reach level 2 for access and level 1 for closure. Record the highest level demonstrated, the date and any limits. Without evidence, mark the item as unchecked. Identify optional services that are not offered. There is no overall score.
+An association might offer a private reader’s response (level 2) and only on-site access (level 1). It can offer a specific feature without claiming the entire level. Tests are separate. At every level, the law, confidentiality and all agreed restrictions apply.
+
+| Article | Level 1 · Core | Level 2 · Additional services | Level 3 · Advanced services |
+| --- | --- | --- | --- |
+| 1 · Intake | A receipt for the deposit | Item-by-item tracking | Ongoing deposits |
+| 2 · Description | One record per story | Search by period, place and topic | Links between passages and versions |
+| 3 · Access | One rule for the whole deposit | Rules by item and audience | Controlled remote access |
+| 4 · Privacy | Withhold a sensitive item | Redacted reading copy | Audience-specific versions |
+| 5 · Preservation | Safe storage and recovery | File monitoring and alerts | Format migration |
+| 6 · Reading | Deposit enquiries | Private reader response | Edited public response |
+| 7 · Disputes | Handle a request | Linked right of reply | Track corrections across services |
+| 8 · Closure | Planned return | Reusable export | Handover to another custodian |
 
 ## Two volunteers and a register
 
 Protect the story and enforce restrictions from the first deposit. If a necessary function is missing, defer that deposit or refer the writer elsewhere. Mark optional services such as a reader’s response as unavailable where appropriate.
 
-### 1 · Before accepting a notebook
+### Before accepting a notebook
 
 A small group can begin with a form in duplicate. List the items, custodian, term, cost, storage location and arrangements for closure. Record permissions separately for the text, catalogue entry and reader’s response. Give one copy to the depositor and keep the other secure.
 
-### 2 · Try it with two people
+### Try it with two people
 
 Use a fictional file. One volunteer plays the reader and another checks the register. A day before opening, refuse access. The next day, allow reading on site. Keep the response private both days. Record the date, decisions and discrepancies. Correct the instructions and repeat as needed.
 
-### 3 · Share the technical work
+### Share the technical work
 
 Before taking files into care, arrange protected copies on separate media and check that a copy can be restored. A partner can verify checksums, test portal access and try exporting and reimporting a collection. Request a dated report. A paper exercise only checks the procedure.
 
-The three steps above illustrate how to get started. For each commitment the charter proposes three cumulative levels inspired by the approach of the NDSA Levels of Digital Preservation. These project-specific criteria have no official equivalence to NDSA levels.
+These checks can be useful at any level. The charter draws on the NDSA Levels of Digital Preservation for the idea of progression by area. Here, each level adds services for depositors. The two sets of levels are not equivalent.
 
 [Compare all eight articles by level](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 

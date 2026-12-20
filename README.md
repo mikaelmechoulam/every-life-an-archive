@@ -10,7 +10,7 @@ I’m Mikaël Mechoulam. I’m the product owner of [Arcsys](https://arcsys-soft
 
 ## Where to start
 
-Two volunteers can try out the reading rules with a fictional register. The [practical guide](04-charter/guide.en.md) covers safeguards from the first deposit, technical checks to share, rights to consider and fallback arrangements if a custodian closes. The proposed signature covers level 1 of every applicable article. The [three levels](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguish baseline commitments, internal tests and independent checks. The checklist covers 24 criteria and confers no certification.
+Two volunteers can try out the reading rules with a fictional register. The [practical guide](04-charter/guide.en.md) covers safeguards from the first deposit, technical checks to share, rights to consider and fallback arrangements if a custodian closes. The proposed signature covers level 1 of every applicable article. The [three levels](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguish core, additional and advanced services. For example, a group might handle on-site access requests, then differentiate rights for each item and eventually offer controlled remote access. Each offered service is checked separately. The 24-function checklist confers no certification.
 
 ## Which article would you change?
 

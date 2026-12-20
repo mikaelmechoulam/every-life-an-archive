@@ -8,17 +8,28 @@
 
 Ce projet de charte s’adresse aux personnes qui confient un récit et aux organismes qui le conservent. « Nous » désigne l’association, le service d’archives ou le dépositaire privé qui choisirait de prendre ces engagements.
 
-Jeanne et ses cahiers sont fictifs. Son histoire illustre les choix à préciser par écrit pour chaque dépôt. Une signature engagerait l’organisme à assurer les fonctions décrites et à en vérifier le résultat.
+Jeanne et ses cahiers sont fictifs. Son histoire illustre les choix à préciser par écrit pour chaque dépôt. Une signature engagerait l’organisme à assurer le socle et les services supplémentaires convenus, puis à vérifier leur fonctionnement.
 
 ## À quoi engagerait la signature ?
 
 La signature serait un engagement volontaire, sans valeur de certification. Nous assumons la responsabilité des fonctions nécessaires pour respecter chaque accord de dépôt. Nous pouvons les assurer nous-mêmes ou avec un partenaire, par une procédure humaine, un logiciel ou les deux. Nous vous précisons qui fait quoi et restons votre interlocuteur.
 
-Avant d’accepter un dépôt, nous précisons nos limites et le niveau démontré pour chaque article. Nous consignons nos contrôles et corrigeons les écarts. Si une promesse est compromise, nous vous prévenons et cherchons avec vous une solution.
+Nous indiquons dans l’accord de dépôt les services que nous assurons pour chaque article. Un niveau plus élevé n’autorise aucune diffusion supplémentaire. Si une restriction dépasse nos moyens, nous différons le dépôt ou cherchons avec vous un dépositaire adapté. Nous vérifions les services promis et corrigeons les écarts.
 
-La signature proposée engage au niveau 1 pour chaque article applicable. Les niveaux 2 et 3 s’ajoutent au précédent, article par article. Ils demandent un essai documenté puis une vérification par une personne qui n’a pas réalisé l’opération. Aucun niveau ne dispense de respecter la loi, les restrictions ou les services promis.
+La signature proposée engage l’organisme sur le niveau 1 de chaque article applicable. Les niveaux 2 et 3 ajoutent chacun une fonction aux précédentes. Un registre et un interlocuteur peuvent suffire pour gérer un dépôt, à condition de pouvoir protéger et restituer les pièces acceptées.
 
-Par exemple, une association peut être au niveau 2 pour les accès et au niveau 1 pour la fermeture. Elle indique le dernier niveau démontré, la date et les limites de l’essai. Sans preuve, elle note « non vérifié ». Un service facultatif absent est signalé comme tel. Aucun score global n’est attribué.
+Une association peut proposer un écho privé (niveau 2) et limiter la consultation à la salle de lecture (niveau 1). Elle peut proposer une fonction isolée sans revendiquer tout le niveau. Les tests sont présentés à part. La loi, la confidentialité et les restrictions convenues s’appliquent à tous les niveaux.
+
+| Article | Niveau 1 · Socle | Niveau 2 · Services complémentaires | Niveau 3 · Services avancés |
+| --- | --- | --- | --- |
+| 1 · Dépôt | Un reçu pour le dépôt | Suivi pièce par pièce | Dépôt en plusieurs fois |
+| 2 · Description | Une fiche par récit | Recherche par période, lieu et thème | Liens entre passages et versions |
+| 3 · Accès | Une règle pour tout le dossier | Règles par pièce et par public | Accès à distance contrôlé |
+| 4 · Vie privée | Mise à l’écart d’une pièce sensible | Copie de consultation expurgée | Versions adaptées à chaque public |
+| 5 · Conservation | Conservation et récupération | Surveillance des fichiers à risque | Migration des formats |
+| 6 · Lecture | Réponse sur le dépôt | Écho de lecture privé | Écho préparé pour publication |
+| 7 · Contestation | Traitement d’une demande | Droit de réponse joint au récit | Suivi des corrections entre services |
+| 8 · Fermeture | Restitution organisée | Export réutilisable | Reprise chez un autre organisme |
 
 [Écrire à Mikaël sur LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/)
 
@@ -28,29 +39,29 @@ Par exemple, une association peut être au niveau 2 pour les accès et au niveau
 
 Avant de vous décider, vous devez savoir ce que nous pouvons accueillir, pour combien de temps et à quel coût. Nous vous expliquons qui conservera les documents, qui répondra à vos questions et ce qui est prévu à la fin de la période convenue.
 
-Si une date exacte ou une photo vous manque, nous cherchons avec vous une autre façon de décrire le récit. Nous vous remettons un reçu qui distingue les documents que vous nous avez confiés de ceux que nous avons accepté de conserver.
+Un reçu simple peut couvrir tout le dépôt. Si nous proposons un traitement pièce par pièce, il précise aussi ce qui reste en attente ou vous est rendu.
 
 > **Les cahiers de Jeanne** — Jeanne apporte deux cahiers et des cartes postales. L’association accepte les cahiers. Elle lui rend les cartes en attendant de clarifier qui peut en autoriser le dépôt. Jeanne repart avec un reçu pour les deux cahiers.
 
 **Ce que le signataire doit pouvoir faire**
 
-Suivre chaque pièce de sa réception à son acceptation ou à sa restitution. Remettre un reçu daté et rappeler au responsable la prochaine échéance.
+Donner au déposant une preuve de ce qui a été accepté et lui permettre de retrouver son dépôt.
 
-**Niveau 1 · Garantir** — Remettre un reçu qui distingue les pièces reçues des pièces acceptées. Préciser durée, coût, responsable et prochaine échéance.
+**Niveau 1 · Socle · Un reçu pour le dépôt** — Enregistrer le dépôt dans un registre, décrire les pièces acceptées et remettre un reçu daté avec la durée, le coût et le contact.
 
-Trace à garder · Reçu daté et échéance inscrite au registre.
+**Niveau 2 · Services complémentaires · Suivi pièce par pièce** — Accepter une partie d’un lot, mettre une autre en attente et restituer le reste. Suivre chaque décision et sa date.
 
-**Niveau 2 · Tester** — Simuler un dépôt partiellement refusé. Retrouver la pièce à restituer et déclencher le rappel à la date prévue.
-
-Trace à garder · Retour et rappel consignés.
-
-**Niveau 3 · Faire vérifier** — Demander à une personne extérieure au traitement du dépôt de rapprocher le reçu, le registre et les pièces d’un dossier fictif.
-
-Trace à garder · Écart éventuel corrigé et vérifié par le relecteur.
+**Niveau 3 · Services avancés · Dépôt en plusieurs fois** — Permettre au déposant de compléter son dossier à distance, suivre ses envois et recevoir un rappel avant l’échéance.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Retrouver sur le reçu ce qui a été accepté, le coût éventuel, la date du prochain contact et ce qui se passera à l’échéance.
+**Un reçu pour le dépôt** — Retrouver un dépôt à partir de son reçu et vérifier l’échéance.
+
+**Suivi pièce par pièce** — Rapprocher le reçu des pièces acceptées, en attente et rendues.
+
+**Dépôt en plusieurs fois** — Ajouter un cahier à un dépôt existant et retrouver les deux reçus dans le même dossier.
+
+**Exemple de test selon les services proposés** — Retrouver sur le reçu ce qui a été accepté, le coût éventuel, la date du prochain contact et ce qui se passera à l’échéance.
 
 **Exemple de preuve** — Un reçu fictif conforme à l’inventaire et un rappel attribué à la personne chargée du suivi.
 
@@ -62,29 +73,29 @@ Trace à garder · Écart éventuel corrigé et vérifié par le relecteur.
 
 Vous pouvez nous dire ce que vous avez vécu, ce que l’on vous a raconté et ce que vous avez reconstitué. Nous gardons vos mots, y compris vos incertitudes. Si vous déposez le texte d’un proche, nous distinguons votre rôle du sien.
 
-Nous séparons la période racontée, la date d’écriture et celle du dépôt. Nous relions les versions entre elles et conservons la question qui a suscité le récit, si elle existe. Chaque légende ou commentaire ajouté reste attribué à son auteur.
+Une simple fiche garde la trace des dates et du contexte. Si nous ajoutons des commentaires ou relions des versions, vous pouvez distinguer votre texte des interventions de chaque lecteur.
 
 > **Les cahiers de Jeanne** — Jeanne écrit en 2024 qu’elle attendait le courrier à l’internat en 1978. Elle dépose ses cahiers en 2026. Un lecteur qui cherche des souvenirs de 1978 doit pouvoir comprendre que Jeanne les a écrits bien plus tard.
 
 **Ce que le signataire doit pouvoir faire**
 
-Permettre au lecteur autorisé de chercher par période racontée ou par date d’écriture. Relier chaque version à sa source et indiquer qui a rédigé chaque description.
+Conserver assez de contexte pour savoir qui raconte quoi et à quelle époque.
 
-**Niveau 1 · Garantir** — Distinguer ce qui est raconté, quand le récit a été écrit et quand il a été déposé. Attribuer les commentaires et relier les versions.
+**Niveau 1 · Socle · Une fiche par récit** — Distinguer auteur et déposant. Noter le contexte, la période racontée, les dates d’écriture et de dépôt, même approximatives.
 
-Trace à garder · Fiche descriptive avec dates, rôles et versions.
+**Niveau 2 · Services complémentaires · Recherche par période, lieu et thème** — Indexer les récits par date des événements, date d’écriture, lieu, thème et forme du texte. Permettre de croiser ces critères.
 
-**Niveau 2 · Tester** — Chercher un souvenir de 1954 rédigé en 1998. Vérifier que les deux recherches aboutissent au bon texte et à sa source.
-
-Trace à garder · Deux recherches documentées.
-
-**Niveau 3 · Faire vérifier** — Confier à un autre lecteur autorisé deux états d’un récit fictif. Lui faire retrouver la question d’origine et l’auteur de chaque ajout sans aide orale.
-
-Trace à garder · Reconstitution annotée par ce lecteur.
+**Niveau 3 · Services avancés · Liens entre passages et versions** — Relier un passage à ses variantes, à la question posée et aux extraits sonores ou images correspondants. Attribuer les annotations.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Retrouver le récit par l’année 1978 puis par l’année 2024. Vérifier que la notice explique ce que chacune de ces dates désigne et distingue les mots de Jeanne des ajouts du service.
+**Une fiche par récit** — Lire la fiche et distinguer un souvenir de 1978 d’un texte écrit en 2024.
+
+**Recherche par période, lieu et thème** — Retrouver un récit d’enfance à Albi par le lieu et la période vécue.
+
+**Liens entre passages et versions** — Partir d’une transcription et retrouver la minute de l’entretien et l’auteur de la note.
+
+**Exemple de test selon les services proposés** — Retrouver le récit par l’année 1978 puis par l’année 2024. Vérifier que la notice explique ce que chacune de ces dates désigne et distingue les mots de Jeanne des ajouts du service.
 
 **Exemple de preuve** — Deux recherches qui retrouvent le même récit pour des raisons différentes, avec les propos de l’auteur et les ajouts du service clairement attribués.
 
@@ -94,7 +105,7 @@ Trace à garder · Reconstitution annotée par ce lecteur.
 
 ## 3. Qui pourra me lire, et à partir de quand ?
 
-Vous pouvez souhaiter que votre récit soit conservé dès aujourd’hui et que sa lecture attende plusieurs années. Pour chaque document, nous écrivons avec vous qui peut le lire, à quelle date et où. Une autorisation de lecture en salle laisse la publication en ligne soumise à un accord distinct.
+Nous convenons avec vous des personnes autorisées à lire le dossier, de la date, du lieu et des usages permis. Si une seule règle doit couvrir tout le dépôt, nous vous le disons avant de l’accepter. La lecture en salle ne vaut jamais autorisation de publier en ligne.
 
 Nous vous demandons aussi quels usages vous autorisez, comme citer un passage, transcrire le texte, l’indexer ou le faire résumer par une intelligence artificielle. En cas de doute sur un usage, nous le suspendons le temps de clarifier votre choix.
 
@@ -102,23 +113,23 @@ Nous vous demandons aussi quels usages vous autorisez, comme citer un passage, t
 
 **Ce que le signataire doit pouvoir faire**
 
-Contrôler avant chaque communication qui demande quelle pièce, à quelle date, pour quel usage et par quel canal. Bloquer les usages sans autorisation, y compris les traitements par IA. L’ouverture en salle doit laisser la publication en ligne bloquée sauf accord distinct.
+Contrôler chaque consultation selon l’accord. Refuser tout usage non autorisé, y compris par IA.
 
-**Niveau 1 · Garantir** — Avant tout accès, contrôler la pièce, le lecteur, la date, le canal et l’usage autorisé, y compris par IA. Suspendre en cas de doute.
+**Niveau 1 · Socle · Une règle pour tout le dossier** — Conserver le dossier fermé ou autoriser une consultation sur place, éventuellement après une date convenue. Un responsable vérifie chaque demande au registre.
 
-Trace à garder · Consigne datée et décision d’accès.
+**Niveau 2 · Services complémentaires · Règles par pièce et par public** — Définir des dates et des usages différents pour les proches, les lecteurs bénévoles et les chercheurs selon la pièce consultée.
 
-**Niveau 2 · Tester** — Simuler la veille et le jour de l’ouverture. Refuser la lecture la veille, l’autoriser en salle le jour prévu et maintenir le refus en ligne.
-
-Trace à garder · Trois résultats datés.
-
-**Niveau 3 · Faire vérifier** — Faire rejouer le scénario par une autre personne avec deux profils. Inclure les liens directs et les traitements automatisés si le service en propose.
-
-Trace à garder · Bilan par profil et canal, avec nouvel essai après correction.
+**Niveau 3 · Services avancés · Accès à distance contrôlé** — Appliquer automatiquement les autorisations et leurs échéances sur un espace distant authentifié. Révoquer un accès sans fermer les autres.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Avec un compte de chercheur, demander le journal le 14 puis le 15 janvier 2046. La lecture en salle devient possible le 15. L’accès public en ligne reste fermé.
+**Une règle pour tout le dossier** — Refuser une lecture la veille de l’ouverture, puis l’autoriser en salle le jour prévu.
+
+**Règles par pièce et par public** — Autoriser la bénévole à lire le journal, puis refuser au chercheur la lettre privée qui l’accompagne.
+
+**Accès à distance contrôlé** — Retirer l’autorisation d’un compte et tester le lien direct avec deux profils.
+
+**Exemple de test selon les services proposés** — Avec un compte de chercheur, demander le journal le 14 puis le 15 janvier 2046. La lecture en salle devient possible le 15. L’accès public en ligne reste fermé.
 
 **Exemple de preuve** — Un relevé daté du refus puis de l’autorisation en salle, accompagné d’un essai qui confirme que l’accès public en ligne reste fermé.
 
@@ -130,29 +141,29 @@ Trace à garder · Bilan par profil et canal, avec nouvel essai après correctio
 
 Nous convenons avec vous du nom à afficher et des passages qui pourraient exposer un proche. Un pseudonyme peut laisser deviner une identité si le titre, une adresse ou une photographie donnent d’autres indices.
 
-Avant toute diffusion, nous examinons aussi les légendes, les noms de fichiers et les résultats de recherche. Si un passage pose problème, nous pouvons en différer la communication ou préparer une copie qui masque certains détails. Nous gardons la version reçue selon l’accord de dépôt.
+Si une pièce ne peut pas être montrée sans risque, nous la gardons fermée. Selon nos moyens, nous pouvons aussi en préparer une copie expurgée. Les restrictions couvrent toutes les descriptions, recherches et copies que nous proposons.
 
 > **Les cahiers de Jeanne** — Jeanne choisit un pseudonyme. Le nom de son frère figure dans une marge et son propre nom apparaît dans le nom du fichier. Le service masque la mention dans la copie de consultation et renomme cette copie.
 
 **Ce que le signataire doit pouvoir faire**
 
-Produire une copie de consultation qui masque les informations protégées sans altérer l’original. Appliquer les mêmes restrictions à la notice, aux résultats de recherche, aux aperçus et aux exports.
+Protéger l’identité des personnes dans tous les supports et services proposés, même si cela oblige à fermer une pièce entière.
 
-**Niveau 1 · Garantir** — Repérer les tiers identifiables. Bloquer les informations sensibles ou préparer une copie expurgée, sans modifier l’original.
+**Niveau 1 · Socle · Mise à l’écart d’une pièce sensible** — Retenir la pièce entière et toute description révélatrice lorsqu’un tiers risque d’être identifié. Garder l’original protégé.
 
-Trace à garder · Décision motivée et copie de consultation si nécessaire.
+**Niveau 2 · Services complémentaires · Copie de consultation expurgée** — Produire une copie où seuls les passages sensibles sont masqués, sans altérer l’original.
 
-**Niveau 2 · Tester** — Insérer un nom fictif dans une légende et un nom de fichier. Vérifier qu’il disparaît aussi des résultats, aperçus et exports autorisés au public.
-
-Trace à garder · Liste des surfaces vérifiées et des résultats.
-
-**Niveau 3 · Faire vérifier** — Demander à un second lecteur de tenter d’identifier le personnage fictif en croisant rue, métier et date dans les seules informations publiques.
-
-Trace à garder · Avis de relecture et nouvelle vérification des masquages.
+**Niveau 3 · Services avancés · Versions adaptées à chaque public** — Gérer plusieurs versions autorisées d’une même pièce et générer les notices, aperçus et exports correspondant à chaque public.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Ouvrir la copie avec les droits d’un lecteur et chercher les noms protégés. Examiner aussi la notice, le texte sous l’image, les aperçus et les fichiers téléchargeables.
+**Mise à l’écart d’une pièce sensible** — Vérifier que le titre et le nom du fichier retenu sont eux aussi invisibles.
+
+**Copie de consultation expurgée** — Tenter de copier le texte masqué depuis la copie diffusée et contrôler l’original.
+
+**Versions adaptées à chaque public** — Comparer ce que voient un proche et un visiteur anonyme, y compris dans les résultats de recherche.
+
+**Exemple de test selon les services proposés** — Ouvrir la copie avec les droits d’un lecteur et chercher les noms protégés. Examiner aussi la notice, le texte sous l’image, les aperçus et les fichiers téléchargeables.
 
 **Exemple de preuve** — Une comparaison entre l’original protégé et ce que voit le lecteur, y compris le texte sous l’image et le nom du fichier exporté.
 
@@ -170,23 +181,23 @@ Nous gardons plusieurs copies numériques, vérifions qu’elles restent intacte
 
 **Ce que le signataire doit pouvoir faire**
 
-En cas de numérisation, comparer les images au papier. Détecter un fichier altéré, restaurer une autre copie, l’ouvrir et consigner les pertes ou changements de format.
+Préserver les originaux confiés et pouvoir retrouver une version lisible sur les supports acceptés.
 
-**Niveau 1 · Garantir** — Protéger l’original. Vérifier l’ordre des pages numérisées. Pour les fichiers, conserver des copies séparées et vérifier leur intégrité, leur restauration et leur lecture.
+**Niveau 1 · Socle · Conservation et récupération** — Protéger les originaux papier. Pour les fichiers acceptés, conserver des copies séparées, vérifier leur intégrité et pouvoir restaurer une copie lisible.
 
-Trace à garder · Inventaire et dernier contrôle de lecture ou de restauration.
+**Niveau 2 · Services complémentaires · Surveillance des fichiers à risque** — Inventorier les formats, programmer les contrôles d’intégrité et signaler les anomalies ou les formats qui risquent de devenir illisibles.
 
-**Niveau 2 · Tester** — Sur une copie d’essai, simuler une page absente ou un fichier altéré. Détecter le défaut, restaurer la bonne version et l’ouvrir.
-
-Trace à garder · Journal de détection et de restauration.
-
-**Niveau 3 · Faire vérifier** — Faire restaurer un échantillon par une autre équipe à partir des seules consignes écrites. Comparer ordre, contenu et lisibilité après migration éventuelle.
-
-Trace à garder · Compte rendu du second contrôle et pertes éventuelles.
+**Niveau 3 · Services avancés · Migration des formats** — Convertir les fichiers à risque vers un format maintenu. Conserver la source, le lien entre versions et les pertes éventuelles.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Comparer le cahier aux images, rectos et versos compris. Restaurer ensuite les fichiers depuis une seconde copie, contrôler leurs empreintes et vérifier que les pages sont lisibles.
+**Conservation et récupération** — Retrouver le cahier ou restaurer et ouvrir un fichier depuis la seconde copie.
+
+**Surveillance des fichiers à risque** — Introduire une anomalie dans un lot fictif et retrouver l’alerte et le fichier concerné.
+
+**Migration des formats** — Comparer la mise en page, les annotations et les images avant et après conversion.
+
+**Exemple de test selon les services proposés** — Comparer le cahier aux images, rectos et versos compris. Restaurer ensuite les fichiers depuis une seconde copie, contrôler leurs empreintes et vérifier que les pages sont lisibles.
 
 **Exemple de preuve** — Un compte rendu daté de restauration indiquant les pièces ouvertes, les anomalies constatées et le résultat après correction.
 
@@ -198,29 +209,29 @@ Trace à garder · Compte rendu du second contrôle et pertes éventuelles.
 
 Si vous souhaitez une réponse, nous vous disons si nous pouvons la proposer, qui l’écrira et dans quel délai. Cette réponse personnelle, parfois appelée « écho de lecture », exprime ce qu’un lecteur a retenu de votre récit. La notice du catalogue sert à le retrouver.
 
-Nous convenons des destinataires de l’écho et demandons un accord distinct pour le publier. Le lecteur indique quelle version il a lue et si une IA l’a aidé. Vous pouvez proposer une correction de la notice ou une autre description. Nous vous expliquons la suite donnée à votre demande.
+Si un écho est proposé, nous convenons de ses destinataires et demandons un accord distinct pour le publier. Le lecteur précise quelle version il a lue et si une IA l’a aidé.
 
 > **Les cahiers de Jeanne** — La bénévole écrit à Jeanne que l’attente du courrier l’a touchée. Jeanne souhaite garder cette lettre pour elle. En 2046, les chercheurs pourront lire le journal, mais la lettre restera privée.
 
 **Ce que le signataire doit pouvoir faire**
 
-Lorsqu’un écho est proposé, le relier à la version lue, le remettre aux seuls destinataires prévus et gérer séparément sa publication. Traiter les corrections du catalogue sans dévoiler la correspondance privée.
+Expliquer ce que le déposant recevra et préserver la confidentialité des échanges.
 
-**Niveau 1 · Garantir** — Dire si un écho de lecture est proposé. Si oui, préciser la version lue, ses destinataires et l’accord distinct requis pour publier l’écho.
+**Niveau 1 · Socle · Réponse sur le dépôt** — Confirmer la prise en charge et répondre aux questions sur le dossier. Préciser qu’aucune lecture commentée n’est incluse si ce service est absent.
 
-Trace à garder · Choix inscrit dans l’accord, y compris « non proposé ».
+**Niveau 2 · Services complémentaires · Écho de lecture privé** — Confier la lecture à un bénévole autorisé et remettre sa réponse aux seuls destinataires convenus, dans le délai annoncé.
 
-**Niveau 2 · Tester** — Si l’écho est proposé, corriger la notice d’un récit fictif et vérifier que la lettre privée reste accessible au seul destinataire prévu.
-
-Trace à garder · Notice corrigée et résultat des deux demandes d’accès.
-
-**Niveau 3 · Faire vérifier** — Faire vérifier par un autre lecteur que le catalogue distingue la parole de l’auteur, celle du bénévole et une éventuelle aide par IA, sans dévoiler l’écho privé.
-
-Trace à garder · Relecture datée d’une notice fictive.
+**Niveau 3 · Services avancés · Écho préparé pour publication** — Organiser la relecture collective et publier, avec les accords nécessaires, une version distincte de la correspondance privée.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Vérifier que Jeanne peut recevoir sa lettre et faire corriger la notice sans rendre l’écho visible aux chercheurs, y compris dans les résultats de recherche.
+**Réponse sur le dépôt** — Vérifier que le reçu distingue la conservation de la réponse d’un lecteur.
+
+**Écho de lecture privé** — Retrouver la version lue et vérifier qu’un autre lecteur ne voit pas la réponse.
+
+**Écho préparé pour publication** — Comparer l’écho publié à la version approuvée et vérifier que les échanges privés restent fermés.
+
+**Exemple de test selon les services proposés** — Vérifier que Jeanne peut recevoir sa lettre et faire corriger la notice sans rendre l’écho visible aux chercheurs, y compris dans les résultats de recherche.
 
 **Exemple de preuve** — Un justificatif de remise sur un cas fictif et la notice corrigée telle que la voit un chercheur, sans la réponse privée.
 
@@ -238,23 +249,23 @@ Un proche peut signaler un risque ou contester un souvenir. Nous examinons la de
 
 **Ce que le signataire doit pouvoir faire**
 
-Recevoir et suivre les demandes de correction, de restriction ou de retrait. Répercuter la décision sur les copies et les index sous notre contrôle. Informer le demandeur et lui indiquer comment solliciter un réexamen.
+Pouvoir recevoir, instruire et appliquer une demande sur les documents placés sous sa responsabilité.
 
-**Niveau 1 · Garantir** — Désigner un contact, enregistrer la demande et motiver la décision. Appliquer les restrictions décidées aux copies et index gérés. Indiquer un recours.
+**Niveau 1 · Socle · Traitement d’une demande** — Recevoir une demande de correction, restriction ou retrait. Rendre une décision motivée, l’appliquer aux copies gérées et indiquer un recours.
 
-Trace à garder · Décision, périmètre et voie de réexamen.
+**Niveau 2 · Services complémentaires · Droit de réponse joint au récit** — Joindre une rectification ou un témoignage contradictoire signé, daté et soumis à ses propres conditions d’accès, sans réécrire le récit initial.
 
-**Niveau 2 · Tester** — Traiter une demande fictive de restriction. Rechercher ensuite le passage dans toutes les copies accessibles et dans l’index.
-
-Trace à garder · Liste des copies vérifiées et résultat de la recherche.
-
-**Niveau 3 · Faire vérifier** — Confier le réexamen d’une contestation simulée à une personne qui n’a pas pris la première décision. Vérifier les effets de sa réponse.
-
-Trace à garder · Second avis motivé et contrôle des accès après décision.
+**Niveau 3 · Services avancés · Suivi des corrections entre services** — Notifier les services partenaires concernés, recueillir leurs confirmations et relancer ceux qui n’ont pas encore appliqué la décision.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Restreindre un passage dans un dossier fictif. Vérifier qu’il disparaît aussi des extraits de recherche et qu’une personne habilitée peut retrouver la décision et son motif.
+**Traitement d’une demande** — Suivre une demande fictive jusqu’à la réponse et vérifier les accès concernés.
+
+**Droit de réponse joint au récit** — Retrouver les deux points de vue et vérifier séparément leurs conditions de lecture.
+
+**Suivi des corrections entre services** — Suivre une restriction sur deux portails et retrouver la relance pour celui resté sans réponse.
+
+**Exemple de test selon les services proposés** — Restreindre un passage dans un dossier fictif. Vérifier qu’il disparaît aussi des extraits de recherche et qu’une personne habilitée peut retrouver la décision et son motif.
 
 **Exemple de preuve** — La décision datée, la liste des copies concernées et une nouvelle recherche montrant que le passage restreint a disparu des résultats.
 
@@ -266,29 +277,29 @@ Trace à garder · Second avis motivé et contrôle des accès après décision.
 
 Dès le dépôt, nous examinons avec vous les solutions possibles si nous devons cesser notre activité. Nous précisons à qui le récit pourrait être confié, sous quelles conditions, qui prendrait en charge les frais et ce que vous souhaitez si aucun organisme ne peut assurer la suite.
 
-Nous vous précisons ce qui a réellement été testé. Un essai interne permet de vérifier qu’un dossier peut être reconstitué. Au niveau 3, un autre organisme teste la reprise sur son propre système. Un accès incertain reste suspendu.
+Nous distinguons la restitution au déposant, la remise d’un export réutilisable et la reprise effective chez un partenaire. Une reprise suppose un accord préalable. Tout accès incertain reste suspendu.
 
 > **Les cahiers de Jeanne** — L’association ferme en 2031. Avant de rouvrir le fonds, le service qui reprend les cahiers de Jeanne vérifie que les chercheurs devront toujours attendre 2046 et que la lettre de la bénévole restera privée.
 
 **Ce que le signataire doit pouvoir faire**
 
-Conserver ensemble l’inventaire, les décisions, les liens et les règles d’accès permettant la restitution ou le transfert convenu. Distinguer un export interne d’une reprise vérifiée chez un autre dépositaire.
+Pouvoir remettre les pièces et leur inventaire au destinataire autorisé selon la solution convenue.
 
-**Niveau 1 · Garantir** — Convenir d’une restitution ou d’une reprise autorisée, des frais et d’un contact. Prévoir le cas où aucun organisme ne reprend le fonds.
+**Niveau 1 · Socle · Restitution organisée** — Prévoir un contact, les frais et la restitution convenue des pièces avec leur inventaire. Documenter la marche à suivre si personne n’est joignable.
 
-Trace à garder · Plan de repli daté et inventaire à jour.
+**Niveau 2 · Services complémentaires · Export réutilisable** — Produire un dossier réutilisable avec pièces, descriptions, liens, droits et décisions dans des formats documentés. Pour le papier, joindre un bordereau détaillé.
 
-**Niveau 2 · Tester** — Reconstituer en interne un dossier fictif à partir d’un véritable export ou d’un bordereau papier. Retrouver pièces, liens et restrictions sans consulter le registre initial.
-
-Trace à garder · Inventaire comparé et liste des écarts.
-
-**Niveau 3 · Faire vérifier** — Faire réimporter un véritable export par un autre organisme sur son système. Lui faire tester les accès accordés et refusés. Corriger, puis refaire l’essai périodiquement.
-
-Trace à garder · Bilan du repreneur, écarts résolus et prochaine date d’essai.
+**Niveau 3 · Services avancés · Reprise chez un autre organisme** — Organiser avec un partenaire la reprise des pièces et des règles d’accès dans son propre système, sous réserve d’une autorisation de transfert.
 
 <details><summary>Comment le vérifier ?</summary>
 
-**Test proposé** — Faire réimporter un véritable export par un second service. Vérifier les fichiers, les dates et les permissions avec plusieurs comptes. Faire confirmer par écrit ce que le service peut reprendre et les points encore en suspens.
+**Restitution organisée** — Préparer une restitution fictive et rapprocher les pièces de leur inventaire.
+
+**Export réutilisable** — Reconstituer le dossier à partir du seul export ou bordereau.
+
+**Reprise chez un autre organisme** — Faire réimporter un véritable export de pièces fictives chez le partenaire et rejouer les accès permis et refusés.
+
+**Exemple de test selon les services proposés** — Faire réimporter un véritable export par un second service. Vérifier les fichiers, les dates et les permissions avec plusieurs comptes. Faire confirmer par écrit ce que le service peut reprendre et les points encore en suspens.
 
 **Exemple de preuve** — Le bilan du repreneur comparant résultats attendus et observés, notamment pour la date d’ouverture du journal et la confidentialité de l’écho.
 

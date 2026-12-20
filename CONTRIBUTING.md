@@ -14,7 +14,7 @@ Pick one article and suggest wording, a practical obstacle or a test. To add a r
 
 ## Mettre à jour les documents du dépôt
 
-La version publiée du site sert de référence pour les deux guides pratiques, les 24 critères de progression, les huit articles, les fonctions des signataires, les tests, les exemples de preuves, les métadonnées, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
+La version publiée du site sert de référence pour les deux guides pratiques, les 24 fonctions réparties par niveau, les huit articles, les fonctions des signataires, les tests, les exemples de preuves, les métadonnées, les douze exemples et le kit ZIP. Le script utilise la bibliothèque standard de Python 3. Il compare les fichiers par défaut. Depuis la racine du dépôt, après publication, exécuter au besoin les étapes suivantes.
 
 ```sh
 python3 tools/sync_site.py

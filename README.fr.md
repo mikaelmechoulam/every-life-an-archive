@@ -10,7 +10,7 @@ Je m’appelle Mikaël Mechoulam. Je suis responsable du produit [Arcsys](https:
 
 ## Par où commencer ?
 
-Une association peut essayer les règles de lecture avec deux bénévoles et un registre fictif. Le [guide pratique](04-charter/guide.fr.md) précise les précautions à prendre dès le premier dépôt, les contrôles à mutualiser, les droits à vérifier et les recours envisageables si un dépositaire ferme. La signature proposée engage au premier niveau de chaque article applicable. Les [trois niveaux](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) permettent de distinguer les garanties de départ, les essais internes et les vérifications par un tiers. La grille comporte 24 critères et ne délivre aucune certification.
+Une association peut essayer les règles de lecture avec deux bénévoles et un registre fictif. Le [guide pratique](04-charter/guide.fr.md) précise les précautions à prendre dès le premier dépôt, les contrôles à mutualiser, les droits à vérifier et les recours envisageables si un dépositaire ferme. La signature proposée engage au premier niveau de chaque article applicable. Les [trois niveaux](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguent le socle, les services complémentaires et les services avancés. Par exemple, une association peut traiter les demandes de consultation en salle, puis différencier les droits par pièce et, si elle dispose des moyens nécessaires, ouvrir un espace distant sécurisé. Chaque service proposé se vérifie séparément. La grille des 24 fonctions ne délivre aucune certification.
 
 ## Quel article changeriez-vous ?
 

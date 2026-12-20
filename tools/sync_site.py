@@ -86,6 +86,8 @@ def render(folder):
     page = fetch(folder, "charter.html").decode()
     clauses = array(page, "clauses")
     levels = array(page, "levelNames", count=3)
+    features = array(page, "featureTitles", count=24)
+    topics = array(page, "topics")
     steps = array(page, "steps", count=24)
     level_guide = array(page, "levelGuide", count=1)[0]
     situations = array(page, "situations")
@@ -116,7 +118,13 @@ def render(folder):
         guide_status = tr("Proposals for discussion. No host organisation has been appointed.",
                           "Pistes de discussion. Aucun organisme hôte du réseau n’a été désigné.")
         offset = 2 * lang
-        content = [note, "# " + guide_title, guide_nav, guide_status, *level_guide[offset:offset+2], *guide_sections(guides, lang)]
+        matrix = ["| Article | " + " | ".join(x[offset] for x in levels) + " |",
+                  "| --- | --- | --- | --- |"]
+        for i, subject in enumerate(topics):
+            additions = " | ".join(x[offset] for x in features[i * 3:i * 3 + 3])
+            matrix.append(f"| {i+1} · {subject[offset]} | {additions} |")
+        table = "\n".join(matrix)
+        content = [note, "# " + guide_title, guide_nav, guide_status, *level_guide[offset:offset+2], table, *guide_sections(guides, lang)]
         files["04-charter/" + guide] = ("\n\n".join(content) + "\n").encode()
         heading = tr("A draft charter for personal stories", "Projet de charte pour les récits de vie")
         intro = introduction[offset:offset+2]
@@ -127,11 +135,11 @@ def render(folder):
         checklist = io.StringIO(newline="")
         writer = csv.writer(checklist, delimiter=tr(",", ";"))
         writer.writerow(tr(
-            ["Article", "Question", "Level", "Criterion", "Evidence", "Metadata for this article", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
-            ["Article", "Question", "Niveau", "Critère", "Trace à garder", "Métadonnées de l’article", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
+            ["Article", "Question", "Level", "Service", "Function added", "Offered / not offered / not applicable", "Suggested check", "Metadata for this article", "Organisation", "Responsible person or team", "How provided or by which partner", "Test date", "Result", "Evidence reference", "Corrective action", "Retest date", "Retest result"],
+            ["Article", "Question", "Niveau", "Service", "Fonction ajoutée", "Proposé / non proposé / sans objet", "Vérification possible", "Métadonnées de l’article", "Organisme", "Personne ou équipe responsable", "Moyen utilisé ou partenaire", "Date du test", "Résultat", "Référence de la preuve", "Action corrective", "Date du nouvel essai", "Résultat du nouvel essai"]))
         parts = [note, "# " + heading, nav + f"({SITE}charter.html)", f"[{guide_title}]({guide})", *intro,
                  tr("## What would signing mean?", "## À quoi engagerait la signature ?"),
-                 *terms[offset:offset+2], *level_guide[offset:offset+2],
+                 *terms[offset:offset+2], *level_guide[offset:offset+2], table,
                  tr("[Contact Mikaël on LinkedIn]", "[Écrire à Mikaël sur LinkedIn]") + "(https://www.linkedin.com/in/mikael-m-545a722/)",
                  tr("[Signatory checklist]", "[Grille de vérification du signataire]") + f"({sheet}) · " + links + f"({ISSUES})"]
         for n, (clause, check) in enumerate(zip(clauses, checks), 1):
@@ -139,18 +147,22 @@ def render(folder):
             fields, test = check[offset:offset+2]
             details, story = situations[n-1][offset:offset+2]
             function, evidence = functions[n-1][offset:offset+2]
-            progression = []
+            progression, tests = [], []
             for j, labels in enumerate(levels):
                 label = labels[offset]
-                action, trace = steps[(n - 1) * len(levels) + j][offset:offset+2]
-                writer.writerow([n, title, label, action, trace, fields] + [""] * 9)
-                progression.extend([f"**{label}** — {action}", tr("Evidence", "Trace à garder") + " · " + trace])
+                index = (n - 1) * len(levels) + j
+                service = features[index][offset]
+                action, check_step = steps[index][offset:offset+2]
+                writer.writerow([n, title, label, service, action, "", check_step, fields] + [""] * 9)
+                progression.append(f"**{label} · {service}** — {action}")
+                tests.append(f"**{service}** — {check_step}")
             parts.extend([f"## {n}. {title}", text, details,
                           "> **" + tr("Jeanne’s notebooks", "Les cahiers de Jeanne") + "** — " + story,
                           "**" + tr("What the signatory must be able to do", "Ce que le signataire doit pouvoir faire") + "**",
                           function, *progression,
                           "<details><summary>" + tr("How can we check?", "Comment le vérifier ?") + "</summary>",
-                          "**" + tr("Suggested test", "Test proposé") + "** — " + test,
+                          *tests,
+                          "**" + tr("Sample test for relevant services", "Exemple de test selon les services proposés") + "** — " + test,
                           "**" + tr("Example of evidence", "Exemple de preuve") + "** — " + evidence,
                           "**" + tr("Metadata to keep", "Métadonnées à conserver") + "** — " + fields,
                           "</details>"])

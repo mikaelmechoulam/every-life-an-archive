@@ -6,6 +6,10 @@
 
 Préciser la mission, le tarif éventuel, la durée de conservation, la date de réexamen et le service qui répondra aux demandes. Proposer une autre voie si un champ obligatoire empêche le dépôt.
 
+**Services convenus pour ce dépôt**
+
+À partir du [tableau des fonctions](README.md), indiquer les services proposés pour chaque article, ceux que le déposant souhaite utiliser et les limites du service. Un service disponible ne vaut pas autorisation de l’utiliser. Si le service ne peut pas appliquer une restriction, convenir d’une règle plus protectrice ou différer le dépôt.
+
 **Engagement de sincérité à discuter**
 
 > « Je raconte de bonne foi ce dont je me souviens. Je distingue, autant que possible, ce que j’ai vécu, ce que l’on m’a rapporté et ce que j’ai reconstitué. Je signale les passages inventés et l’aide éventuelle d’une IA. Si je dépose le récit d’un tiers, j’indique d’où je le tiens et ce que j’y ai changé. »

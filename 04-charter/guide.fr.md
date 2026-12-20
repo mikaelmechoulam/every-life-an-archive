@@ -6,27 +6,38 @@
 
 Pistes de discussion. Aucun organisme hôte du réseau n’a été désigné.
 
-La signature proposée engage au niveau 1 pour chaque article applicable. Les niveaux 2 et 3 s’ajoutent au précédent, article par article. Ils demandent un essai documenté puis une vérification par une personne qui n’a pas réalisé l’opération. Aucun niveau ne dispense de respecter la loi, les restrictions ou les services promis.
+La signature proposée engage l’organisme sur le niveau 1 de chaque article applicable. Les niveaux 2 et 3 ajoutent chacun une fonction aux précédentes. Un registre et un interlocuteur peuvent suffire pour gérer un dépôt, à condition de pouvoir protéger et restituer les pièces acceptées.
 
-Par exemple, une association peut être au niveau 2 pour les accès et au niveau 1 pour la fermeture. Elle indique le dernier niveau démontré, la date et les limites de l’essai. Sans preuve, elle note « non vérifié ». Un service facultatif absent est signalé comme tel. Aucun score global n’est attribué.
+Une association peut proposer un écho privé (niveau 2) et limiter la consultation à la salle de lecture (niveau 1). Elle peut proposer une fonction isolée sans revendiquer tout le niveau. Les tests sont présentés à part. La loi, la confidentialité et les restrictions convenues s’appliquent à tous les niveaux.
+
+| Article | Niveau 1 · Socle | Niveau 2 · Services complémentaires | Niveau 3 · Services avancés |
+| --- | --- | --- | --- |
+| 1 · Dépôt | Un reçu pour le dépôt | Suivi pièce par pièce | Dépôt en plusieurs fois |
+| 2 · Description | Une fiche par récit | Recherche par période, lieu et thème | Liens entre passages et versions |
+| 3 · Accès | Une règle pour tout le dossier | Règles par pièce et par public | Accès à distance contrôlé |
+| 4 · Vie privée | Mise à l’écart d’une pièce sensible | Copie de consultation expurgée | Versions adaptées à chaque public |
+| 5 · Conservation | Conservation et récupération | Surveillance des fichiers à risque | Migration des formats |
+| 6 · Lecture | Réponse sur le dépôt | Écho de lecture privé | Écho préparé pour publication |
+| 7 · Contestation | Traitement d’une demande | Droit de réponse joint au récit | Suivi des corrections entre services |
+| 8 · Fermeture | Restitution organisée | Export réutilisable | Reprise chez un autre organisme |
 
 ## Deux bénévoles et un registre
 
 Dès le premier dépôt, protéger le récit et respecter les restrictions. Si une fonction indispensable manque, différer le dépôt concerné ou orienter son auteur. Un service facultatif, comme un écho de lecture, peut être indiqué comme non proposé.
 
-### 1 · Avant d’accepter un cahier
+### Avant d’accepter un cahier
 
 Une petite association peut commencer avec une fiche en deux exemplaires. Indiquer les pièces reçues, le responsable, la durée, le coût, le lieu de conservation et la solution prévue en cas de fermeture. Distinguer les autorisations pour le texte, la notice et l’écho de lecture. Remettre un exemplaire au déposant et conserver l’autre à l’abri.
 
-### 2 · Faire l’essai à deux
+### Faire l’essai à deux
 
 Sur un dossier fictif, une bénévole joue la lectrice et l’autre tient le registre. La veille de l’ouverture, la lecture est refusée. Le lendemain, le cahier se consulte en salle. Dans les deux cas, l’écho reste privé. Noter la date, les décisions et les écarts. Corriger la consigne puis recommencer si nécessaire.
 
-### 3 · Mutualiser les contrôles numériques
+### Mutualiser les contrôles numériques
 
 Avant de prendre en charge des fichiers, prévoir des copies protégées sur des supports distincts et vérifier qu’une restauration fonctionne. Un service partenaire peut contrôler les empreintes, tester les accès au portail et réaliser un essai d’export et de reprise. Lui demander un bilan daté. Un exercice sur papier ne vérifie que la procédure.
 
-Les trois étapes ci-dessus décrivent un exemple de démarrage. Pour évaluer chaque engagement, la charte propose trois niveaux cumulatifs inspirés de la démarche des Levels of Digital Preservation de la NDSA. Ces critères sont propres au projet et n’ont pas d’équivalence officielle avec ceux de la NDSA.
+Ces exemples de contrôles peuvent servir à tous les niveaux. La charte emprunte aux Levels of Digital Preservation de la NDSA l’idée d’une progression par domaine. Ici, chaque niveau ajoute des services aux déposants. Les niveaux des deux grilles ne sont pas équivalents.
 
 [Comparer les huit articles par niveau](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 

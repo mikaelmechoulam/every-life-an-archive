@@ -2,6 +2,8 @@
 
 Le dépôt, la conservation et la consultation peuvent relever du même outil ou de services distincts. Si le portail ferme, les originaux, les décisions et les liens doivent rester exploitables. Un contrôle d’intégrité peut avoir lieu pendant une période de secret sans autoriser la lecture du récit.
 
+[Du papier aux fichiers](numerisation.md) · [Exemple de métadonnées à l’APA](../01-bibliography/notes/apa.md) · [Témoignages de la Shoah et indexation des entretiens](../01-bibliography/notes/shoah.md)
+
 ## Des fonctions à confronter à la pratique
 
 | [Article](../04-charter/README.md) | Fonction à essayer | Vérification possible |

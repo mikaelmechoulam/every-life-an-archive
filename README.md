@@ -25,6 +25,8 @@ The [draft charter](04-charter/README.en.md) pairs each commitment with metadata
 
 ## Where to start
 
+- [APA catalogue metadata](https://every-life-an-archive.socialblackbird.chatgpt.site/#apa), [digitising a notebook](https://every-life-an-archive.socialblackbird.chatgpt.site/#paper) and [Holocaust testimony collections](https://every-life-an-archive.socialblackbird.chatgpt.site/#shoah).
+
 - [Twelve examples from existing work](02-initiatives/examples.en.md) and [a comparison of collecting practices](02-initiatives/README.md). These organisations are cited for reference. No affiliation or endorsement is implied.
 - [Reading notes and bibliography](01-bibliography/README.md) and [Derrida, Kuny and Dornik](03-research/participation.md). Who gets to contribute and who writes the caption?
 - [Neighbourhood memories](06-experiments/quartier.md), [a disputed diary](06-experiments/README.md), [the first reader’s role](03-research/README.md) and [AI-assisted responses](03-research/echos-de-lecture-et-ia.md).

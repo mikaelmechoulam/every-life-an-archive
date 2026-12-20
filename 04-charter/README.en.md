@@ -20,7 +20,7 @@ Explain collecting criteria, costs, retention and contacts. Offer an alternative
 
 Record who wrote the story and who deposited it. Distinguish the date of writing from the period described. Link versions. Preserve the invitation and form version when relevant. Attribute the original caption and later descriptions separately.
 
-**Metadata** — Author, depositor, dates of events and writing, version links, prompt, form version and caption author.
+**Metadata** — Author, depositor, reference number, form, life stage, topic, setting, dates of events, writing and deposit, version links, prompt, form version and caption author.
 
 **Practical test** — Can a reader find the original question and distinguish a 1978 diary from a 2024 account of 1978?
 
@@ -42,11 +42,11 @@ Agree on the public name. Check that search results, captions and previews prote
 
 ## 5. Long-term care
 
-Check files for damage, test whether a readable copy can be restored and report any loss to the depositor.
+When digitising, link images to the original and check that all pages are present and in order. Check file integrity, restore a readable copy and report any loss to the depositor.
 
-**Metadata** — Format, checksum, algorithm, copy locations and check history.
+**Metadata** — Source reference, scan date, page sequence, image and transcript links, format, checksum, algorithm, copy locations and check history.
 
-**Practical test** — Restore the recording from a second copy, verify its checksum and play it.
+**Practical test** — Restore the recording from a second copy, verify its checksum and play it. For a notebook, check both sides of any inserts.
 
 ## 6. A reader’s response
 

@@ -25,6 +25,8 @@ La [charte](04-charter/README.md) est une ébauche. Chaque article associe un en
 
 ## Sur quoi s’appuyer ?
 
+- [Les recherches dans le fonds de l’APA](01-bibliography/notes/apa.md), [la numérisation d’un cahier](05-technical-framework/numerisation.md) et [la collecte des témoignages de la Shoah](01-bibliography/notes/shoah.md).
+
 - [Douze exemples existants](02-initiatives/exemples.md) et [comparaison de pratiques](02-initiatives/README.md). Les organismes cités servent de références. Leur mention n’implique ni partenariat ni soutien.
 - [Bibliographie et fiches de lecture](01-bibliography/README.md), [Derrida, Kuny et Dornik](03-research/participation.md). Qui peut contribuer et qui écrit la légende ?
 - [Mémoire des quartiers](06-experiments/quartier.md), [journal contesté](06-experiments/README.md), [rôle du premier lecteur](03-research/README.md) et [échos assistés par IA](03-research/echos-de-lecture-et-ia.md).

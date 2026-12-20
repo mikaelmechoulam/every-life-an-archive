@@ -16,6 +16,9 @@ Préciser la mission, le tarif éventuel, la durée de conservation, la date de 
 | --- | --- |
 | Quel document confiez-vous ? | Titre de travail, identifiant, liste des fichiers ou cahiers, version, langue, ordre de lecture |
 | Qui l’a écrit ? Qui nous le remet ? | Auteur, déposant, lien entre eux, origine du document, mandat éventuel |
+| Quels lieux, thèmes et périodes de vie souhaitez-vous rendre repérables ? | Lieux des faits, forme d’écriture, étapes de vie, thèmes et visibilité de chaque terme |
+| Si le récit est sur papier, que peut-on numériser ? | Cote, état, pagination, feuillets insérés, autorisations de reproduction et devenir du papier |
+| Quelles versions numériques existent déjà ? | Fichier de l’auteur, images, transcription ou traduction, provenance, date, lien au document source et droits distincts |
 | Quel appel vous a donné envie de répondre ? | Question posée, version du formulaire et date de l’appel, le cas échéant |
 | Qui a décrit le document ? | Légende originale, description ultérieure, auteur et visibilité de chacune |
 | Quelles dates faut-il distinguer ? | Période racontée, rédaction, révisions et dépôt |

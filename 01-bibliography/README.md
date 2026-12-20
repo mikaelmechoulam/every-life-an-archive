@@ -1,6 +1,6 @@
 # Préserver les mémoires individuelles
 
-**43 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
+**50 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
 
 La sélection initiale du 13 décembre 2026 réunit la conférence de Philippe Lejeune et 27 publications commentées. Les 13 compléments du 19 décembre portent sur la collecte, la succession des dépositaires, les conditions d’accès et la description des objets numériques.
 
@@ -8,12 +8,15 @@ La recherche initiale en français et en anglais a porté sur les archives perso
 
 Les deux références ajoutées le 20 décembre, *Mal d’archive* de Jacques Derrida (Derrida1995) et *Archive(s), mémoire, art* d’Anne Klein (Klein2019), éclairent le rôle des lecteurs et des archivistes. La [lecture croisée de Derrida, Kuny et Dornik](../03-research/participation.md) interroge le choix des récits et de leurs descriptions. Les [douze exemples du site](../02-initiatives/exemples.md) renvoient directement aux organismes cités.
 
-## Sept fiches de lecture
+Sept sources institutionnelles complètent cette sélection. Trois détaillent le dépôt, la recherche et la numérisation à l’APA. Quatre présentent la collecte, la commémoration ou l’indexation des témoignages de la Shoah.
+
+## Huit fiches de lecture
 
 | Point de départ | Ce que la lecture permet de discuter |
 | --- | --- |
 | [Philippe Lejeune · 2005](notes/lejeune.md) | Le désir d’être lu |
-| [APA et archives autobiographiques belges](notes/apa.md) | Les échos de lecture |
+| [APA et archives autobiographiques belges](notes/apa.md) | Échos de lecture, métadonnées et numérisation |
+| [Témoignages de la Shoah](notes/shoah.md) | Rôles, dates, contexte des entretiens et accès aux extraits |
 | [Amelie Rakar · iPRES 2025](notes/rakar.md) | Du téléphone au versement |
 | [Wolfram Dornik · 2026](notes/dornik.md) | Les participants et les absents |
 | [Serge Maitrejean et Dominique Pon · 2015](notes/eternesia.md) | La mémoire et la postérité |

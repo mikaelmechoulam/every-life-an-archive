@@ -20,7 +20,7 @@ Préciser les critères, le coût, la durée de conservation et le contact. Offr
 
 Distinguer auteur et déposant, date de rédaction et époque racontée. Relier les versions du récit. Garder, si pertinent, l’appel et la version du formulaire. Attribuer séparément la légende d’origine et les descriptions ultérieures.
 
-**Métadonnées** — Auteur, déposant, dates des faits et de rédaction, liens entre versions, question posée, version du formulaire et auteur de la légende.
+**Métadonnées** — Auteur, déposant, cote, forme du récit, période de vie, thème, lieux, dates des faits, de rédaction et de dépôt, liens entre versions, question posée, version du formulaire et auteur de la légende.
 
 **Test pratique** — Peut-on retrouver la question posée et distinguer un journal de 1978 d’un souvenir de 1978 écrit en 2024 ?
 
@@ -42,11 +42,11 @@ Convenir du nom public. Vérifier que les résultats de recherche, les légendes
 
 ## 5. Conservation
 
-Contrôler l’intégrité des fichiers, tester la restauration d’une copie lisible et signaler toute perte au déposant.
+Lors de la numérisation, relier les images à l’original et vérifier la présence et l’ordre des pages. Contrôler l’intégrité des fichiers, tester la restauration d’une copie lisible et signaler toute perte au déposant.
 
-**Métadonnées** — Format, empreinte, algorithme, emplacement des copies et historique des contrôles.
+**Métadonnées** — Cote source, date de numérisation, ordre des pages, liens entre images et transcription, format, empreinte, algorithme, emplacement des copies et historique des contrôles.
 
-**Test pratique** — Restaurer le récit depuis une seconde copie, vérifier son empreinte et l’écouter.
+**Test pratique** — Restaurer le récit depuis une seconde copie, vérifier son empreinte et l’écouter. Pour un cahier, vérifier les deux faces des feuillets insérés.
 
 ## 6. Écho de lecture
 

@@ -1,12 +1,14 @@
 # Every Life, an Archive
 
-[Français](README.fr.md) · [Project website](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Eight draft articles](04-charter/README.en.md) · [Contribute](CONTRIBUTING.md)
+[Français](README.fr.md) · [Project website](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Interactive map](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Eight draft articles](04-charter/README.en.md) · [Contribute](CONTRIBUTING.md)
 
 **How can we preserve ordinary people’s stories on their own terms?**
 
 A woman gives her diary to a local association. She wants a volunteer to read it and write back privately now. In twenty years, researchers may read the diary. Five years later, the association closes. Who can still keep the promises made to her?
 
-I’m Mikaël Mechoulam. I’m the product owner of [Arcsys](https://arcsys-software.fr/) at Infotel. In a personal capacity, I’m inviting writers, community groups, public archives and private custodians to compare how they look after personal stories. I hope we can draft a charter together so that writers know what to expect when they entrust someone with a story.
+I’m Mikaël Mechoulam. I lead development of [Arcsys](https://arcsys-software.fr/) at Infotel. In a personal capacity, I’m inviting writers, community groups, public archives and private custodians to compare how they look after personal stories. I hope we can draft a charter together so that writers know what to expect when they entrust someone with a story.
+
+Use the [interactive map](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) to find collections by country or activity and explore the APA’s [European network, EDAC](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html#edac). The [records and their sources](02-initiatives/atlas.json) document existing practices. Inclusion does not imply endorsement of the draft charter.
 
 ## Where to start
 

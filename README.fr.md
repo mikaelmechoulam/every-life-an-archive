@@ -1,12 +1,14 @@
 # Every Life, an Archive
 
-[English](README.md) · [Site du projet](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Les huit articles](04-charter/README.md) · [Participer](CONTRIBUTING.md)
+[English](README.md) · [Site du projet](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Carte interactive](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Les huit articles](04-charter/README.md) · [Participer](CONTRIBUTING.md)
 
 **Comment préserver les récits de vies ordinaires en respectant les choix de celles et ceux qui les confient ?**
 
 Une femme confie son journal à une association. Elle souhaite qu’un bénévole lui réponde en privé dès maintenant et que les chercheurs puissent le lire dans vingt ans. Cinq ans plus tard, l’association ferme. Qui pourra encore tenir cette promesse ?
 
-Je m’appelle Mikaël Mechoulam. Je suis responsable du produit [Arcsys](https://arcsys-software.fr/) chez Infotel. À titre personnel, je propose aux auteurs, aux associations, aux services d’archives et aux dépositaires privés de comparer leurs pratiques. J’aimerais que nous puissions rédiger ensemble une charte qui dise clairement à chacun ce qu’il peut attendre en confiant son récit.
+Je m’appelle Mikaël Mechoulam. Je suis responsable du développement du logiciel [Arcsys](https://arcsys-software.fr/) chez Infotel. À titre personnel, je propose aux auteurs, aux associations, aux services d’archives et aux dépositaires privés de comparer leurs pratiques. J’aimerais que nous puissions rédiger ensemble une charte qui dise clairement à chacun ce qu’il peut attendre en confiant son récit.
+
+La [carte des organismes](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) permet de retrouver une collection par pays ou par activité et de passer de l’APA aux [membres du réseau européen EDAC](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html#edac). Les [fiches et leurs sources](02-initiatives/atlas.json) documentent des pratiques existantes. Elles ne constituent pas une liste de signataires.
 
 ## Par où commencer ?
 

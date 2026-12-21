@@ -5,6 +5,7 @@ import csv
 import hashlib
 import html
 import io
+import json
 import re
 import sys
 import zipfile
@@ -103,7 +104,17 @@ def render(folder):
         raise ValueError("Check the kit version")
     kit = fetch(folder, KIT)
     validate_kit(kit)
-    files = {"06-experiments/" + KIT: kit}
+    atlas = fetch(folder, "atlas.json")
+    directory = json.loads(atlas)
+    entries, groups = directory["entries"], directory["groups"]
+    if not entries or len({row["id"] for row in entries}) != len(entries):
+        raise ValueError("Empty map or duplicate map identifiers")
+    for row in entries:
+        if not (row["fr"] and row["en"] and row["source"].startswith("https://")
+                and -90 <= row["lat"] <= 90 and -180 <= row["lon"] <= 180
+                and (row["group"] is None or row["group"] in groups)):
+            raise ValueError(f"Invalid map entry {row['id']}")
+    files = {"06-experiments/" + KIT: kit, "02-initiatives/atlas.json": atlas}
     for lang in (0, 1):
         def tr(en, fr):
             return (en, fr)[lang]
@@ -196,7 +207,7 @@ def main():
             changed.append(name)
             if options.write:
                 path.write_bytes(content)
-    print("\n".join(changed) if changed else "Charter, guides, examples and test kit match.")
+    print("\n".join(changed) if changed else "Charter, guides, map, examples and test kit match.")
     return int(bool(changed) and not options.write)
 
 

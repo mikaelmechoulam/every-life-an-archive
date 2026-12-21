@@ -2,6 +2,12 @@
 
 [Douze exemples du site](exemples.md) · [Examples in English](examples.en.md) · [Un annuaire à envisager](reseau.md)
 
+La [carte interactive](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) permet de parcourir les [fiches bilingues](atlas.json) par pays, activité, réseau ou projet. Un point situe une ville de référence, qui peut être celle d’un siège, d’un secrétariat ou d’une activité historique. Chaque fiche indique sa source. Vérifiez les conditions d’accueil auprès de la structure concernée.
+
+- [EDAC](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html#edac) reprend les membres publiés dans [l’annuaire européen](https://edac-eu.org/network-members/), dont l’APA française et l’APA-AML belge.
+- [Le Collecton](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html#collecton) présente les deux associations à l’origine du réseau. D’autres structures l’ont rejoint depuis.
+- [Dialog City](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html#dialog) relie les archives de Graz et d’Aschaffenburg autour d’une expérience commune de collecte numérique.
+
 Une personne souhaite confier son journal à quelqu’un qui le lira. Elle aimerait que des chercheurs puissent le consulter dans vingt ans. Elle ne veut pas le mettre en ligne. À quelle porte frapper ?
 
 Les initiatives ci-dessous documentent différentes étapes de ce parcours. Les sources indiquent le périmètre et la date de chaque observation. Ce tableau ne présume aucun partenariat avec le projet.

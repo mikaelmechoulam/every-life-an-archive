@@ -30,6 +30,7 @@ An association might offer a private reader’s response (level 2) and only on-s
 | 6 · Reading | Deposit enquiries | Private reader response | Edited public response |
 | 7 · Disputes | Handle a request | Linked right of reply | Track corrections across services |
 | 8 · Closure | Planned return | Reusable export | Handover to another custodian |
+| 9 · Participation | Clear criteria and reasons | Help with a deposit | Review barriers with local groups |
 
 [Contact Mikaël on LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/)
 
@@ -304,6 +305,40 @@ Be able to return the items and inventory to the authorised recipient as agreed.
 **Example of evidence** — The receiving organisation’s report comparing expected and actual results, including the opening date and the privacy of the reader’s response.
 
 **Metadata to keep** — Transfer agreement, possible custodian, costs and fallback plan, inventory, checksums, links, permissions, field mappings, handover report and corrections.
+
+</details>
+
+## 9. Can I tell my story in my own way?
+
+We explain what we collect, how you can take part and what help we can offer. You can ask a question or decide to keep your story at home. If we decline a deposit, we explain why.
+
+The way we ask for stories affects whose lives enter the collection. We distinguish what our mission requires from what our form happens to ask. We respect your choice to say no, without asking you to justify it.
+
+> **Jeanne’s notebooks** — Jeanne has no scanner. The invitation asks for a PDF. A volunteer tells her she can bring a notebook to the library to discuss it. She leaves with her notebook and takes time to decide.
+
+**What the signatory must be able to do**
+
+Explain the criteria before requesting a copy. Distinguish an enquiry, an offer and an accepted deposit. Where assistance is available, make clear what it costs and what happens to any copies.
+
+**Level 1 · Core · Clear criteria and reasons** — Publish collecting criteria, accepted formats, fees and a contact. Explain refusals and suggest another route when one is known.
+
+**Level 2 · Additional services · Help with a deposit** — Offer at least one supported route, such as a meeting, a recorded account or help scanning a notebook. Ask before recording or copying.
+
+**Level 3 · Advanced services · Review barriers with local groups** — Review barriers regularly with local groups. Adapt a call together, reach people through another channel and test the change. Use anonymous examples.
+
+<details><summary>How can we check?</summary>
+
+**Clear criteria and reasons** — Ask about an undated notebook without sending it. Can the person understand the decision and find someone to ask about it?
+
+**Help with a deposit** — In a trial appointment, decline recording. Check that the meeting can continue and no recording or deposit is created.
+
+**Review barriers with local groups** — With a local partner, compare two invitations. Can someone without a scanner now offer a notebook? Document the change without listing people who did not respond.
+
+**Sample test for relevant services** — Compare a fictional phone enquiry and an online enquiry about the same diary. Both should yield the same criteria. Neither enquiry should create a public record.
+
+**Example of evidence** — A dated invitation, a sample reply to a fictional enquiry and, if applicable, the form before and after a barrier was removed.
+
+**Metadata to keep** — Version and date of the call, channels used, help offered and any change tested. Record barriers in aggregate without profiling non-participants.
 
 </details>
 

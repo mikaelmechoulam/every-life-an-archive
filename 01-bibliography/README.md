@@ -2,7 +2,7 @@
 
 Pour les démarches actuelles, consulter les [questions et réponses de l’APA](https://autobio-asso.fr/sites/apa/files/documents-uploaded/APA_Questions_Re%CC%81ponses.pdf). Les PDF de Philippe Lejeune (2005) et de Bernard Massip (2022) sont référencés à leur adresse historique sur sitapa.org. La [page de ressources de l’APA](https://autobio-asso.fr/ressources-sur-lautobiographie) situe le texte de Lejeune.
 
-**50 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
+**55 références** · [Catalogue BibTeX](references.bib) · [Comparer les initiatives](../02-initiatives/README.md)
 
 La sélection initiale du 13 décembre 2026 réunit la conférence de Philippe Lejeune et 27 publications commentées. Les 13 compléments du 19 décembre portent sur la collecte, la succession des dépositaires, les conditions d’accès et la description des objets numériques.
 
@@ -12,10 +12,13 @@ Les deux références ajoutées le 20 décembre, *Mal d’archive* de Jacques De
 
 Sept sources institutionnelles complètent cette sélection. Trois détaillent le dépôt, la recherche et la numérisation à l’APA. Quatre présentent la collecte, la commémoration ou l’indexation des témoignages de la Shoah.
 
-## Huit fiches de lecture
+Cinq textes de Michel Foucault et d’Arlette Farge éclairent les circonstances dans lesquelles un récit ou une trace entre dans un fonds.
+
+## Neuf fiches de lecture
 
 | Point de départ | Ce que la lecture permet de discuter |
 | --- | --- |
+| [Michel Foucault et Arlette Farge](notes/foucault.md) | Les traces involontaires et la liberté de ne rien confier |
 | [Philippe Lejeune · 2005](notes/lejeune.md) | Le désir d’être lu |
 | [APA et archives autobiographiques belges](notes/apa.md) | Échos de lecture, métadonnées et numérisation |
 | [Témoignages de la Shoah](notes/shoah.md) | Rôles, dates, contexte des entretiens et accès aux extraits |

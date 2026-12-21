@@ -1,6 +1,6 @@
 # Every Life, an Archive
 
-[Français](README.fr.md) · [Project website](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Interactive map](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Eight draft articles](04-charter/README.en.md) · [Contribute](CONTRIBUTING.md)
+[Français](README.fr.md) · [Project website](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Interactive map](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Nine draft articles](04-charter/README.en.md) · [Contribute](CONTRIBUTING.md)
 
 **How can we preserve ordinary people’s stories on their own terms?**
 
@@ -12,7 +12,7 @@ Use the [interactive map](https://every-life-an-archive.socialblackbird.chatgpt.
 
 ## Where to start
 
-Two volunteers can try out the reading rules with a fictional register. The [practical guide](04-charter/guide.en.md) covers safeguards from the first deposit, technical checks to share, rights to consider and fallback arrangements if a custodian closes. The proposed signature covers level 1 of every applicable article. The [three levels](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguish core, additional and advanced services. For example, a group might handle on-site access requests, then differentiate rights for each item and eventually offer controlled remote access. Each offered service is checked separately. The 24-function checklist confers no certification.
+Two volunteers can try out the reading rules with a fictional register. The [practical guide](04-charter/guide.en.md) covers safeguards from the first deposit, technical checks to share, rights to consider and fallback arrangements if a custodian closes. The proposed signature covers level 1 of every applicable article. The [three levels](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguish core, additional and advanced services. For example, a group might handle on-site access requests, then differentiate rights for each item and eventually offer controlled remote access. Each offered service is checked separately. The 27-function checklist confers no certification.
 
 ## Which article would you change?
 
@@ -36,6 +36,8 @@ The [draft charter](04-charter/README.en.md) describes what a signatory must be 
 - [Twelve examples from existing work](02-initiatives/examples.en.md) and [a comparison of collecting practices](02-initiatives/README.md). These organisations are cited for reference. No affiliation or endorsement is implied.
 - [Reading notes and bibliography](01-bibliography/README.md) and [Derrida, Kuny and Dornik](03-research/participation.md). Who gets to contribute and who writes the caption?
 - [Neighbourhood memories](06-experiments/quartier.md), [a disputed diary](06-experiments/README.md), [the first reader’s role](03-research/README.md) and [AI-assisted responses](03-research/echos-de-lecture-et-ia.md).
+
+Explore [Foucault and Farge](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#foucault) and [article 9 on participation](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#article-9). Can a former pupil talk about school without leaving a recording?
 
 ## Next steps
 

@@ -26,7 +26,7 @@ def fetch(folder, name):
         return response.read(4_000_000)
 
 
-def array(source, name, count=8):
+def array(source, name, count=9):
     # The current site uses arrays of four quoted strings per row.
     match = re.search(r"const\s+" + name + r"\s*=\s*(\[\s*\[.*?\]\s*\])", source, re.S)
     if not match:
@@ -87,9 +87,9 @@ def render(folder):
     page = fetch(folder, "charter.html").decode()
     clauses = array(page, "clauses")
     levels = array(page, "levelNames", count=3)
-    features = array(page, "featureTitles", count=24)
+    features = array(page, "featureTitles", count=len(clauses) * len(levels))
     topics = array(page, "topics")
-    steps = array(page, "steps", count=24)
+    steps = array(page, "steps", count=len(clauses) * len(levels))
     level_guide = array(page, "levelGuide", count=1)[0]
     situations = array(page, "situations")
     functions = array(page, "capabilities")
@@ -177,7 +177,11 @@ def render(folder):
                           "**" + tr("Example of evidence", "Exemple de preuve") + "** — " + evidence,
                           "**" + tr("Metadata to keep", "Métadonnées à conserver") + "** — " + fields,
                           "</details>"])
-        files["04-charter/" + sheet] = checklist.getvalue().encode("utf-8-sig")
+        generated = checklist.getvalue().encode("utf-8-sig")
+        published = fetch(folder, sheet)
+        if published.replace(b"\r\n", b"\n") != generated.replace(b"\r\n", b"\n"):
+            raise ValueError(f"{sheet} on the website does not match the charter")
+        files["04-charter/" + sheet] = generated
         parts.append(tr("[How to try article 8](../06-experiments/transfert.md)",
                         "[Comment tester l’article 8](../06-experiments/transfert.md)"))
         files["04-charter/" + charter] = ("\n\n".join(parts) + "\n").encode()

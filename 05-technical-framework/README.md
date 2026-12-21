@@ -26,6 +26,7 @@ Pour un essai, utiliser des pièces fictives ou autorisées. Indiquer « vérifi
 | 6 · Écho de lecture | Lier l’écho à la version lue avec des droits propres | Une correction de notice ne rend pas l’écho public. |
 | 7 · Révision des consignes | Dater les décisions et actualiser les index et copies diffusées | Un extrait retiré disparaît aussi des résultats de recherche. |
 | 8 · Continuité | Exporter puis réimporter chez un autre organisme | Le [bilan de reprise](../06-experiments/transfert.md) distingue les contrôles réussis, échoués et non exécutés. |
+| 9 · Participation | Distinguer une demande de renseignement, une proposition et un dépôt accepté | Un essai sans enregistrement ne crée ni fichier audio, ni notice, ni dépôt. |
 
 ## Exemple d’ouverture différée
 

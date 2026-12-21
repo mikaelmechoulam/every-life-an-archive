@@ -15,6 +15,7 @@ Pour un échange de trente minutes, choisir deux ou trois questions en fonction 
 | Moment | Question en français | English prompt |
 | --- | --- | --- |
 | Premier échange | Qu’espérait la personne en vous confiant ces documents ? | What did the person hope would happen when they handed over the material? |
+| Participation | Qui aimeriez-vous entendre et que pourriez-vous changer dans votre prochain appel pour lui donner la possibilité de participer ? | Whose stories are missing, and how could you change your next invitation to make it easier for those people to take part? |
 | Renoncement | Avez-vous aidé quelqu’un qui a finalement préféré tout garder chez soi ? | Have you helped someone who decided to keep everything at home? |
 | Première lecture | Comment la personne a-t-elle su que quelqu’un l’avait lue ? Qu’a-t-elle fait ensuite ? | How did the writer know someone had read their work? What happened next? |
 | Rôle de l’IA | Si un lecteur utilisait une IA pour préparer sa réponse, que faudrait-il en dire à l’auteur ? | If a reader used AI to help draft a response, what would the writer want to know? |

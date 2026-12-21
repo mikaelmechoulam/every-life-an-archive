@@ -20,6 +20,7 @@ An association might offer a private reader’s response (level 2) and only on-s
 | 6 · Reading | Deposit enquiries | Private reader response | Edited public response |
 | 7 · Disputes | Handle a request | Linked right of reply | Track corrections across services |
 | 8 · Closure | Planned return | Reusable export | Handover to another custodian |
+| 9 · Participation | Clear criteria and reasons | Help with a deposit | Review barriers with local groups |
 
 ## Two volunteers and a register
 
@@ -39,7 +40,7 @@ Before taking files into care, arrange protected copies on separate media and ch
 
 These checks can be useful at any level. The charter draws on the NDSA Levels of Digital Preservation for the idea of progression by area. Here, each level adds services for depositors. The two sets of levels are not equivalent.
 
-[Compare all eight articles by level](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
+[Compare all nine articles by level](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 
 [Explore the NDSA Levels](https://www.ndsa.org/publications/levels-of-digital-preservation/)
 

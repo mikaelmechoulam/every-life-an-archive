@@ -30,6 +30,7 @@ Une association peut proposer un écho privé (niveau 2) et limiter la consultat
 | 6 · Lecture | Réponse sur le dépôt | Écho de lecture privé | Écho préparé pour publication |
 | 7 · Contestation | Traitement d’une demande | Droit de réponse joint au récit | Suivi des corrections entre services |
 | 8 · Fermeture | Restitution organisée | Export réutilisable | Reprise chez un autre organisme |
+| 9 · Participation | Critères et refus expliqués | Dépôt accompagné | Collecte avec les habitants |
 
 [Écrire à Mikaël sur LinkedIn](https://www.linkedin.com/in/mikael-m-545a722/)
 
@@ -304,6 +305,40 @@ Pouvoir remettre les pièces et leur inventaire au destinataire autorisé selon 
 **Exemple de preuve** — Le bilan du repreneur comparant résultats attendus et observés, notamment pour la date d’ouverture du journal et la confidentialité de l’écho.
 
 **Métadonnées à conserver** — Accord de transfert, organisme pressenti, frais et solution de repli, inventaire, empreintes, liens, droits, correspondance des champs, bilan de reprise et corrections.
+
+</details>
+
+## 9. Puis-je raconter mon histoire à ma façon ?
+
+Nous expliquons ce que nous recueillons, comment participer et quelle aide nous proposons. Vous pouvez vous renseigner puis choisir de garder votre récit chez vous. Si nous refusons un dépôt, nous en expliquons la raison.
+
+La façon dont nous sollicitons les récits influe sur les vies qui entreront dans le fonds. Nous distinguons ce que notre mission exige de ce qu’impose le formulaire. Vous êtes libre de ne pas participer, sans avoir à vous justifier.
+
+> **Les cahiers de Jeanne** — Jeanne n’a pas de scanner. L’appel demande un PDF. Une bénévole lui propose de venir à la bibliothèque avec un cahier pour en parler. Jeanne repart avec son cahier et prend le temps de réfléchir.
+
+**Ce que le signataire doit pouvoir faire**
+
+Présenter les critères avant de demander une copie. Distinguer une demande de renseignement, une proposition et un dépôt accepté. Si une aide existe, préciser son coût et le sort des copies.
+
+**Niveau 1 · Socle · Critères et refus expliqués** — Publier les critères de collecte, les supports acceptés, les frais et un contact. Motiver un refus et orienter la personne vers une autre structure si une piste existe.
+
+**Niveau 2 · Services complémentaires · Dépôt accompagné** — Proposer au moins une aide, par exemple un rendez-vous, le recueil d’un récit oral ou la numérisation d’un cahier. Demander l’accord avant de copier ou d’enregistrer.
+
+**Niveau 3 · Services avancés · Collecte avec les habitants** — Examiner régulièrement les obstacles avec des associations locales. Concevoir ensemble un nouvel appel, le diffuser par un autre canal et tester le changement à partir de cas anonymes.
+
+<details><summary>Comment le vérifier ?</summary>
+
+**Critères et refus expliqués** — Demander si un cahier sans date est recevable sans l’envoyer. Peut-on comprendre la décision et savoir à qui poser une question ?
+
+**Dépôt accompagné** — Lors d’un essai, refuser l’enregistrement. Vérifier que la conversation peut continuer sans créer de fichier audio ni de dépôt.
+
+**Collecte avec les habitants** — Avec un partenaire, comparer deux appels. Une personne sans scanner peut-elle désormais proposer son cahier ? Décrire le changement sans dresser de liste des absents.
+
+**Exemple de test selon les services proposés** — Comparer une demande fictive par téléphone et une autre en ligne au sujet du même journal. Les critères annoncés doivent être les mêmes. Aucune demande ne doit créer de notice publique.
+
+**Exemple de preuve** — Un appel daté, une réponse à une demande fictive et, le cas échéant, les versions du formulaire avant et après correction.
+
+**Métadonnées à conserver** — Version et date de l’appel, canaux de diffusion, aides proposées et modification testée. Décrire collectivement les obstacles sans profiler les non-participants.
 
 </details>
 

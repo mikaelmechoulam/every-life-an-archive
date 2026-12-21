@@ -20,6 +20,7 @@ Une association peut proposer un écho privé (niveau 2) et limiter la consultat
 | 6 · Lecture | Réponse sur le dépôt | Écho de lecture privé | Écho préparé pour publication |
 | 7 · Contestation | Traitement d’une demande | Droit de réponse joint au récit | Suivi des corrections entre services |
 | 8 · Fermeture | Restitution organisée | Export réutilisable | Reprise chez un autre organisme |
+| 9 · Participation | Critères et refus expliqués | Dépôt accompagné | Collecte avec les habitants |
 
 ## Deux bénévoles et un registre
 
@@ -39,7 +40,7 @@ Avant de prendre en charge des fichiers, prévoir des copies protégées sur des
 
 Ces exemples de contrôles peuvent servir à tous les niveaux. La charte emprunte aux Levels of Digital Preservation de la NDSA l’idée d’une progression par domaine. Ici, chaque niveau ajoute des services aux déposants. Les niveaux des deux grilles ne sont pas équivalents.
 
-[Comparer les huit articles par niveau](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
+[Comparer les neuf articles par niveau](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels)
 
 [Consulter les Levels de la NDSA](https://www.ndsa.org/publications/levels-of-digital-preservation/)
 

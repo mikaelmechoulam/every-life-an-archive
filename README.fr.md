@@ -1,6 +1,6 @@
 # Every Life, an Archive
 
-[English](README.md) · [Site du projet](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Carte interactive](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Les huit articles](04-charter/README.md) · [Participer](CONTRIBUTING.md)
+[English](README.md) · [Site du projet](https://every-life-an-archive.socialblackbird.chatgpt.site/) · [Carte interactive](https://every-life-an-archive.socialblackbird.chatgpt.site/map.html) · [Les neuf articles](04-charter/README.md) · [Participer](CONTRIBUTING.md)
 
 **Comment préserver les récits de vies ordinaires en respectant les choix de celles et ceux qui les confient ?**
 
@@ -12,7 +12,7 @@ La [carte des organismes](https://every-life-an-archive.socialblackbird.chatgpt.
 
 ## Par où commencer ?
 
-Une association peut essayer les règles de lecture avec deux bénévoles et un registre fictif. Le [guide pratique](04-charter/guide.fr.md) précise les précautions à prendre dès le premier dépôt, les contrôles à mutualiser, les droits à vérifier et les recours envisageables si un dépositaire ferme. La signature proposée engage au premier niveau de chaque article applicable. Les [trois niveaux](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguent le socle, les services complémentaires et les services avancés. Par exemple, une association peut traiter les demandes de consultation en salle, puis différencier les droits par pièce et, si elle dispose des moyens nécessaires, ouvrir un espace distant sécurisé. Chaque service proposé se vérifie séparément. La grille des 24 fonctions ne délivre aucune certification.
+Une association peut essayer les règles de lecture avec deux bénévoles et un registre fictif. Le [guide pratique](04-charter/guide.fr.md) précise les précautions à prendre dès le premier dépôt, les contrôles à mutualiser, les droits à vérifier et les recours envisageables si un dépositaire ferme. La signature proposée engage au premier niveau de chaque article applicable. Les [trois niveaux](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#levels) distinguent le socle, les services complémentaires et les services avancés. Par exemple, une association peut traiter les demandes de consultation en salle, puis différencier les droits par pièce et, si elle dispose des moyens nécessaires, ouvrir un espace distant sécurisé. Chaque service proposé se vérifie séparément. La grille des 27 fonctions ne délivre aucune certification.
 
 ## Quel article changeriez-vous ?
 
@@ -36,6 +36,8 @@ La [charte](04-charter/README.md) est une ébauche. Chaque article indique ce qu
 - [Douze exemples existants](02-initiatives/exemples.md) et [comparaison de pratiques](02-initiatives/README.md). Les organismes cités servent de références. Leur mention n’implique ni partenariat ni soutien.
 - [Bibliographie et fiches de lecture](01-bibliography/README.md), [Derrida, Kuny et Dornik](03-research/participation.md). Qui peut contribuer et qui écrit la légende ?
 - [Mémoire des quartiers](06-experiments/quartier.md), [journal contesté](06-experiments/README.md), [rôle du premier lecteur](03-research/README.md) et [échos assistés par IA](03-research/echos-de-lecture-et-ia.md).
+
+Lire [Foucault et Farge](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#foucault) et [l’article 9 sur la participation](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#article-9). Peut-on venir parler de son école sans laisser d’enregistrement ?
 
 ## Et ensuite ?
 

@@ -1,6 +1,12 @@
 # Qui fait l’archive ?
 
-Une école a été démolie. Les archives municipales conservent le plan, le budget et la décision de démolir. Où chercher la trace d’une amitié née devant le portail ? Cet exemple fictif permet de relier quatre lectures aux choix de conception d’une collecte.
+Une école a été démolie. Les archives municipales conservent le plan, le budget et la décision de démolir. Où chercher la trace d’une amitié née devant le portail ? Cet exemple fictif permet de relier plusieurs lectures aux choix de conception d’une collecte.
+
+## Michel Foucault et les traces involontaires
+
+Une plainte déposée contre une femme peut être le seul document qui nous reste de sa vie. Qui voulait faire entendre quoi, à qui, et dans quel but ? La [lecture de Foucault et Farge](../01-bibliography/notes/foucault.md) permet de poser cette question pour le journal de Jeanne, les objections de son frère et les notices des archivistes.
+
+Pour [l’article 9](https://every-life-an-archive.socialblackbird.chatgpt.site/charter.html#article-9), essayons une quatrième invitation. Lison vient raconter un souvenir et refuse tout enregistrement. La rencontre a eu lieu et le fonds ne s’est pas enrichi. Est-ce un échec ?
 
 ## Jacques Derrida et la possibilité de contribuer
 
@@ -28,4 +34,4 @@ Dans [*A Digital Dark Ages?*](https://origin-archive.ifla.org/IV/ifla63/63kuny1o
 
 [Wolfram Dornik](../01-bibliography/notes/dornik.md) demande quelles vies apparaîtraient dans les seules archives administratives. La part élevée des images dans les collectes étudiées à Graz et Aschaffenburg invite à comparer des appels différents. Elle ne permet pas, à elle seule, de savoir pourquoi certaines personnes n’ont pas participé.
 
-[Essayer trois appels à témoignages](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#prompts) · [Mémoire des quartiers](../06-experiments/quartier.md) · [Sources du site](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#sources)
+[Essayer quatre appels à témoignages](https://every-life-an-archive.socialblackbird.chatgpt.site/cases.html#prompts) · [Mémoire des quartiers](../06-experiments/quartier.md) · [Sources du site](https://every-life-an-archive.socialblackbird.chatgpt.site/resources.html#sources)
